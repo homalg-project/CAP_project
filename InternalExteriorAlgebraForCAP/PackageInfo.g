@@ -10,8 +10,8 @@ SetPackageInfo( rec(
 
 PackageName := "InternalExteriorAlgebraForCAP",
 Subtitle := "Constructions for Modules over the Internal Exterior Algebra for CAP",
-Version := "2026.10-01",
-Date := "2026-10-19",
+Version := "2026.12-01",
+Date := "2026-12-01",
 License := "GPL-2.0-or-later",
 
 Persons := [
