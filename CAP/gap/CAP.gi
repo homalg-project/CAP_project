@@ -27,6 +27,8 @@ BindGlobal( "TheFamilyOfCapCategoryTwoCells",
 
 InstallTrueMethod( IsFinite, IsFiniteCategory );
 
+InstallTrueMethod( IsLocallyFiniteCategory, IsFiniteCategory );
+
 InstallTrueMethod( IsObjectFiniteCategory, IsFiniteCategory );
 
 InstallTrueMethod( IsEquivalentToFiniteCategory, IsFiniteCategory );
@@ -56,6 +58,8 @@ InstallTrueMethod( IsLinearCategoryOverCommutativeRing, IsLinearCategoryOverComm
 InstallTrueMethod( IsAbCategory, IsAdditiveCategory );
 
 #= comment for Julia
+InstallTrueMethod( IsFiniteCategory, IsObjectFiniteCategory and IsLocallyFiniteCategory );
+
 InstallTrueMethod( IsCategoryWithEqualizers, IsAdditiveCategory and IsCategoryWithKernels );
 
 InstallTrueMethod( IsCategoryWithKernels, IsAdditiveCategory and IsCategoryWithEqualizers );

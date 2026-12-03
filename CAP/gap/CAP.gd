@@ -191,6 +191,14 @@ DeclareProperty( "IsEquivalentToFiniteCategory",
 AddCategoricalProperty( [ "IsEquivalentToFiniteCategory", "IsEquivalentToFiniteCategory" ] );
 
 #! @Description
+#!  The property of <A>C</A> being a locally finite category.
+#! @Arguments C
+DeclareProperty( "IsLocallyFiniteCategory",
+        IsCapCategory );
+
+AddCategoricalProperty( [ "IsLocallyFiniteCategory", "IsLocallyFiniteCategory" ] );
+
+#! @Description
 #!  The (evil) property of <A>C</A> being a finitely presented.
 #! @Arguments C
 DeclareProperty( "IsFinitelyPresentedCategory",
