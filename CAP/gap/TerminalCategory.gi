@@ -421,7 +421,12 @@ InstallGlobalFunction( TerminalCategoryWithMultipleObjects, FunctionWithNamedArg
     excluded_strict_properties := Filtered( properties, p -> StartsWith( p, "IsStrict" ) );
     
     ## prevent skeletality
-    excluded_skeletal_properties := [ "IsSkeletalCategory" ];
+    excluded_skeletal_properties :=
+        [ "IsSkeletalCategory",
+          "IsFiniteCategory",
+          "IsObjectFiniteCategory",
+          "IsFinitelyPresentedCategory",
+        ];
     
     excluded_properties := Concatenation( excluded_strict_properties, excluded_skeletal_properties );
     
