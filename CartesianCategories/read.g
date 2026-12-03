@@ -4,10 +4,6 @@
 # Reading the implementation part of the package.
 #
 
-#= comment for Julia
-ReadPackage( "CartesianCategories", "gap/Tools.gi" );
-# =#
-
 ## Initial category
 
 ReadPackage( "CartesianCategories", "gap/InitialCategory.gi" );
@@ -73,11 +69,6 @@ ReadPackage( "CartesianCategories", "gap/BraidedCocartesianCategoriesDerivedMeth
 
 ReadPackage( "CartesianCategories", "gap/SymmetricCartesianCategoriesDerivedMethods.gi" );
 ReadPackage( "CartesianCategories", "gap/SymmetricCocartesianCategoriesDerivedMethods.gi" );
-
-ReadPackage( "CartesianCategories", "gap/SymmetricCartesianCategoriesDerivedMethods_extra.gi" );
-ReadPackage( "CartesianCategories", "gap/SymmetricCocartesianCategoriesDerivedMethods_extra.gi" );
-
-
 
 ReadPackage( "CartesianCategories", "gap/CartesianClosedCategoriesDerivedMethods.gi" );
 ReadPackage( "CartesianCategories", "gap/CartesianClosedCategoriesDerivedMethods_extra.gi" );
