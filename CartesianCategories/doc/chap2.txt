@@ -247,15 +247,7 @@
   [23Xn[123X-fold  cocartesian  multiple  [23X\sqcup_{i=1}^n  a[123X  of  [23Xa[123X.  The  output is the
   codiagonal morphism from [23Xb[123X to [23Xa[123X.[133X
   
-  [1X2.1-26 SetTensorProductToCoproduct[101X
-  
-  [33X[1;0Y[29X[2XSetTensorProductToCoproduct[102X( [3XC[103X ) [32X operation[133X
-  [6XReturns:[106X  [33X[0;10Ynothing[133X
-  
-  [33X[0;0YThe  argument  [23XC[123X  is a cocartesian category. The operation equips [23XC[123X with the
-  symmetric monodial structure defined by the coproduct.[133X
-  
-  [1X2.1-27 LeftCocartesianCodistributivityExpanding[101X
+  [1X2.1-26 LeftCocartesianCodistributivityExpanding[101X
   
   [33X[1;0Y[29X[2XLeftCocartesianCodistributivityExpanding[102X( [3Xa[103X, [3XL[103X ) [32X operation[133X
   [6XReturns:[106X  [33X[0;10Ya  morphism  in  [23X\mathrm{Hom}(  a  \sqcup (b_1 \times \dots \times
@@ -265,7 +257,7 @@
   The  output  is  the left distributivity morphism [23Xa \sqcup (b_1 \times \dots
   \times b_n) \rightarrow (a \sqcup b_1) \times \dots \times (a \sqcup b_n)[123X.[133X
   
-  [1X2.1-28 LeftCocartesianCodistributivityExpandingWithGivenObjects[101X
+  [1X2.1-27 LeftCocartesianCodistributivityExpandingWithGivenObjects[101X
   
   [33X[1;0Y[29X[2XLeftCocartesianCodistributivityExpandingWithGivenObjects[102X( [3Xs[103X, [3Xa[103X, [3XL[103X, [3Xr[103X ) [32X operation[133X
   [6XReturns:[106X  [33X[0;10Ya morphism in [23X\mathrm{Hom}( s, r )[123X[133X
@@ -275,7 +267,7 @@
   \sqcup  b_1)  \times  \dots  \times  (a  \sqcup b_n)[123X. The output is the left
   distributivity morphism [23Xs \rightarrow r[123X.[133X
   
-  [1X2.1-29 LeftCocartesianCodistributivityExpandingUsingMultiplicities[101X
+  [1X2.1-28 LeftCocartesianCodistributivityExpandingUsingMultiplicities[101X
   
   [33X[1;0Y[29X[2XLeftCocartesianCodistributivityExpandingUsingMultiplicities[102X( [3Xcategory[103X, [3Xa[103X, [3XL[103X, [3XM[103X ) [32X operation[133X
   [6XReturns:[106X  [33X[0;10Ya  morphism  in  [23X\mathrm{Hom}(  a  \sqcup  (b_1^{i_1} \times \dots
@@ -297,7 +289,7 @@
   \mathrm{times}}  \times \dots \times \underbrace{(a \sqcup b_n) \times \dots
   \times (a \sqcup b_n)}_{i_n \mathrm{times}}[123X[133X
   
-  [1X2.1-30 LeftCocartesianCodistributivityExpandingUsingMultiplicitiesWithGivenObjects[101X
+  [1X2.1-29 LeftCocartesianCodistributivityExpandingUsingMultiplicitiesWithGivenObjects[101X
   
   [33X[1;0Y[29X[2XLeftCocartesianCodistributivityExpandingUsingMultiplicitiesWithGivenObjects[102X( [3Xcategory[103X, [3Xs[103X, [3Xa[103X, [3XL[103X, [3XM[103X, [3Xr[103X ) [32X operation[133X
   [6XReturns:[106X  [33X[0;10Ya morphism in [23X\mathrm{Hom}( s, r )[123X[133X
@@ -320,7 +312,7 @@
   
   [33X[0;0YThe output is the left distributivity morphism [23Xs \rightarrow r[123X.[133X
   
-  [1X2.1-31 LeftCocartesianCodistributivityFactoring[101X
+  [1X2.1-30 LeftCocartesianCodistributivityFactoring[101X
   
   [33X[1;0Y[29X[2XLeftCocartesianCodistributivityFactoring[102X( [3Xa[103X, [3XL[103X ) [32X operation[133X
   [6XReturns:[106X  [33X[0;10Ya  morphism in [23X\mathrm{Hom}( (a \sqcup b_1) \times \dots \times (a
@@ -330,7 +322,7 @@
   The  output  is the left distributivity morphism [23X(a \sqcup b_1) \times \dots
   \times (a \sqcup b_n) \rightarrow a \sqcup (b_1 \times \dots \times b_n)[123X.[133X
   
-  [1X2.1-32 LeftCocartesianCodistributivityFactoringWithGivenObjects[101X
+  [1X2.1-31 LeftCocartesianCodistributivityFactoringWithGivenObjects[101X
   
   [33X[1;0Y[29X[2XLeftCocartesianCodistributivityFactoringWithGivenObjects[102X( [3Xs[103X, [3Xa[103X, [3XL[103X, [3Xr[103X ) [32X operation[133X
   [6XReturns:[106X  [33X[0;10Ya morphism in [23X\mathrm{Hom}( s, r )[123X[133X
@@ -340,7 +332,7 @@
   =  a  \sqcup  (b_1  \times  \dots  \times  b_n)[123X.  The  output  is  the  left
   distributivity morphism [23Xs \rightarrow r[123X.[133X
   
-  [1X2.1-33 LeftCocartesianCodistributivityFactoringUsingMultiplicities[101X
+  [1X2.1-32 LeftCocartesianCodistributivityFactoringUsingMultiplicities[101X
   
   [33X[1;0Y[29X[2XLeftCocartesianCodistributivityFactoringUsingMultiplicities[102X( [3Xcategory[103X, [3Xa[103X, [3XL[103X, [3XM[103X ) [32X operation[133X
   [6XReturns:[106X  [33X[0;10Ya  morphism  in  [23X\mathrm{Hom}(  (a  \sqcup b_1)^{i_1} \times \dots
@@ -362,7 +354,7 @@
   b_1}_{i_1  \mathrm{times}}  \times \dots \times \underbrace{b_n \times \dots
   \times b_n}_{{i_n \mathrm{times}}})[123X[133X
   
-  [1X2.1-34 LeftCocartesianCodistributivityFactoringUsingMultiplicitiesWithGivenObjects[101X
+  [1X2.1-33 LeftCocartesianCodistributivityFactoringUsingMultiplicitiesWithGivenObjects[101X
   
   [33X[1;0Y[29X[2XLeftCocartesianCodistributivityFactoringUsingMultiplicitiesWithGivenObjects[102X( [3Xcategory[103X, [3Xs[103X, [3Xa[103X, [3XL[103X, [3XM[103X, [3Xr[103X ) [32X operation[133X
   [6XReturns:[106X  [33X[0;10Ya morphism in [23X\mathrm{Hom}( s, r )[123X[133X
@@ -385,7 +377,7 @@
   
   [33X[0;0YThe output is the left distributivity morphism [23Xs \rightarrow r[123X.[133X
   
-  [1X2.1-35 RightCocartesianCodistributivityExpanding[101X
+  [1X2.1-34 RightCocartesianCodistributivityExpanding[101X
   
   [33X[1;0Y[29X[2XRightCocartesianCodistributivityExpanding[102X( [3XL[103X, [3Xa[103X ) [32X operation[133X
   [6XReturns:[106X  [33X[0;10Ya  morphism  in [23X\mathrm{Hom}( (b_1 \times \dots \times b_n) \sqcup
@@ -395,7 +387,7 @@
   The  output  is  the  right distributivity morphism [23X(b_1 \times \dots \times
   b_n) \sqcup a \rightarrow (b_1 \sqcup a) \times \dots \times (b_n \sqcup a)[123X.[133X
   
-  [1X2.1-36 RightCocartesianCodistributivityExpandingWithGivenObjects[101X
+  [1X2.1-35 RightCocartesianCodistributivityExpandingWithGivenObjects[101X
   
   [33X[1;0Y[29X[2XRightCocartesianCodistributivityExpandingWithGivenObjects[102X( [3Xs[103X, [3XL[103X, [3Xa[103X, [3Xr[103X ) [32X operation[133X
   [6XReturns:[106X  [33X[0;10Ya morphism in [23X\mathrm{Hom}( s, r )[123X[133X
@@ -405,7 +397,7 @@
   \sqcup  a)  \times  \dots  \times  (b_n  \sqcup  a)[123X. The output is the right
   distributivity morphism [23Xs \rightarrow r[123X.[133X
   
-  [1X2.1-37 RightCocartesianCodistributivityExpandingUsingMultiplicities[101X
+  [1X2.1-36 RightCocartesianCodistributivityExpandingUsingMultiplicities[101X
   
   [33X[1;0Y[29X[2XRightCocartesianCodistributivityExpandingUsingMultiplicities[102X( [3Xcategory[103X, [3Xa[103X, [3XL[103X, [3XM[103X ) [32X operation[133X
   [6XReturns:[106X  [33X[0;10Ya   morphism  in  [23X\mathrm{Hom}(  (b_1^{i_1}  \times  \dots  \times
@@ -427,7 +419,7 @@
   \mathrm{times}}  \times \dots \times \underbrace{(b_n \sqcup a) \times \dots
   \times (b_n \sqcup a)}_{i_n \mathrm{times}}[123X[133X
   
-  [1X2.1-38 RightCocartesianCodistributivityExpandingUsingMultiplicitiesWithGivenObjects[101X
+  [1X2.1-37 RightCocartesianCodistributivityExpandingUsingMultiplicitiesWithGivenObjects[101X
   
   [33X[1;0Y[29X[2XRightCocartesianCodistributivityExpandingUsingMultiplicitiesWithGivenObjects[102X( [3Xcategory[103X, [3Xs[103X, [3XL[103X, [3XM[103X, [3Xa[103X, [3Xr[103X ) [32X operation[133X
   [6XReturns:[106X  [33X[0;10Ya morphism in [23X\mathrm{Hom}( s, r )[123X.[133X
@@ -450,7 +442,7 @@
   
   [33X[0;0YThe output is the right distributivity morphism [23Xs \rightarrow r[123X.[133X
   
-  [1X2.1-39 RightCocartesianCodistributivityFactoring[101X
+  [1X2.1-38 RightCocartesianCodistributivityFactoring[101X
   
   [33X[1;0Y[29X[2XRightCocartesianCodistributivityFactoring[102X( [3XL[103X, [3Xa[103X ) [32X operation[133X
   [6XReturns:[106X  [33X[0;10Ya  morphism  in  [23X\mathrm{Hom}(  (b_1 \sqcup a) \times \dots \times
@@ -460,7 +452,7 @@
   The  output is the right distributivity morphism [23X(b_1 \sqcup a) \times \dots
   \times (b_n \sqcup a) \rightarrow (b_1 \times \dots \times b_n) \sqcup a [123X.[133X
   
-  [1X2.1-40 RightCocartesianCodistributivityFactoringWithGivenObjects[101X
+  [1X2.1-39 RightCocartesianCodistributivityFactoringWithGivenObjects[101X
   
   [33X[1;0Y[29X[2XRightCocartesianCodistributivityFactoringWithGivenObjects[102X( [3Xs[103X, [3XL[103X, [3Xa[103X, [3Xr[103X ) [32X operation[133X
   [6XReturns:[106X  [33X[0;10Ya morphism in [23X\mathrm{Hom}( s, r )[123X[133X
@@ -470,7 +462,7 @@
   object  [23Xr  = (b_1 \times \dots \times b_n) \sqcup a[123X. The output is the right
   distributivity morphism [23Xs \rightarrow r[123X.[133X
   
-  [1X2.1-41 RightCocartesianCodistributivityFactoringUsingMultiplicities[101X
+  [1X2.1-40 RightCocartesianCodistributivityFactoringUsingMultiplicities[101X
   
   [33X[1;0Y[29X[2XRightCocartesianCodistributivityFactoringUsingMultiplicities[102X( [3Xcategory[103X, [3Xa[103X, [3XL[103X, [3XM[103X ) [32X operation[133X
   [6XReturns:[106X  [33X[0;10Ya  morphism  in  [23X\mathrm{Hom}(  (b_1  \sqcup a)^{i_1} \times \dots
@@ -492,7 +484,7 @@
   \mathrm{times}}  \times  \dots  \times  \underbrace{b_n  \times \dots \times
   b_n}_{{i_n \mathrm{times}}}) \sqcup a[123X[133X
   
-  [1X2.1-42 RightCocartesianCodistributivityFactoringUsingMultiplicitiesWithGivenObjects[101X
+  [1X2.1-41 RightCocartesianCodistributivityFactoringUsingMultiplicitiesWithGivenObjects[101X
   
   [33X[1;0Y[29X[2XRightCocartesianCodistributivityFactoringUsingMultiplicitiesWithGivenObjects[102X( [3Xcategory[103X, [3Xs[103X, [3XL[103X, [3XM[103X, [3Xa[103X, [3Xr[103X ) [32X operation[133X
   [6XReturns:[106X  [33X[0;10Ya morphism in [23X\mathrm{Hom}( s, r )[123X.[133X

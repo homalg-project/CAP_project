@@ -6,10 +6,10 @@
         [1X Cartesian and cocartesian categories and various subdoctrines [101X
   
   
-                                   2026.12-01
+                                   2026.12-02
   
   
-                                1 December 2026
+                                3 December 2026
   
   
                                 Mohamed Barakat
@@ -77,23 +77,22 @@
       1.1-23 IsSymmetricMonoidalCategoryStructureGivenByDirectProduct
       1.1-24 CartesianDiagonal
       1.1-25 CartesianDiagonalWithGivenCartesianPower
-      1.1-26 SetTensorProductToDirectProduct
-      1.1-27 LeftCartesianDistributivityExpanding
-      1.1-28 LeftCartesianDistributivityExpandingWithGivenObjects
-      1.1-29 LeftCartesianDistributivityExpandingUsingMultiplicities
-      1.1-30 LeftCartesianDistributivityExpandingUsingMultiplicitiesWithGivenObjects
-      1.1-31 LeftCartesianDistributivityFactoring
-      1.1-32 LeftCartesianDistributivityFactoringWithGivenObjects
-      1.1-33 LeftCartesianDistributivityFactoringUsingMultiplicities
-      1.1-34 LeftCartesianDistributivityFactoringUsingMultiplicitiesWithGivenObjects
-      1.1-35 RightCartesianDistributivityExpanding
-      1.1-36 RightCartesianDistributivityExpandingWithGivenObjects
-      1.1-37 RightCartesianDistributivityExpandingUsingMultiplicities
-      1.1-38 RightCartesianDistributivityExpandingUsingMultiplicitiesWithGivenObjects
-      1.1-39 RightCartesianDistributivityFactoring
-      1.1-40 RightCartesianDistributivityFactoringWithGivenObjects
-      1.1-41 RightCartesianDistributivityFactoringUsingMultiplicities
-      1.1-42 RightCartesianDistributivityFactoringUsingMultiplicitiesWithGivenObjects
+      1.1-26 LeftCartesianDistributivityExpanding
+      1.1-27 LeftCartesianDistributivityExpandingWithGivenObjects
+      1.1-28 LeftCartesianDistributivityExpandingUsingMultiplicities
+      1.1-29 LeftCartesianDistributivityExpandingUsingMultiplicitiesWithGivenObjects
+      1.1-30 LeftCartesianDistributivityFactoring
+      1.1-31 LeftCartesianDistributivityFactoringWithGivenObjects
+      1.1-32 LeftCartesianDistributivityFactoringUsingMultiplicities
+      1.1-33 LeftCartesianDistributivityFactoringUsingMultiplicitiesWithGivenObjects
+      1.1-34 RightCartesianDistributivityExpanding
+      1.1-35 RightCartesianDistributivityExpandingWithGivenObjects
+      1.1-36 RightCartesianDistributivityExpandingUsingMultiplicities
+      1.1-37 RightCartesianDistributivityExpandingUsingMultiplicitiesWithGivenObjects
+      1.1-38 RightCartesianDistributivityFactoring
+      1.1-39 RightCartesianDistributivityFactoringWithGivenObjects
+      1.1-40 RightCartesianDistributivityFactoringUsingMultiplicities
+      1.1-41 RightCartesianDistributivityFactoringUsingMultiplicitiesWithGivenObjects
     1.2 [33X[0;0YCartesian Closed Categories[133X
       1.2-1 ExponentialOnObjects
       1.2-2 ExponentialOnMorphisms
@@ -271,23 +270,22 @@
       2.1-23 IsSymmetricMonoidalCategoryStructureGivenByCoproduct
       2.1-24 CocartesianCodiagonal
       2.1-25 CocartesianCodiagonalWithGivenCocartesianMultiple
-      2.1-26 SetTensorProductToCoproduct
-      2.1-27 LeftCocartesianCodistributivityExpanding
-      2.1-28 LeftCocartesianCodistributivityExpandingWithGivenObjects
-      2.1-29 LeftCocartesianCodistributivityExpandingUsingMultiplicities
-      2.1-30 LeftCocartesianCodistributivityExpandingUsingMultiplicitiesWithGivenObjects
-      2.1-31 LeftCocartesianCodistributivityFactoring
-      2.1-32 LeftCocartesianCodistributivityFactoringWithGivenObjects
-      2.1-33 LeftCocartesianCodistributivityFactoringUsingMultiplicities
-      2.1-34 LeftCocartesianCodistributivityFactoringUsingMultiplicitiesWithGivenObjects
-      2.1-35 RightCocartesianCodistributivityExpanding
-      2.1-36 RightCocartesianCodistributivityExpandingWithGivenObjects
-      2.1-37 RightCocartesianCodistributivityExpandingUsingMultiplicities
-      2.1-38 RightCocartesianCodistributivityExpandingUsingMultiplicitiesWithGivenObjects
-      2.1-39 RightCocartesianCodistributivityFactoring
-      2.1-40 RightCocartesianCodistributivityFactoringWithGivenObjects
-      2.1-41 RightCocartesianCodistributivityFactoringUsingMultiplicities
-      2.1-42 RightCocartesianCodistributivityFactoringUsingMultiplicitiesWithGivenObjects
+      2.1-26 LeftCocartesianCodistributivityExpanding
+      2.1-27 LeftCocartesianCodistributivityExpandingWithGivenObjects
+      2.1-28 LeftCocartesianCodistributivityExpandingUsingMultiplicities
+      2.1-29 LeftCocartesianCodistributivityExpandingUsingMultiplicitiesWithGivenObjects
+      2.1-30 LeftCocartesianCodistributivityFactoring
+      2.1-31 LeftCocartesianCodistributivityFactoringWithGivenObjects
+      2.1-32 LeftCocartesianCodistributivityFactoringUsingMultiplicities
+      2.1-33 LeftCocartesianCodistributivityFactoringUsingMultiplicitiesWithGivenObjects
+      2.1-34 RightCocartesianCodistributivityExpanding
+      2.1-35 RightCocartesianCodistributivityExpandingWithGivenObjects
+      2.1-36 RightCocartesianCodistributivityExpandingUsingMultiplicities
+      2.1-37 RightCocartesianCodistributivityExpandingUsingMultiplicitiesWithGivenObjects
+      2.1-38 RightCocartesianCodistributivityFactoring
+      2.1-39 RightCocartesianCodistributivityFactoringWithGivenObjects
+      2.1-40 RightCocartesianCodistributivityFactoringUsingMultiplicities
+      2.1-41 RightCocartesianCodistributivityFactoringUsingMultiplicitiesWithGivenObjects
     2.2 [33X[0;0YCocartesian Coclosed Categories[133X
       2.2-1 CoexponentialOnObjects
       2.2-2 CoexponentialOnMorphisms

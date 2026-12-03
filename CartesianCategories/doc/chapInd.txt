@@ -567,22 +567,22 @@
   [2XIsStrictCocartesianCategory[102X, for IsCapCategory 6.1-10 
   [2XIsSymmetricMonoidalCategoryStructureGivenByCoproduct[102X, for IsCapCategory 2.1-23 
   [2XIsSymmetricMonoidalCategoryStructureGivenByDirectProduct[102X, for IsCapCategory 1.1-23 
-  [2XLeftCartesianDistributivityExpanding[102X, for IsCapCategoryObject, IsList 1.1-27 
-  [2XLeftCartesianDistributivityExpandingUsingMultiplicities[102X, for IsCapCategoryObject, IsList, IsList 1.1-29 
-  [2XLeftCartesianDistributivityExpandingUsingMultiplicitiesWithGivenObjects[102X, for IsCapCategoryObject, IsCapCategoryObject, IsList, IsList, IsCapCategoryObject 1.1-30 
-  [2XLeftCartesianDistributivityExpandingWithGivenObjects[102X, for IsCapCategoryObject, IsCapCategoryObject, IsList, IsCapCategoryObject 1.1-28 
-  [2XLeftCartesianDistributivityFactoring[102X, for IsCapCategoryObject, IsList 1.1-31 
-  [2XLeftCartesianDistributivityFactoringUsingMultiplicities[102X, for IsCapCategoryObject, IsList, IsList 1.1-33 
-  [2XLeftCartesianDistributivityFactoringUsingMultiplicitiesWithGivenObjects[102X, for IsCapCategoryObject, IsCapCategoryObject, IsList, IsList, IsCapCategoryObject 1.1-34 
-  [2XLeftCartesianDistributivityFactoringWithGivenObjects[102X, for IsCapCategoryObject, IsCapCategoryObject, IsList, IsCapCategoryObject 1.1-32 
-  [2XLeftCocartesianCodistributivityExpanding[102X, for IsCapCategoryObject, IsList 2.1-27 
-  [2XLeftCocartesianCodistributivityExpandingUsingMultiplicities[102X, for IsCapCategoryObject, IsList, IsList 2.1-29 
-  [2XLeftCocartesianCodistributivityExpandingUsingMultiplicitiesWithGivenObjects[102X, for IsCapCategoryObject, IsCapCategoryObject, IsList, IsList, IsCapCategoryObject 2.1-30 
-  [2XLeftCocartesianCodistributivityExpandingWithGivenObjects[102X, for IsCapCategoryObject, IsCapCategoryObject, IsList, IsCapCategoryObject 2.1-28 
-  [2XLeftCocartesianCodistributivityFactoring[102X, for IsCapCategoryObject, IsList 2.1-31 
-  [2XLeftCocartesianCodistributivityFactoringUsingMultiplicities[102X, for IsCapCategoryObject, IsList, IsList 2.1-33 
-  [2XLeftCocartesianCodistributivityFactoringUsingMultiplicitiesWithGivenObjects[102X, for IsCapCategoryObject, IsCapCategoryObject, IsList, IsList, IsCapCategoryObject 2.1-34 
-  [2XLeftCocartesianCodistributivityFactoringWithGivenObjects[102X, for IsCapCategoryObject, IsCapCategoryObject, IsList, IsCapCategoryObject 2.1-32 
+  [2XLeftCartesianDistributivityExpanding[102X, for IsCapCategoryObject, IsList 1.1-26 
+  [2XLeftCartesianDistributivityExpandingUsingMultiplicities[102X, for IsCapCategoryObject, IsList, IsList 1.1-28 
+  [2XLeftCartesianDistributivityExpandingUsingMultiplicitiesWithGivenObjects[102X, for IsCapCategoryObject, IsCapCategoryObject, IsList, IsList, IsCapCategoryObject 1.1-29 
+  [2XLeftCartesianDistributivityExpandingWithGivenObjects[102X, for IsCapCategoryObject, IsCapCategoryObject, IsList, IsCapCategoryObject 1.1-27 
+  [2XLeftCartesianDistributivityFactoring[102X, for IsCapCategoryObject, IsList 1.1-30 
+  [2XLeftCartesianDistributivityFactoringUsingMultiplicities[102X, for IsCapCategoryObject, IsList, IsList 1.1-32 
+  [2XLeftCartesianDistributivityFactoringUsingMultiplicitiesWithGivenObjects[102X, for IsCapCategoryObject, IsCapCategoryObject, IsList, IsList, IsCapCategoryObject 1.1-33 
+  [2XLeftCartesianDistributivityFactoringWithGivenObjects[102X, for IsCapCategoryObject, IsCapCategoryObject, IsList, IsCapCategoryObject 1.1-31 
+  [2XLeftCocartesianCodistributivityExpanding[102X, for IsCapCategoryObject, IsList 2.1-26 
+  [2XLeftCocartesianCodistributivityExpandingUsingMultiplicities[102X, for IsCapCategoryObject, IsList, IsList 2.1-28 
+  [2XLeftCocartesianCodistributivityExpandingUsingMultiplicitiesWithGivenObjects[102X, for IsCapCategoryObject, IsCapCategoryObject, IsList, IsList, IsCapCategoryObject 2.1-29 
+  [2XLeftCocartesianCodistributivityExpandingWithGivenObjects[102X, for IsCapCategoryObject, IsCapCategoryObject, IsList, IsCapCategoryObject 2.1-27 
+  [2XLeftCocartesianCodistributivityFactoring[102X, for IsCapCategoryObject, IsList 2.1-30 
+  [2XLeftCocartesianCodistributivityFactoringUsingMultiplicities[102X, for IsCapCategoryObject, IsList, IsList 2.1-32 
+  [2XLeftCocartesianCodistributivityFactoringUsingMultiplicitiesWithGivenObjects[102X, for IsCapCategoryObject, IsCapCategoryObject, IsList, IsList, IsCapCategoryObject 2.1-33 
+  [2XLeftCocartesianCodistributivityFactoringWithGivenObjects[102X, for IsCapCategoryObject, IsCapCategoryObject, IsList, IsCapCategoryObject 2.1-31 
   [2XMorphismFromCocartesianBidual[102X, for IsCapCategoryObject 2.2-29 
   [2XMorphismFromCocartesianBidualWithGivenCocartesianBidual[102X, for IsCapCategoryObject, IsCapCategoryObject 2.2-30 
   [2XMorphismFromCoexponentialToCoproduct[102X, for IsCapCategoryObject, IsCapCategoryObject 2.2-35 
@@ -591,24 +591,22 @@
   [2XMorphismFromDirectProductToExponentialWithGivenObjects[102X, for IsCapCategoryObject, IsCapCategoryObject, IsCapCategoryObject, IsCapCategoryObject 1.2-44 
   [2XMorphismToCartesianBidual[102X, for IsCapCategoryObject 1.2-37 
   [2XMorphismToCartesianBidualWithGivenCartesianBidual[102X, for IsCapCategoryObject, IsCapCategoryObject 1.2-38 
-  [2XRightCartesianDistributivityExpanding[102X, for IsList, IsCapCategoryObject 1.1-35 
-  [2XRightCartesianDistributivityExpandingUsingMultiplicities[102X, for IsList, IsList, IsCapCategoryObject 1.1-37 
-  [2XRightCartesianDistributivityExpandingUsingMultiplicitiesWithGivenObjects[102X, for IsCapCategoryObject, IsList, IsList, IsCapCategoryObject, IsCapCategoryObject 1.1-38 
-  [2XRightCartesianDistributivityExpandingWithGivenObjects[102X, for IsCapCategoryObject, IsList, IsCapCategoryObject, IsCapCategoryObject 1.1-36 
-  [2XRightCartesianDistributivityFactoring[102X, for IsList, IsCapCategoryObject 1.1-39 
-  [2XRightCartesianDistributivityFactoringUsingMultiplicities[102X, for IsList, IsList, IsCapCategoryObject 1.1-41 
-  [2XRightCartesianDistributivityFactoringUsingMultiplicitiesWithGivenObjects[102X, for IsCapCategoryObject, IsList, IsList, IsCapCategoryObject, IsCapCategoryObject 1.1-42 
-  [2XRightCartesianDistributivityFactoringWithGivenObjects[102X, for IsCapCategoryObject, IsList, IsCapCategoryObject, IsCapCategoryObject 1.1-40 
-  [2XRightCocartesianCodistributivityExpanding[102X, for IsList, IsCapCategoryObject 2.1-35 
-  [2XRightCocartesianCodistributivityExpandingUsingMultiplicities[102X, for IsList, IsList, IsCapCategoryObject 2.1-37 
-  [2XRightCocartesianCodistributivityExpandingUsingMultiplicitiesWithGivenObjects[102X, for IsCapCategoryObject, IsList, IsList, IsCapCategoryObject, IsCapCategoryObject 2.1-38 
-  [2XRightCocartesianCodistributivityExpandingWithGivenObjects[102X, for IsCapCategoryObject, IsList, IsCapCategoryObject, IsCapCategoryObject 2.1-36 
-  [2XRightCocartesianCodistributivityFactoring[102X, for IsList, IsCapCategoryObject 2.1-39 
-  [2XRightCocartesianCodistributivityFactoringUsingMultiplicities[102X, for IsList, IsList, IsCapCategoryObject 2.1-41 
-  [2XRightCocartesianCodistributivityFactoringUsingMultiplicitiesWithGivenObjects[102X, for IsCapCategoryObject, IsList, IsList, IsCapCategoryObject, IsCapCategoryObject 2.1-42 
-  [2XRightCocartesianCodistributivityFactoringWithGivenObjects[102X, for IsCapCategoryObject, IsList, IsCapCategoryObject, IsCapCategoryObject 2.1-40 
-  [2XSetTensorProductToCoproduct[102X, for IsCapCategory 2.1-26 
-  [2XSetTensorProductToDirectProduct[102X, for IsCapCategory 1.1-26 
+  [2XRightCartesianDistributivityExpanding[102X, for IsList, IsCapCategoryObject 1.1-34 
+  [2XRightCartesianDistributivityExpandingUsingMultiplicities[102X, for IsList, IsList, IsCapCategoryObject 1.1-36 
+  [2XRightCartesianDistributivityExpandingUsingMultiplicitiesWithGivenObjects[102X, for IsCapCategoryObject, IsList, IsList, IsCapCategoryObject, IsCapCategoryObject 1.1-37 
+  [2XRightCartesianDistributivityExpandingWithGivenObjects[102X, for IsCapCategoryObject, IsList, IsCapCategoryObject, IsCapCategoryObject 1.1-35 
+  [2XRightCartesianDistributivityFactoring[102X, for IsList, IsCapCategoryObject 1.1-38 
+  [2XRightCartesianDistributivityFactoringUsingMultiplicities[102X, for IsList, IsList, IsCapCategoryObject 1.1-40 
+  [2XRightCartesianDistributivityFactoringUsingMultiplicitiesWithGivenObjects[102X, for IsCapCategoryObject, IsList, IsList, IsCapCategoryObject, IsCapCategoryObject 1.1-41 
+  [2XRightCartesianDistributivityFactoringWithGivenObjects[102X, for IsCapCategoryObject, IsList, IsCapCategoryObject, IsCapCategoryObject 1.1-39 
+  [2XRightCocartesianCodistributivityExpanding[102X, for IsList, IsCapCategoryObject 2.1-34 
+  [2XRightCocartesianCodistributivityExpandingUsingMultiplicities[102X, for IsList, IsList, IsCapCategoryObject 2.1-36 
+  [2XRightCocartesianCodistributivityExpandingUsingMultiplicitiesWithGivenObjects[102X, for IsCapCategoryObject, IsList, IsList, IsCapCategoryObject, IsCapCategoryObject 2.1-37 
+  [2XRightCocartesianCodistributivityExpandingWithGivenObjects[102X, for IsCapCategoryObject, IsList, IsCapCategoryObject, IsCapCategoryObject 2.1-35 
+  [2XRightCocartesianCodistributivityFactoring[102X, for IsList, IsCapCategoryObject 2.1-38 
+  [2XRightCocartesianCodistributivityFactoringUsingMultiplicities[102X, for IsList, IsList, IsCapCategoryObject 2.1-40 
+  [2XRightCocartesianCodistributivityFactoringUsingMultiplicitiesWithGivenObjects[102X, for IsCapCategoryObject, IsList, IsList, IsCapCategoryObject, IsCapCategoryObject 2.1-41 
+  [2XRightCocartesianCodistributivityFactoringWithGivenObjects[102X, for IsCapCategoryObject, IsList, IsCapCategoryObject, IsCapCategoryObject 2.1-39 
   [2XTestCartesianAssociatorForInvertibility[102X, for IsCapCategory, IsCapCategoryObject, IsCapCategoryObject, IsCapCategoryObject 3.1-10 
   [2XTestCartesianBraidingCompatibility[102X, for IsCapCategory, IsCapCategoryObject, IsCapCategoryObject, IsCapCategoryObject 3.1-2 
   [2XTestCartesianBraidingCompatibilityForAllTriplesInList[102X, for IsCapCategory, IsList 3.1-3 

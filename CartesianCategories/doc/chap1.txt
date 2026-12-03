@@ -247,15 +247,7 @@
   [23Xn[123X-fold  cartesian  power  [23Xa^{\times  n}[123X  of  [23Xa[123X.  The  output is the diagonal
   morphism from [23Xa[123X to [23Xb[123X.[133X
   
-  [1X1.1-26 SetTensorProductToDirectProduct[101X
-  
-  [33X[1;0Y[29X[2XSetTensorProductToDirectProduct[102X( [3XC[103X ) [32X operation[133X
-  [6XReturns:[106X  [33X[0;10Ynothing[133X
-  
-  [33X[0;0YThe  argument  [23XC[123X  is  a  cartesian category. The operation equips [23XC[123X with the
-  symmetric monodial structure defined by the direct product.[133X
-  
-  [1X1.1-27 LeftCartesianDistributivityExpanding[101X
+  [1X1.1-26 LeftCartesianDistributivityExpanding[101X
   
   [33X[1;0Y[29X[2XLeftCartesianDistributivityExpanding[102X( [3Xa[103X, [3XL[103X ) [32X operation[133X
   [6XReturns:[106X  [33X[0;10Ya  morphism  in  [23X\mathrm{Hom}(  a  \times (b_1 \sqcup \dots \sqcup
@@ -265,7 +257,7 @@
   The  output  is  the left distributivity morphism [23Xa \times (b_1 \sqcup \dots
   \sqcup b_n) \rightarrow (a \times b_1) \sqcup \dots \sqcup (a \times b_n)[123X.[133X
   
-  [1X1.1-28 LeftCartesianDistributivityExpandingWithGivenObjects[101X
+  [1X1.1-27 LeftCartesianDistributivityExpandingWithGivenObjects[101X
   
   [33X[1;0Y[29X[2XLeftCartesianDistributivityExpandingWithGivenObjects[102X( [3Xs[103X, [3Xa[103X, [3XL[103X, [3Xr[103X ) [32X operation[133X
   [6XReturns:[106X  [33X[0;10Ya morphism in [23X\mathrm{Hom}( s, r )[123X[133X
@@ -275,7 +267,7 @@
   \times  b_1)  \sqcup  \dots  \sqcup  (a  \times b_n)[123X. The output is the left
   distributivity morphism [23Xs \rightarrow r[123X.[133X
   
-  [1X1.1-29 LeftCartesianDistributivityExpandingUsingMultiplicities[101X
+  [1X1.1-28 LeftCartesianDistributivityExpandingUsingMultiplicities[101X
   
   [33X[1;0Y[29X[2XLeftCartesianDistributivityExpandingUsingMultiplicities[102X( [3Xcategory[103X, [3Xa[103X, [3XL[103X, [3XM[103X ) [32X operation[133X
   [6XReturns:[106X  [33X[0;10Ya  morphism  in  [23X\mathrm{Hom}(  a  \times  (b_1^{i_1} \sqcup \dots
@@ -297,7 +289,7 @@
   \mathrm{times}}  \sqcup \dots \sqcup \underbrace{(a \times b_n) \sqcup \dots
   \sqcup (a \times b_n)}_{i_n \mathrm{times}}[123X[133X
   
-  [1X1.1-30 LeftCartesianDistributivityExpandingUsingMultiplicitiesWithGivenObjects[101X
+  [1X1.1-29 LeftCartesianDistributivityExpandingUsingMultiplicitiesWithGivenObjects[101X
   
   [33X[1;0Y[29X[2XLeftCartesianDistributivityExpandingUsingMultiplicitiesWithGivenObjects[102X( [3Xcategory[103X, [3Xs[103X, [3Xa[103X, [3XL[103X, [3XM[103X, [3Xr[103X ) [32X operation[133X
   [6XReturns:[106X  [33X[0;10Ya morphism in [23X\mathrm{Hom}( s, r )[123X[133X
@@ -320,7 +312,7 @@
   
   [33X[0;0YThe output is the left distributivity morphism [23Xs \rightarrow r[123X.[133X
   
-  [1X1.1-31 LeftCartesianDistributivityFactoring[101X
+  [1X1.1-30 LeftCartesianDistributivityFactoring[101X
   
   [33X[1;0Y[29X[2XLeftCartesianDistributivityFactoring[102X( [3Xa[103X, [3XL[103X ) [32X operation[133X
   [6XReturns:[106X  [33X[0;10Ya  morphism in [23X\mathrm{Hom}( (a \times b_1) \sqcup \dots \sqcup (a
@@ -330,7 +322,7 @@
   The  output  is the left distributivity morphism [23X(a \times b_1) \sqcup \dots
   \sqcup (a \times b_n) \rightarrow a \times (b_1 \sqcup \dots \sqcup b_n)[123X.[133X
   
-  [1X1.1-32 LeftCartesianDistributivityFactoringWithGivenObjects[101X
+  [1X1.1-31 LeftCartesianDistributivityFactoringWithGivenObjects[101X
   
   [33X[1;0Y[29X[2XLeftCartesianDistributivityFactoringWithGivenObjects[102X( [3Xs[103X, [3Xa[103X, [3XL[103X, [3Xr[103X ) [32X operation[133X
   [6XReturns:[106X  [33X[0;10Ya morphism in [23X\mathrm{Hom}( s, r )[123X[133X
@@ -340,7 +332,7 @@
   =  a  \times  (b_1  \sqcup  \dots  \sqcup  b_n)[123X.  The  output  is  the  left
   distributivity morphism [23Xs \rightarrow r[123X.[133X
   
-  [1X1.1-33 LeftCartesianDistributivityFactoringUsingMultiplicities[101X
+  [1X1.1-32 LeftCartesianDistributivityFactoringUsingMultiplicities[101X
   
   [33X[1;0Y[29X[2XLeftCartesianDistributivityFactoringUsingMultiplicities[102X( [3Xcategory[103X, [3Xa[103X, [3XL[103X, [3XM[103X ) [32X operation[133X
   [6XReturns:[106X  [33X[0;10Ya  morphism  in  [23X\mathrm{Hom}(  (a  \times b_1)^{i_1} \sqcup \dots
@@ -362,7 +354,7 @@
   b_1}_{i_1  \mathrm{times}}  \sqcup \dots \sqcup \underbrace{b_n \sqcup \dots
   \sqcup b_n}_{{i_n \mathrm{times}}})[123X[133X
   
-  [1X1.1-34 LeftCartesianDistributivityFactoringUsingMultiplicitiesWithGivenObjects[101X
+  [1X1.1-33 LeftCartesianDistributivityFactoringUsingMultiplicitiesWithGivenObjects[101X
   
   [33X[1;0Y[29X[2XLeftCartesianDistributivityFactoringUsingMultiplicitiesWithGivenObjects[102X( [3Xcategory[103X, [3Xs[103X, [3Xa[103X, [3XL[103X, [3XM[103X, [3Xr[103X ) [32X operation[133X
   [6XReturns:[106X  [33X[0;10Ya morphism in [23X\mathrm{Hom}( s, r )[123X[133X
@@ -385,7 +377,7 @@
   
   [33X[0;0YThe output is the left distributivity morphism [23Xs \rightarrow r[123X.[133X
   
-  [1X1.1-35 RightCartesianDistributivityExpanding[101X
+  [1X1.1-34 RightCartesianDistributivityExpanding[101X
   
   [33X[1;0Y[29X[2XRightCartesianDistributivityExpanding[102X( [3XL[103X, [3Xa[103X ) [32X operation[133X
   [6XReturns:[106X  [33X[0;10Ya  morphism  in [23X\mathrm{Hom}( (b_1 \sqcup \dots \sqcup b_n) \times
@@ -395,7 +387,7 @@
   The  output  is  the  right distributivity morphism [23X(b_1 \sqcup \dots \sqcup
   b_n) \times a \rightarrow (b_1 \times a) \sqcup \dots \sqcup (b_n \times a)[123X.[133X
   
-  [1X1.1-36 RightCartesianDistributivityExpandingWithGivenObjects[101X
+  [1X1.1-35 RightCartesianDistributivityExpandingWithGivenObjects[101X
   
   [33X[1;0Y[29X[2XRightCartesianDistributivityExpandingWithGivenObjects[102X( [3Xs[103X, [3XL[103X, [3Xa[103X, [3Xr[103X ) [32X operation[133X
   [6XReturns:[106X  [33X[0;10Ya morphism in [23X\mathrm{Hom}( s, r )[123X[133X
@@ -405,7 +397,7 @@
   \times  a)  \sqcup  \dots  \sqcup  (b_n  \times  a)[123X. The output is the right
   distributivity morphism [23Xs \rightarrow r[123X.[133X
   
-  [1X1.1-37 RightCartesianDistributivityExpandingUsingMultiplicities[101X
+  [1X1.1-36 RightCartesianDistributivityExpandingUsingMultiplicities[101X
   
   [33X[1;0Y[29X[2XRightCartesianDistributivityExpandingUsingMultiplicities[102X( [3Xcategory[103X, [3Xa[103X, [3XL[103X, [3XM[103X ) [32X operation[133X
   [6XReturns:[106X  [33X[0;10Ya   morphism  in  [23X\mathrm{Hom}(  (b_1^{i_1}  \sqcup  \dots  \sqcup
@@ -427,7 +419,7 @@
   \mathrm{times}}  \sqcup \dots \sqcup \underbrace{(b_n \times a) \sqcup \dots
   \sqcup (b_n \times a)}_{i_n \mathrm{times}}[123X[133X
   
-  [1X1.1-38 RightCartesianDistributivityExpandingUsingMultiplicitiesWithGivenObjects[101X
+  [1X1.1-37 RightCartesianDistributivityExpandingUsingMultiplicitiesWithGivenObjects[101X
   
   [33X[1;0Y[29X[2XRightCartesianDistributivityExpandingUsingMultiplicitiesWithGivenObjects[102X( [3Xcategory[103X, [3Xs[103X, [3XL[103X, [3XM[103X, [3Xa[103X, [3Xr[103X ) [32X operation[133X
   [6XReturns:[106X  [33X[0;10Ya morphism in [23X\mathrm{Hom}( s, r )[123X.[133X
@@ -450,7 +442,7 @@
   
   [33X[0;0YThe output is the right distributivity morphism [23Xs \rightarrow r[123X.[133X
   
-  [1X1.1-39 RightCartesianDistributivityFactoring[101X
+  [1X1.1-38 RightCartesianDistributivityFactoring[101X
   
   [33X[1;0Y[29X[2XRightCartesianDistributivityFactoring[102X( [3XL[103X, [3Xa[103X ) [32X operation[133X
   [6XReturns:[106X  [33X[0;10Ya  morphism  in  [23X\mathrm{Hom}(  (b_1 \times a) \sqcup \dots \sqcup
@@ -460,7 +452,7 @@
   The  output is the right distributivity morphism [23X(b_1 \times a) \sqcup \dots
   \sqcup (b_n \times a) \rightarrow (b_1 \sqcup \dots \sqcup b_n) \times a [123X.[133X
   
-  [1X1.1-40 RightCartesianDistributivityFactoringWithGivenObjects[101X
+  [1X1.1-39 RightCartesianDistributivityFactoringWithGivenObjects[101X
   
   [33X[1;0Y[29X[2XRightCartesianDistributivityFactoringWithGivenObjects[102X( [3Xs[103X, [3XL[103X, [3Xa[103X, [3Xr[103X ) [32X operation[133X
   [6XReturns:[106X  [33X[0;10Ya morphism in [23X\mathrm{Hom}( s, r )[123X[133X
@@ -470,7 +462,7 @@
   object  [23Xr  = (b_1 \sqcup \dots \sqcup b_n) \times a[123X. The output is the right
   distributivity morphism [23Xs \rightarrow r[123X.[133X
   
-  [1X1.1-41 RightCartesianDistributivityFactoringUsingMultiplicities[101X
+  [1X1.1-40 RightCartesianDistributivityFactoringUsingMultiplicities[101X
   
   [33X[1;0Y[29X[2XRightCartesianDistributivityFactoringUsingMultiplicities[102X( [3Xcategory[103X, [3Xa[103X, [3XL[103X, [3XM[103X ) [32X operation[133X
   [6XReturns:[106X  [33X[0;10Ya  morphism  in  [23X\mathrm{Hom}(  (b_1  \times a)^{i_1} \sqcup \dots
@@ -492,7 +484,7 @@
   \mathrm{times}}  \sqcup  \dots  \sqcup  \underbrace{b_n  \sqcup \dots \sqcup
   b_n}_{{i_n \mathrm{times}}}) \times a[123X[133X
   
-  [1X1.1-42 RightCartesianDistributivityFactoringUsingMultiplicitiesWithGivenObjects[101X
+  [1X1.1-41 RightCartesianDistributivityFactoringUsingMultiplicitiesWithGivenObjects[101X
   
   [33X[1;0Y[29X[2XRightCartesianDistributivityFactoringUsingMultiplicitiesWithGivenObjects[102X( [3Xcategory[103X, [3Xs[103X, [3XL[103X, [3XM[103X, [3Xa[103X, [3Xr[103X ) [32X operation[133X
   [6XReturns:[106X  [33X[0;10Ya morphism in [23X\mathrm{Hom}( s, r )[123X.[133X
