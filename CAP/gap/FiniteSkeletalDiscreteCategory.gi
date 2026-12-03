@@ -152,6 +152,14 @@ InstallGlobalFunction( FiniteSkeletalDiscreteCategory,
         
     end );
     
+    ##
+    AddMorphismsOfExternalHom( D,
+      function( D, source, target )
+        
+        return [ IdentityMorphism( D, source ) ]{Filtered( [ 1 ], i -> IsEqualForObjects( D, source, target ) )};
+        
+    end );
+    
     if CAP_NAMED_ARGUMENTS.FinalizeCategory then
         
         Finalize( D );
