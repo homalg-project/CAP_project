@@ -1506,7 +1506,7 @@ InstallGlobalFunction( CAP_INTERNAL_ENHANCE_NAME_RECORD,
         if IsBound( current_rec.output_source_getter_string ) then
             
             current_rec.output_source_getter := EvalString( ReplacedStringViaRecord(
-                "{ arguments... } -> getter",
+                """{ arguments... } -> getter""",
                 rec(
                     arguments := current_rec.input_arguments_names,
                     getter := current_rec.output_source_getter_string,
@@ -1590,7 +1590,7 @@ InstallGlobalFunction( CAP_INTERNAL_ENHANCE_NAME_RECORD,
         if IsBound( current_rec.output_range_getter_string ) then
             
             current_rec.output_range_getter := EvalString( ReplacedStringViaRecord(
-                "{ arguments... } -> getter",
+                """{ arguments... } -> getter""",
                 rec(
                     arguments := current_rec.input_arguments_names,
                     getter := current_rec.output_range_getter_string,
