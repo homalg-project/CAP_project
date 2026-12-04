@@ -29,6 +29,7 @@ CAP_INTERNAL_CONSTRUCTIVE_CATEGORIES_RECORD.IsFiniteCategory :=
   DuplicateFreeList(
           Concatenation(
                   ListOfDefiningOperations( "IsObjectFiniteCategory" ),
+                  ListOfDefiningOperations( "IsLocallyFiniteCategory" ),
                   [ "SetOfMorphismsOfFiniteCategory" ] ) );
 
 CAP_INTERNAL_CONSTRUCTIVE_CATEGORIES_RECORD.IsFinitelyPresentedCategory :=
