@@ -95,12 +95,12 @@ AddDerivationToCAP( LeftCocartesianCodistributivityExpandingUsingMultiplicities,
                     "LeftCocartesianCodistributivityExpandingUsingMultiplicities by calling LeftCocartesianCodistributivityExpandingUsingMultiplicitiesWithGivenObjects with the WithGiven object(s)",
                     [
                         [ LeftCocartesianCodistributivityExpandingUsingMultiplicitiesWithGivenObjects, 1 ],
-                        [ TensorProductOnObjects, 3 ],
-                        [ DirectSum, 2 ],
+                        [ Coproduct, 3 ],
+                        [ DirectProduct, 2 ],
                     ],
   function( cat, a, L, M )
     
-    return LeftCocartesianCodistributivityExpandingUsingMultiplicitiesWithGivenObjects( cat, TensorProductOnObjects( cat, a, DirectSum( cat, Concatenation( List( [ 1 .. Length( L ) ], i -> ListWithIdenticalEntries( M[i], L[i] ) ) ) ) ), a, L, M, DirectSum( cat, List( Concatenation( List( [ 1 .. Length( L ) ], i -> ListWithIdenticalEntries( M[i], L[i] ) ) ), summand -> TensorProductOnObjects( cat, a, summand ) ) ) );
+    return LeftCocartesianCodistributivityExpandingUsingMultiplicitiesWithGivenObjects( cat, BinaryCoproduct( cat, a, DirectProduct( cat, Concatenation( List( [ 1 .. Length( L ) ], i -> ListWithIdenticalEntries( M[i], L[i] ) ) ) ) ), a, L, M, DirectProduct( cat, List( Concatenation( List( [ 1 .. Length( L ) ], i -> ListWithIdenticalEntries( M[i], L[i] ) ) ), summand -> BinaryCoproduct( cat, a, summand ) ) ) );
     
 end : is_with_given_derivation := true );
 
@@ -243,12 +243,12 @@ AddDerivationToCAP( LeftCocartesianCodistributivityFactoringUsingMultiplicities,
                     "LeftCocartesianCodistributivityFactoringUsingMultiplicities by calling LeftCocartesianCodistributivityFactoringUsingMultiplicitiesWithGivenObjects with the WithGiven object(s)",
                     [
                         [ LeftCocartesianCodistributivityFactoringUsingMultiplicitiesWithGivenObjects, 1 ],
-                        [ DirectSum, 2 ],
-                        [ TensorProductOnObjects, 3 ],
+                        [ DirectProduct, 2 ],
+                        [ Coproduct, 3 ],
                     ],
   function( cat, a, L, M )
     
-    return LeftCocartesianCodistributivityFactoringUsingMultiplicitiesWithGivenObjects( cat, DirectSum( cat, List( Concatenation( List( [ 1 .. Length( L ) ], i -> ListWithIdenticalEntries( M[i], L[i] ) ) ), summand -> TensorProductOnObjects( cat, a, summand ) ) ), a, L, M, TensorProductOnObjects( cat, a, DirectSum( cat, Concatenation( List( [ 1 .. Length( L ) ], i -> ListWithIdenticalEntries( M[i], L[i] ) ) ) ) ) );
+    return LeftCocartesianCodistributivityFactoringUsingMultiplicitiesWithGivenObjects( cat, DirectProduct( cat, List( Concatenation( List( [ 1 .. Length( L ) ], i -> ListWithIdenticalEntries( M[i], L[i] ) ) ), summand -> BinaryCoproduct( cat, a, summand ) ) ), a, L, M, BinaryCoproduct( cat, a, DirectProduct( cat, Concatenation( List( [ 1 .. Length( L ) ], i -> ListWithIdenticalEntries( M[i], L[i] ) ) ) ) ) );
     
 end : is_with_given_derivation := true );
 
@@ -391,12 +391,12 @@ AddDerivationToCAP( RightCocartesianCodistributivityExpandingUsingMultiplicities
                     "RightCocartesianCodistributivityExpandingUsingMultiplicities by calling RightCocartesianCodistributivityExpandingUsingMultiplicitiesWithGivenObjects with the WithGiven object(s)",
                     [
                         [ RightCocartesianCodistributivityExpandingUsingMultiplicitiesWithGivenObjects, 1 ],
-                        [ TensorProductOnObjects, 3 ],
-                        [ DirectSum, 2 ],
+                        [ Coproduct, 3 ],
+                        [ DirectProduct, 2 ],
                     ],
   function( cat, L, M, a )
     
-    return RightCocartesianCodistributivityExpandingUsingMultiplicitiesWithGivenObjects( cat, TensorProductOnObjects( cat, DirectSum( cat, Concatenation( List( [ 1 .. Length( L ) ], i -> ListWithIdenticalEntries( M[i], L[i] ) ) ) ), a ), L, M, a, DirectSum( cat, List( Concatenation( List( [ 1 .. Length( L ) ], i -> ListWithIdenticalEntries( M[i], L[i] ) ) ), summand -> TensorProductOnObjects( cat, summand, a ) ) ) );
+    return RightCocartesianCodistributivityExpandingUsingMultiplicitiesWithGivenObjects( cat, BinaryCoproduct( cat, DirectProduct( cat, Concatenation( List( [ 1 .. Length( L ) ], i -> ListWithIdenticalEntries( M[i], L[i] ) ) ) ), a ), L, M, a, DirectProduct( cat, List( Concatenation( List( [ 1 .. Length( L ) ], i -> ListWithIdenticalEntries( M[i], L[i] ) ) ), summand -> BinaryCoproduct( cat, summand, a ) ) ) );
     
 end : is_with_given_derivation := true );
 
@@ -539,12 +539,12 @@ AddDerivationToCAP( RightCocartesianCodistributivityFactoringUsingMultiplicities
                     "RightCocartesianCodistributivityFactoringUsingMultiplicities by calling RightCocartesianCodistributivityFactoringUsingMultiplicitiesWithGivenObjects with the WithGiven object(s)",
                     [
                         [ RightCocartesianCodistributivityFactoringUsingMultiplicitiesWithGivenObjects, 1 ],
-                        [ DirectSum, 2 ],
-                        [ TensorProductOnObjects, 3 ],
+                        [ DirectProduct, 2 ],
+                        [ Coproduct, 3 ],
                     ],
   function( cat, L, M, a )
     
-    return RightCocartesianCodistributivityFactoringUsingMultiplicitiesWithGivenObjects( cat, DirectSum( cat, List( Concatenation( List( [ 1 .. Length( L ) ], i -> ListWithIdenticalEntries( M[i], L[i] ) ) ), summand -> TensorProductOnObjects( cat, summand, a ) ) ), L, M, a, TensorProductOnObjects( cat, DirectSum( cat, Concatenation( List( [ 1 .. Length( L ) ], i -> ListWithIdenticalEntries( M[i], L[i] ) ) ) ), a ) );
+    return RightCocartesianCodistributivityFactoringUsingMultiplicitiesWithGivenObjects( cat, DirectProduct( cat, List( Concatenation( List( [ 1 .. Length( L ) ], i -> ListWithIdenticalEntries( M[i], L[i] ) ) ), summand -> BinaryCoproduct( cat, summand, a ) ) ), L, M, a, BinaryCoproduct( cat, DirectProduct( cat, Concatenation( List( [ 1 .. Length( L ) ], i -> ListWithIdenticalEntries( M[i], L[i] ) ) ) ), a ) );
     
 end : is_with_given_derivation := true );
 
