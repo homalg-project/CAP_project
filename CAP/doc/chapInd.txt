@@ -747,6 +747,7 @@
   [2XDeactivateCachingOfCategory[102X 1.9-2 
   [2XDeactivateDefaultCaching[102X 1.9-3 
   [2XDeactivateDerivationInfo[102X 8.1-3 
+  [2XDefiningTripleOfUnderlyingQuiver[102X, for IsCapCategory 1.4-14 
   [2XDerivationFunction[102X, for IsDerivedMethod 8.2-5 
   [2XDerivationGraph[102X, for IsOperationWeightList 8.4-3 
   [2XDerivationInfo[102X 8.1-1 

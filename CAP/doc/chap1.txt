@@ -525,6 +525,14 @@
   every  injective object in [23XC[123X is isomorphic to a finite direct sum over these
   objects.[133X
   
+  [1X1.4-14 DefiningTripleOfUnderlyingQuiver[101X
+  
+  [33X[1;0Y[29X[2XDefiningTripleOfUnderlyingQuiver[102X( [3XC[103X ) [32X attribute[133X
+  [6XReturns:[106X  [33X[0;10Ya pair[133X
+  
+  [33X[0;0YThe defining triple of the quiver underlying the finitely presented category
+  [3XC[103X.[133X
+  
   
   [1X1.5 [33X[0;0YLogic switcher[133X[101X
   
