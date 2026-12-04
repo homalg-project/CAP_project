@@ -10,9 +10,9 @@ SetPackageInfo( rec(
 
 PackageName := "CartesianCategories",
 Subtitle := "Cartesian and cocartesian categories and various subdoctrines",
-Version := "2026.12-02",
-Date := "2026-12-03",
-Date := "2026-12-03",
+Version := "2026.12-03",
+Date := "2026-12-04",
+Date := "2026-12-04",
 License := "GPL-2.0-or-later",
 
 Persons := [
