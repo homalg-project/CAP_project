@@ -261,6 +261,10 @@ BindGlobal( "CAP_INTERNAL_INSTALL_OPPOSITE_ADDS_FROM_CATEGORY",
                     
                     return Concatenation( "List( ", argument_name, ", x -> MorphismDatum( cat, x ) )" );
                     
+                elif filter = "list_of_pairs_o_morphisms" then
+                    
+                    return Concatenation( "List( ", argument_name, ", x -> Pair( MorphismDatum( cat, x[1] ), MorphismDatum( cat, x[2] ) ) )" );
+                    
                 elif filter = "list_of_integers_and_list_of_morphisms" then
                     
                     return Concatenation( "Pair( ", argument_name, "[1], List( ", argument_name, "[2], x -> MorphismDatum( cat, x ) ) )" );
@@ -333,6 +337,10 @@ BindGlobal( "CAP_INTERNAL_INSTALL_OPPOSITE_ADDS_FROM_CATEGORY",
                     output_source_getter := output_source_getter_string,
                     output_range_getter := output_range_getter_string,
                 ) );
+                
+            elif return_type = "list_for_defining_relations" then
+                
+                return_statement := "return List( result, quadruple -> NTuple( 4, quadruple[2], quadruple[1], Reversed( quadruple[3] ), Reversed( quadruple[4] ) ) );";
                 
             elif return_type = "list_of_morphisms" then
                 
