@@ -4307,6 +4307,25 @@ DeclareOperation( "AddRandomObjectByList",
 #! @Description
 #! The arguments are a category $C$ and a function $F$.
 #! This operation adds the given function $F$
+#! to the category for the basic operation `SetOfGeneratingLinearRelationsOfLinearCategory`.
+#! Optionally, a weight (default: 100) can be specified which should roughly correspond
+#! to the computational complexity of the function (lower weight = less complex = faster execution).
+#! $F: (  ) \mapsto \mathtt{SetOfGeneratingLinearRelationsOfLinearCategory}()$.
+#! @Returns nothing
+#! @Arguments C, F
+DeclareOperation( "AddSetOfGeneratingLinearRelationsOfLinearCategory",
+                  [ IsCapCategory, IsFunction ] );
+
+#! @Arguments C, F, weight
+DeclareOperation( "AddSetOfGeneratingLinearRelationsOfLinearCategory",
+                  [ IsCapCategory, IsFunction, IsInt ] );
+#! @EndGroup
+
+
+#! @BeginGroup
+#! @Description
+#! The arguments are a category $C$ and a function $F$.
+#! This operation adds the given function $F$
 #! to the category for the basic operation `SetOfGeneratingMorphismsOfCategory`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight = less complex = faster execution).
@@ -4318,6 +4337,25 @@ DeclareOperation( "AddSetOfGeneratingMorphismsOfCategory",
 
 #! @Arguments C, F, weight
 DeclareOperation( "AddSetOfGeneratingMorphismsOfCategory",
+                  [ IsCapCategory, IsFunction, IsInt ] );
+#! @EndGroup
+
+
+#! @BeginGroup
+#! @Description
+#! The arguments are a category $C$ and a function $F$.
+#! This operation adds the given function $F$
+#! to the category for the basic operation `SetOfGeneratingRelationsOfCategory`.
+#! Optionally, a weight (default: 100) can be specified which should roughly correspond
+#! to the computational complexity of the function (lower weight = less complex = faster execution).
+#! $F: (  ) \mapsto \mathtt{SetOfGeneratingRelationsOfCategory}()$.
+#! @Returns nothing
+#! @Arguments C, F
+DeclareOperation( "AddSetOfGeneratingRelationsOfCategory",
+                  [ IsCapCategory, IsFunction ] );
+
+#! @Arguments C, F, weight
+DeclareOperation( "AddSetOfGeneratingRelationsOfCategory",
                   [ IsCapCategory, IsFunction, IsInt ] );
 #! @EndGroup
 

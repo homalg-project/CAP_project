@@ -966,6 +966,78 @@ end );
 
 ###################################
 ##
+#! @Section SetOfGeneratingRelations
+##
+###################################
+
+#! @Description
+#!  Return a list of generating relations of the finitely generated category <A>C</A>.
+#! @Arguments C
+#! @Returns a list of pairs of a &CAP; category morphisms
+DeclareAttribute( "SetOfGeneratingRelationsOfCategory",
+        IsCapCategory );
+
+#! @Description
+#!  Return a list of generating relations of the finitely generated category <A>C</A>.
+#!  The corresponding &CAP; operation is <C>SetOfGeneratingRelationsOfCategory</C>.
+#! @Arguments C
+#! @Returns a list of pairs of a &CAP; category morphisms
+DeclareAttribute( "SetOfGeneratingRelations", IsCapCategory );
+
+CapJitAddTypeSignature( "SetOfGeneratingRelations", [ IsCapCategory ],
+  function ( input_types )
+
+    return CapJitDataTypeOfListOf( CapJitDataTypeOfNTupleOf( 2, CapJitDataTypeOfMorphismOfCategory( input_types[1].category ) ) );
+
+end );
+
+DeclareAttribute( "SetOfGeneratingRelationsAsUnresolvableAttribute", IsCapCategory );
+
+CapJitAddTypeSignature( "SetOfGeneratingRelationsAsUnresolvableAttribute", [ IsCapCategory ],
+  function ( input_types )
+
+    return CapJitDataTypeOfListOf( CapJitDataTypeOfNTupleOf( 2, CapJitDataTypeOfMorphismOfCategory( input_types[1].category ) ) );
+
+end );
+
+###################################
+##
+#! @Section SetOfGeneratingLinearRelations
+##
+###################################
+
+#! @Description
+#!  Return a list of generating relations of the finitely generated linear category <A>C</A>.
+#! @Arguments C
+#! @Returns a list of a &CAP; category morphisms
+DeclareAttribute( "SetOfGeneratingLinearRelationsOfLinearCategory",
+        IsCapCategory );
+
+#! @Description
+#!  Return a list of generating relations of the finitely generated linear category <A>C</A>.
+#!  The corresponding &CAP; operation is <C>SetOfGeneratingLinearRelationsOfLinearCategory</C>.
+#! @Arguments C
+#! @Returns a list of a &CAP; category morphisms
+DeclareAttribute( "SetOfGeneratingLinearRelations", IsCapCategory );
+
+CapJitAddTypeSignature( "SetOfGeneratingLinearRelations", [ IsCapCategory ],
+  function ( input_types )
+
+    return CapJitDataTypeOfListOf( CapJitDataTypeOfMorphismOfCategory( input_types[1].category ) );
+
+end );
+
+DeclareAttribute( "SetOfGeneratingLinearRelationsAsUnresolvableAttribute", IsCapCategory );
+
+CapJitAddTypeSignature( "SetOfGeneratingLinearRelationsAsUnresolvableAttribute", [ IsCapCategory ],
+  function ( input_types )
+
+    return CapJitDataTypeOfListOf( CapJitDataTypeOfMorphismOfCategory( input_types[1].category ) );
+
+end );
+
+###################################
+##
 #! @Section Homomorphism structures
 ##
 ###################################
