@@ -110,6 +110,22 @@ InstallGlobalFunction( CAP_INTERNAL_CONSTRUCTOR_FOR_TERMINAL_CATEGORY,
         
     end, 1 );
     
+    ##
+    AddBasisOfExternalHom( T,
+      function( T, object_1, object_2 )
+        
+        return CapJitTypedExpression( [ ], {} -> CAP_INTERNAL_GET_DATA_TYPE_FROM_STRING( "list_of_morphisms", T ) );
+        
+    end );
+    
+    ##
+    AddCoefficientsOfMorphism( T,
+      function( T, morphism )
+        
+        return CapJitTypedExpression( [ ], {} -> CAP_INTERNAL_GET_DATA_TYPE_FROM_STRING( "list_of_elements_of_commutative_semiring_of_linear_structure", T ) );
+        
+    end );
+    
     return T;
     
 end ) );
@@ -258,6 +274,30 @@ InstallGlobalFunction( TerminalCategoryWithSingleObject, FunctionWithNamedArgume
     end );
     
     ##
+    AddSetOfGeneratingMorphismsOfCategory( T,
+      function( T )
+        
+        return CapJitTypedExpression( [ ], {} -> CAP_INTERNAL_GET_DATA_TYPE_FROM_STRING( "list_of_morphisms", T ) );
+        
+    end );
+    
+    ##
+    AddSetOfDefiningRelationsOfCategory( T,
+      function( T )
+        
+        return CapJitTypedExpression( [ ], {} -> CAP_INTERNAL_GET_DATA_TYPE_FROM_STRING( "list_for_defining_relations", T ) );
+        
+    end );
+    
+    ##
+    AddSetOfDefiningLinearRelationsOfLinearCategory( T,
+      function( T )
+        
+        return CapJitTypedExpression( [ ], {} -> CAP_INTERNAL_GET_DATA_TYPE_FROM_STRING( "list_of_morphisms", T ) );
+        
+    end );
+    
+    ##
     AddMorphismsOfExternalHom( T,
       function( T, object_1, object_2 )
         
@@ -282,6 +322,26 @@ InstallMethodForCompilerForCAP( SetOfObjects,
   function( T )
     
     return SetOfObjectsOfCategory( T );
+    
+end );
+
+##
+InstallMethodForCompilerForCAP( SetOfGeneratingMorphisms,
+        [ IsCapTerminalCategoryWithSingleObject ],
+        
+  function( T )
+    
+    return SetOfGeneratingMorphismsOfCategory( T );
+    
+end );
+
+##
+InstallMethodForCompilerForCAP( SetOfDefiningRelations,
+        [ IsCapTerminalCategoryWithSingleObject ],
+        
+  function( T )
+    
+    return SetOfDefiningRelationsOfCategory( T );
     
 end );
 
