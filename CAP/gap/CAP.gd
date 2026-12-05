@@ -199,12 +199,28 @@ DeclareProperty( "IsLocallyFiniteCategory",
 AddCategoricalProperty( [ "IsLocallyFiniteCategory", "IsLocallyFiniteCategory" ] );
 
 #! @Description
+#!  The (evil) property of <A>C</A> being a finitely generated.
+#! @Arguments C
+DeclareProperty( "IsFinitelyGeneratedCategory",
+        IsCapCategory );
+
+AddCategoricalProperty( [ "IsFinitelyGeneratedCategory", "IsFinitelyGeneratedCategory" ] );
+
+#! @Description
 #!  The (evil) property of <A>C</A> being a finitely presented.
 #! @Arguments C
 DeclareProperty( "IsFinitelyPresentedCategory",
         IsCapCategory );
 
 AddCategoricalProperty( [ "IsFinitelyPresentedCategory", "IsFinitelyPresentedCategory" ] );
+
+#! @Description
+#!  The (evil) property of <A>C</A> being a finitely presented.
+#! @Arguments C
+DeclareProperty( "IsFinitelyPresentedLinearCategory",
+        IsCapCategory );
+
+AddCategoricalProperty( [ "IsFinitelyPresentedLinearCategory", "IsFinitelyPresentedLinearCategory" ] );
 
 #! @Description
 #!  The property of the category <A>C</A> being equipped with a homomorphism structure.
