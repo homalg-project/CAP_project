@@ -10,9 +10,9 @@ SetPackageInfo( rec(
 
 PackageName := "CartesianCategories",
 Subtitle := "Cartesian and cocartesian categories and various subdoctrines",
-Version := "2026.12-04",
-Date := "2026-12-04",
-Date := "2026-12-04",
+Version := "2026.12-05",
+Date := "2026-12-05",
+Date := "2026-12-05",
 License := "GPL-2.0-or-later",
 
 Persons := [
@@ -99,24 +99,13 @@ Dependencies := rec(
   GAP := ">= 4.13.0",
   NeededOtherPackages := [
                 [ "CAP", ">= 2026.06-01" ],
+                [ "MonoidalCategories", ">= 2026.08-02" ],
                 ],
   SuggestedOtherPackages := [ ],
   ExternalConditions := [ ],
 ),
 
 Extensions := [
-  rec(
-    needed := [ [ "MonoidalCategories", ">= 2026.08-02" ] ],
-    filename := "gap/Tools.gi",
-  ),
-  rec(
-    needed := [ [ "MonoidalCategories", ">= 2026.08-02" ] ],
-    filename := "gap/SymmetricCocartesianCategoriesDerivedMethods_extra.gi",
-  ),
-  rec(
-    needed := [ [ "MonoidalCategories", ">= 2026.08-02" ] ],
-    filename := "gap/SymmetricCartesianCategoriesDerivedMethods_extra.gi",
-  ),
 ],
 
 AvailabilityTest := function()
