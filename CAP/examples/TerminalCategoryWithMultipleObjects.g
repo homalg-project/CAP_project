@@ -156,4 +156,6 @@ Coproduct( T, [ ] );
 #! <A zero object in TerminalCategoryWithMultipleObjects( )>
 Coequalizer( T, z, [ ] );
 #! <A zero object in TerminalCategoryWithMultipleObjects( )>
+Top := Opposite( T );
+#! Opposite( TerminalCategoryWithMultipleObjects( ) )
 #! @EndExample
