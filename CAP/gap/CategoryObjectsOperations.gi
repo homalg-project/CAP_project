@@ -133,16 +133,6 @@ InstallMethod( SetOfObjectsAsUnresolvableAttribute,
   SetOfObjectsOfCategory );
 
 ##
-InstallMethodForCompilerForCAP( SetOfObjects,
-        [ WasCreatedAsOppositeCategory ],
-        
-  function( cat_op )
-    
-    return List( SetOfObjects( OppositeCategory( cat_op ) ), obj -> ObjectConstructor( cat_op, obj ) );
-    
-end );
-
-##
 InstallMethod( RandomObject, [ IsCapCategory, IsInt ], RandomObjectByInteger );
 
 ##

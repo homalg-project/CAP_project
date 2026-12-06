@@ -593,6 +593,17 @@ InstallMethod( Opposite,
     
 end ) );
 
+##
+InstallMethodForCompilerForCAP( SetOfObjects,
+        "for an opposite category",
+        [ WasCreatedAsOppositeCategory ],
+        
+  function( op_cat )
+    
+    return SetOfObjectsOfCategory( op_cat );
+    
+end );
+
 ##################################
 ##
 ## Methods
