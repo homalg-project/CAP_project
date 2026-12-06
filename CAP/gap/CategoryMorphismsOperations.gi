@@ -428,6 +428,12 @@ InstallMethod( SetOfGeneratingMorphismsAsUnresolvableAttribute,
   SetOfGeneratingMorphismsOfCategory );
 
 ##
+InstallMethod( SetOfDefiningRelationsAsUnresolvableAttribute,
+        [ IsCapCategory ],
+        
+  SetOfDefiningRelationsOfCategory );
+
+##
 InstallMethod( SetOfMorphisms,
         [ IsCapCategory ],
         

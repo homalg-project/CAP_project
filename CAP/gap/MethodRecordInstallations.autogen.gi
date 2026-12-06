@@ -6693,17 +6693,17 @@ InstallMethod( AddRandomObjectByList,
     )
 );
 
-## SetOfGeneratingLinearRelationsOfLinearCategory
-InstallMethod( AddSetOfGeneratingLinearRelationsOfLinearCategory,
+## SetOfDefiningLinearRelationsOfLinearCategory
+InstallMethod( AddSetOfDefiningLinearRelationsOfLinearCategory,
                [ IsCapCategory, IsFunction ],
                
   function( category, func )
     
-    AddCapOperation( "SetOfGeneratingLinearRelationsOfLinearCategory", category, func, -1 );
+    AddCapOperation( "SetOfDefiningLinearRelationsOfLinearCategory", category, func, -1 );
     
 end );
 
-InstallMethod( AddSetOfGeneratingLinearRelationsOfLinearCategory,
+InstallMethod( AddSetOfDefiningLinearRelationsOfLinearCategory,
                [ IsCapCategory, IsFunction, IsInt ],
                
     FunctionWithNamedArguments(
@@ -6712,7 +6712,32 @@ InstallMethod( AddSetOfGeneratingLinearRelationsOfLinearCategory,
         ],
         function( CAP_NAMED_ARGUMENTS, category, func, weight )
             
-            AddCapOperation( "SetOfGeneratingLinearRelationsOfLinearCategory", category, func, weight : IsPrecompiledDerivation := CAP_NAMED_ARGUMENTS.IsPrecompiledDerivation );
+            AddCapOperation( "SetOfDefiningLinearRelationsOfLinearCategory", category, func, weight : IsPrecompiledDerivation := CAP_NAMED_ARGUMENTS.IsPrecompiledDerivation );
+            
+        end
+    )
+);
+
+## SetOfDefiningRelationsOfCategory
+InstallMethod( AddSetOfDefiningRelationsOfCategory,
+               [ IsCapCategory, IsFunction ],
+               
+  function( category, func )
+    
+    AddCapOperation( "SetOfDefiningRelationsOfCategory", category, func, -1 );
+    
+end );
+
+InstallMethod( AddSetOfDefiningRelationsOfCategory,
+               [ IsCapCategory, IsFunction, IsInt ],
+               
+    FunctionWithNamedArguments(
+        [
+            [ "IsPrecompiledDerivation", false ],
+        ],
+        function( CAP_NAMED_ARGUMENTS, category, func, weight )
+            
+            AddCapOperation( "SetOfDefiningRelationsOfCategory", category, func, weight : IsPrecompiledDerivation := CAP_NAMED_ARGUMENTS.IsPrecompiledDerivation );
             
         end
     )
@@ -6738,31 +6763,6 @@ InstallMethod( AddSetOfGeneratingMorphismsOfCategory,
         function( CAP_NAMED_ARGUMENTS, category, func, weight )
             
             AddCapOperation( "SetOfGeneratingMorphismsOfCategory", category, func, weight : IsPrecompiledDerivation := CAP_NAMED_ARGUMENTS.IsPrecompiledDerivation );
-            
-        end
-    )
-);
-
-## SetOfGeneratingRelationsOfCategory
-InstallMethod( AddSetOfGeneratingRelationsOfCategory,
-               [ IsCapCategory, IsFunction ],
-               
-  function( category, func )
-    
-    AddCapOperation( "SetOfGeneratingRelationsOfCategory", category, func, -1 );
-    
-end );
-
-InstallMethod( AddSetOfGeneratingRelationsOfCategory,
-               [ IsCapCategory, IsFunction, IsInt ],
-               
-    FunctionWithNamedArguments(
-        [
-            [ "IsPrecompiledDerivation", false ],
-        ],
-        function( CAP_NAMED_ARGUMENTS, category, func, weight )
-            
-            AddCapOperation( "SetOfGeneratingRelationsOfCategory", category, func, weight : IsPrecompiledDerivation := CAP_NAMED_ARGUMENTS.IsPrecompiledDerivation );
             
         end
     )
