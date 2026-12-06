@@ -619,6 +619,17 @@ InstallMethodForCompilerForCAP( SetOfGeneratingMorphisms,
     
 end );
 
+##
+InstallMethodForCompilerForCAP( SetOfDefiningRelations,
+        "for an opposite category",
+        [ WasCreatedAsOppositeCategory ],
+        
+  function( op_cat )
+    
+    return SetOfDefiningRelationsOfCategory( op_cat );
+    
+end );
+
 ##################################
 ##
 ## Methods

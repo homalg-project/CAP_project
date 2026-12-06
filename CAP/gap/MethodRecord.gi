@@ -45,16 +45,16 @@ SetOfGeneratingMorphismsOfCategory := rec(
   dual_operation := "SetOfGeneratingMorphismsOfCategory",
 ),
 
-SetOfGeneratingRelationsOfCategory := rec(
+SetOfDefiningRelationsOfCategory := rec(
   filter_list := [ "category" ],
-  return_type := "list_of_lists_of_morphisms",
-  dual_operation := "SetOfGeneratingRelationsOfCategory",
+  return_type := "list_for_defining_relations",
+  dual_operation := "SetOfDefiningRelationsOfCategory",
 ),
 
-SetOfGeneratingLinearRelationsOfLinearCategory := rec(
+SetOfDefiningLinearRelationsOfLinearCategory := rec(
   filter_list := [ "category" ],
   return_type := "list_of_morphisms",
-  dual_operation := "SetOfGeneratingLinearRelationsOfLinearCategory",
+  dual_operation := "SetOfDefiningLinearRelationsOfLinearCategory",
 ),
 
 LiftAlongMonomorphism := rec(

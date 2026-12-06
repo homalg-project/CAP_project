@@ -227,6 +227,17 @@ InstallMethod( ReinterpretationOfCategory,
         
     fi;
     
+    if "SetOfDefiningRelationsOfCategory" in list_of_operations_to_install then
+        
+        AddSetOfDefiningRelationsOfCategory( D,
+          function( D )
+            
+            return SetOfDefiningRelationsOfCategory( ModelingCategory( D ) );
+            
+        end, OperationWeight( C, "SetOfDefiningRelationsOfCategory" ) );
+        
+    fi;
+    
     if "MorphismsOfExternalHom" in list_of_operations_to_install then
         
         AddMorphismsOfExternalHom( D,

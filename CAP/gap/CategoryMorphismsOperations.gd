@@ -966,43 +966,59 @@ end );
 
 ###################################
 ##
-#! @Section SetOfGeneratingRelations
+#! @Section SetOfDefiningRelations
 ##
 ###################################
 
 #! @Description
-#!  Return a list of generating relations of the finitely generated category <A>C</A>.
+#!  Return a list of quadruples where the first two entries are integers
+#!  (for the indices of the source and target objects as listed in <C>SetOfObjectsOfCategory</C>)
+#!  and the third and fourth entries are (possibly) empty list of integers
+#!  (for the indices of the generating morphisms listed in <C>SetOfGeneratingMorphismsOfCategory</C>).
 #! @Arguments C
-#! @Returns a list of pairs of a &CAP; category morphisms
-DeclareAttribute( "SetOfGeneratingRelationsOfCategory",
+#! @Returns a list of quadruples
+DeclareAttribute( "SetOfDefiningRelationsOfCategory",
         IsCapCategory );
 
 #! @Description
-#!  Return a list of generating relations of the finitely generated category <A>C</A>.
-#!  The corresponding &CAP; operation is <C>SetOfGeneratingRelationsOfCategory</C>.
+#!  Return a list of quadruples where the first two entries are integers
+#!  (for the indices of the source and target objects as listed in <C>SetOfObjectsOfCategory</C>)
+#!  and the third and fourth entries are (possibly) empty list of integers
+#!  (for the indices of the generating morphisms listed in <C>SetOfGeneratingMorphismsOfCategory</C>).
+#!  The corresponding &CAP; operation is <C>SetOfDefiningRelationsOfCategory</C>.
 #! @Arguments C
-#! @Returns a list of pairs of a &CAP; category morphisms
-DeclareAttribute( "SetOfGeneratingRelations", IsCapCategory );
+#! @Returns a list of quadruples
+DeclareAttribute( "SetOfDefiningRelations", IsCapCategory );
 
-CapJitAddTypeSignature( "SetOfGeneratingRelations", [ IsCapCategory ],
+CapJitAddTypeSignature( "SetOfDefiningRelations", [ IsCapCategory ],
   function ( input_types )
-
-    return CapJitDataTypeOfListOf( CapJitDataTypeOfNTupleOf( 2, CapJitDataTypeOfMorphismOfCategory( input_types[1].category ) ) );
-
+    local integer, list_of_integers;
+    
+    integer := rec( filter := IsInt );
+    
+    list_of_integers := CapJitDataTypeOfListOf( integer );
+    
+    return CapJitDataTypeOfListOf( CapJitDataTypeOfNTupleOf( 4, integer, integer, list_of_integers, list_of_integers ) );
+    
 end );
 
-DeclareAttribute( "SetOfGeneratingRelationsAsUnresolvableAttribute", IsCapCategory );
+DeclareAttribute( "SetOfDefiningRelationsAsUnresolvableAttribute", IsCapCategory );
 
-CapJitAddTypeSignature( "SetOfGeneratingRelationsAsUnresolvableAttribute", [ IsCapCategory ],
+CapJitAddTypeSignature( "SetOfDefiningRelationsAsUnresolvableAttribute", [ IsCapCategory ],
   function ( input_types )
-
-    return CapJitDataTypeOfListOf( CapJitDataTypeOfNTupleOf( 2, CapJitDataTypeOfMorphismOfCategory( input_types[1].category ) ) );
-
+    local integer, list_of_integers;
+    
+    integer := rec( filter := IsInt );
+    
+    list_of_integers := CapJitDataTypeOfListOf( integer );
+    
+    return CapJitDataTypeOfListOf( CapJitDataTypeOfNTupleOf( 4, integer, integer, list_of_integers, list_of_integers ) );
+    
 end );
 
 ###################################
 ##
-#! @Section SetOfGeneratingLinearRelations
+#! @Section SetOfDefiningLinearRelations
 ##
 ###################################
 
@@ -1010,31 +1026,31 @@ end );
 #!  Return a list of generating relations of the finitely generated linear category <A>C</A>.
 #! @Arguments C
 #! @Returns a list of a &CAP; category morphisms
-DeclareAttribute( "SetOfGeneratingLinearRelationsOfLinearCategory",
+DeclareAttribute( "SetOfDefiningLinearRelationsOfLinearCategory",
         IsCapCategory );
 
 #! @Description
 #!  Return a list of generating relations of the finitely generated linear category <A>C</A>.
-#!  The corresponding &CAP; operation is <C>SetOfGeneratingLinearRelationsOfLinearCategory</C>.
+#!  The corresponding &CAP; operation is <C>SetOfDefiningLinearRelationsOfLinearCategory</C>.
 #! @Arguments C
 #! @Returns a list of a &CAP; category morphisms
-DeclareAttribute( "SetOfGeneratingLinearRelations", IsCapCategory );
+DeclareAttribute( "SetOfDefiningLinearRelations", IsCapCategory );
 
-CapJitAddTypeSignature( "SetOfGeneratingLinearRelations", [ IsCapCategory ],
-  function ( input_types )
+#CapJitAddTypeSignature( "SetOfDefiningLinearRelations", [ IsCapCategory ],
+#  function ( input_types )
+#    
+#    #TODO
+#    
+#end );
 
-    return CapJitDataTypeOfListOf( CapJitDataTypeOfMorphismOfCategory( input_types[1].category ) );
+DeclareAttribute( "SetOfDefiningLinearRelationsAsUnresolvableAttribute", IsCapCategory );
 
-end );
-
-DeclareAttribute( "SetOfGeneratingLinearRelationsAsUnresolvableAttribute", IsCapCategory );
-
-CapJitAddTypeSignature( "SetOfGeneratingLinearRelationsAsUnresolvableAttribute", [ IsCapCategory ],
-  function ( input_types )
-
-    return CapJitDataTypeOfListOf( CapJitDataTypeOfMorphismOfCategory( input_types[1].category ) );
-
-end );
+#CapJitAddTypeSignature( "SetOfDefiningLinearRelationsOfLinearCategory", [ IsCapCategory ],
+#  function ( input_types )
+#    
+#    #TODO
+#    
+#end );
 
 ###################################
 ##

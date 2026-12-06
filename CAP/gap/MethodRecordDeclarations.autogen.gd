@@ -4307,17 +4307,36 @@ DeclareOperation( "AddRandomObjectByList",
 #! @Description
 #! The arguments are a category $C$ and a function $F$.
 #! This operation adds the given function $F$
-#! to the category for the basic operation `SetOfGeneratingLinearRelationsOfLinearCategory`.
+#! to the category for the basic operation `SetOfDefiningLinearRelationsOfLinearCategory`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight = less complex = faster execution).
-#! $F: (  ) \mapsto \mathtt{SetOfGeneratingLinearRelationsOfLinearCategory}()$.
+#! $F: (  ) \mapsto \mathtt{SetOfDefiningLinearRelationsOfLinearCategory}()$.
 #! @Returns nothing
 #! @Arguments C, F
-DeclareOperation( "AddSetOfGeneratingLinearRelationsOfLinearCategory",
+DeclareOperation( "AddSetOfDefiningLinearRelationsOfLinearCategory",
                   [ IsCapCategory, IsFunction ] );
 
 #! @Arguments C, F, weight
-DeclareOperation( "AddSetOfGeneratingLinearRelationsOfLinearCategory",
+DeclareOperation( "AddSetOfDefiningLinearRelationsOfLinearCategory",
+                  [ IsCapCategory, IsFunction, IsInt ] );
+#! @EndGroup
+
+
+#! @BeginGroup
+#! @Description
+#! The arguments are a category $C$ and a function $F$.
+#! This operation adds the given function $F$
+#! to the category for the basic operation `SetOfDefiningRelationsOfCategory`.
+#! Optionally, a weight (default: 100) can be specified which should roughly correspond
+#! to the computational complexity of the function (lower weight = less complex = faster execution).
+#! $F: (  ) \mapsto \mathtt{SetOfDefiningRelationsOfCategory}()$.
+#! @Returns nothing
+#! @Arguments C, F
+DeclareOperation( "AddSetOfDefiningRelationsOfCategory",
+                  [ IsCapCategory, IsFunction ] );
+
+#! @Arguments C, F, weight
+DeclareOperation( "AddSetOfDefiningRelationsOfCategory",
                   [ IsCapCategory, IsFunction, IsInt ] );
 #! @EndGroup
 
@@ -4337,25 +4356,6 @@ DeclareOperation( "AddSetOfGeneratingMorphismsOfCategory",
 
 #! @Arguments C, F, weight
 DeclareOperation( "AddSetOfGeneratingMorphismsOfCategory",
-                  [ IsCapCategory, IsFunction, IsInt ] );
-#! @EndGroup
-
-
-#! @BeginGroup
-#! @Description
-#! The arguments are a category $C$ and a function $F$.
-#! This operation adds the given function $F$
-#! to the category for the basic operation `SetOfGeneratingRelationsOfCategory`.
-#! Optionally, a weight (default: 100) can be specified which should roughly correspond
-#! to the computational complexity of the function (lower weight = less complex = faster execution).
-#! $F: (  ) \mapsto \mathtt{SetOfGeneratingRelationsOfCategory}()$.
-#! @Returns nothing
-#! @Arguments C, F
-DeclareOperation( "AddSetOfGeneratingRelationsOfCategory",
-                  [ IsCapCategory, IsFunction ] );
-
-#! @Arguments C, F, weight
-DeclareOperation( "AddSetOfGeneratingRelationsOfCategory",
                   [ IsCapCategory, IsFunction, IsInt ] );
 #! @EndGroup
 

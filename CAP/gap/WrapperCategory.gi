@@ -242,6 +242,39 @@ InstallMethod( WrappingFunctor,
     
 end );
 
+##
+InstallMethodForCompilerForCAP( SetOfObjects,
+        "for a wrapper category",
+        [ IsWrapperCapCategory ],
+        
+  function( W )
+    
+    return SetOfObjectsOfCategory( W );
+    
+end );
+
+##
+InstallMethodForCompilerForCAP( SetOfGeneratingMorphisms,
+        "for a wrapper category",
+        [ IsWrapperCapCategory ],
+        
+  function( W )
+    
+    return SetOfGeneratingMorphismsOfCategory( W );
+    
+end );
+
+##
+InstallMethodForCompilerForCAP( SetOfDefiningRelations,
+        "for a wrapper category",
+        [ IsWrapperCapCategory ],
+        
+  function( W )
+    
+    return SetOfDefiningRelationsOfCategory( W );
+    
+end );
+
 ##################################
 ##
 ## View & Display
