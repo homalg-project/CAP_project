@@ -432,6 +432,12 @@ InstallMethod( SetOfMorphisms,
 end );
 
 ##
+InstallMethod( SetOfGeneratingMorphismsAsUnresolvableAttribute,
+        [ IsCapCategory ],
+        
+  SetOfGeneratingMorphismsOfCategory );
+
+##
 InstallMethod( HomStructure,
                [ IsCapCategoryMorphism, IsCapCategoryMorphism ],
                
