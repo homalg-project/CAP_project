@@ -575,8 +575,6 @@ InstallGlobalFunction( CAP_JIT_INTERNAL_INFERRED_DATA_TYPES, function ( tree, in
                         
                     fi;
                     
-                    data_type := tree.data_type;
-                    
                 fi;
                 
                 data_type := tree.data_type;
