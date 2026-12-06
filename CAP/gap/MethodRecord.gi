@@ -31,30 +31,54 @@ SetOfObjectsOfCategory := rec(
   filter_list := [ "category" ],
   return_type := "list_of_objects",
   dual_operation := "SetOfObjectsOfCategory",
+  dual_preprocessor_func :=
+    function( op_cat )
+      local cat;
+      cat := OppositeCategory( op_cat );
+      return [ cat, List( SetOfObjectsOfCategory( cat ), obj -> ObjectConstructor( op_cat, obj ) ) ];
+  end,
 ),
 
 SetOfMorphismsOfFiniteCategory := rec(
   filter_list := [ "category" ],
   return_type := "list_of_morphisms",
   dual_operation := "SetOfMorphismsOfFiniteCategory",
+  dual_preprocessor_func :=
+    function( op_cat )
+      local cat;
+      cat := OppositeCategory( op_cat );
+      return [ cat, List( SetOfMorphismsOfFiniteCategory( cat ), mor -> MorphismConstructor( op_cat, ObjectConstructor( op_cat, Range( mor ) ), mor, ObjectConstructor( op_cat, Source( mor ) ) ) ) ];
+  end,
 ),
 
 SetOfGeneratingMorphismsOfCategory := rec(
   filter_list := [ "category" ],
   return_type := "list_of_morphisms",
   dual_operation := "SetOfGeneratingMorphismsOfCategory",
+  dual_preprocessor_func :=
+    function( op_cat )
+      local cat;
+      cat := OppositeCategory( op_cat );
+      return [ cat, List( SetOfGeneratingMorphismsOfCategory( cat ), mor -> MorphismConstructor( op_cat, ObjectConstructor( op_cat, Range( mor ) ), mor, ObjectConstructor( op_cat, Source( mor ) ) ) ) ];
+  end,
 ),
 
-SetOfGeneratingRelationsOfCategory := rec(
+SetOfDefiningRelationsOfCategory := rec(
   filter_list := [ "category" ],
-  return_type := "list_of_lists_of_morphisms",
-  dual_operation := "SetOfGeneratingRelationsOfCategory",
+  return_type := "list_for_defining_relations",
+  dual_operation := "SetOfDefiningRelationsOfCategory",
+  dual_preprocessor_func :=
+    function( op_cat )
+      local cat;
+      cat := OppositeCategory( op_cat );
+      return [ cat, List( SetOfDefiningRelationsOfCategory( cat ), quadruple -> NTuple( 4, quadruple[2], quadruple[1], Reversed( quadruple[3] ), Reversed( quadruple[4] ) ) ) ];
+  end,
 ),
 
-SetOfGeneratingLinearRelationsOfLinearCategory := rec(
+SetOfDefiningLinearRelationsOfLinearCategory := rec(
   filter_list := [ "category" ],
   return_type := "list_of_morphisms",
-  dual_operation := "SetOfGeneratingLinearRelationsOfLinearCategory",
+  dual_operation := "SetOfDefiningLinearRelationsOfLinearCategory",
 ),
 
 LiftAlongMonomorphism := rec(

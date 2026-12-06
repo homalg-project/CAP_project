@@ -55,4 +55,10 @@ Coproduct( T, [ ] );
 #! <A zero object in TerminalCategoryWithSingleObject( )>
 Coequalizer( T, z, [ ] );
 #! <A zero object in TerminalCategoryWithSingleObject( )>
+SetOfDefiningRelations( T );
+#! [ ]
+Top := Opposite( T );
+#! Opposite( TerminalCategoryWithSingleObject( ) )
+SetOfDefiningRelationsOfCategory( Top );
+#! [ ]
 #! @EndExample

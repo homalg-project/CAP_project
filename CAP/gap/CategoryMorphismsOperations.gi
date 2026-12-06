@@ -422,6 +422,18 @@ InstallMethod( PostCompose,
 end );
 
 ##
+InstallMethod( SetOfGeneratingMorphismsAsUnresolvableAttribute,
+        [ IsCapCategory ],
+        
+  SetOfGeneratingMorphismsOfCategory );
+
+##
+InstallMethod( SetOfDefiningRelationsAsUnresolvableAttribute,
+        [ IsCapCategory ],
+        
+  SetOfDefiningRelationsOfCategory );
+
+##
 InstallMethod( SetOfMorphisms,
         [ IsCapCategory ],
         
