@@ -99,27 +99,6 @@ AddDerivationToCAP( SetOfGeneratingMorphismsOfCategory,
 end : CategoryGetters := rec( cat := OppositeCategory ),
       CategoryFilter := HasOppositeCategory );
 
-##
-AddDerivationToCAP( SetOfGeneratingMorphismsOfCategory,
-        "SetOfGeneratingMorphismsOfCategory for a reinterpreted category",
-        [ [ SetOfGeneratingMorphismsOfCategory, 1, ModelingCategory ] ],
-        
-  function( cat )
-    local modeling_category, generating_morphisms;
-    
-    modeling_category := ModelingCategory( cat );
-    
-    generating_morphisms := SetOfGeneratingMorphismsOfCategory( modeling_category );
-    
-    return List( generating_morphisms, mor ->
-                 ReinterpretationOfMorphism( cat,
-                         ReinterpretationOfObject( cat, Source( mor ) ),
-                         mor,
-                         ReinterpretationOfObject( cat, Target( mor ) ) ) );
-    
-end : CategoryGetters := rec( modeling_category := ModelingCategory ),
-      CategoryFilter := HasModelingCategory );
-
 ###########################
 ##
 ## In a preadditive category

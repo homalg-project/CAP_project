@@ -42,13 +42,13 @@ CAP_INTERNAL_CONSTRUCTIVE_CATEGORIES_RECORD.IsFinitelyPresentedCategory :=
   DuplicateFreeList(
           Concatenation(
                   ListOfDefiningOperations( "IsFinitelyGeneratedCategory" ),
-                  [ "SetOfGeneratingRelationsOfCategory" ] ) );
+                  [ "SetOfDefiningRelationsOfCategory" ] ) );
 
 CAP_INTERNAL_CONSTRUCTIVE_CATEGORIES_RECORD.IsFinitelyPresentedLinearCategory :=
   DuplicateFreeList(
           Concatenation(
                   ListOfDefiningOperations( "IsFinitelyGeneratedCategory" ),
-                  [ "SetOfGeneratingLinearRelationsOfLinearCategory" ] ) );
+                  [ "SetOfDefiningLinearRelationsOfLinearCategory" ] ) );
 
 CAP_INTERNAL_CONSTRUCTIVE_CATEGORIES_RECORD.IsEquippedWithHomomorphismStructure := Concatenation(
     ListOfDefiningOperations( "IsCapCategory" ),

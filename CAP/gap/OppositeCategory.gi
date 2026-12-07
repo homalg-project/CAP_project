@@ -350,6 +350,10 @@ BindGlobal( "CAP_INTERNAL_INSTALL_OPPOSITE_ADDS_FROM_CATEGORY",
                 
                 return_statement := "return result;";
 
+            elif return_type = "list_for_defining_relations" then
+                
+                return_statement := "return List( result, quadruple -> NTuple( 4, quadruple[2], quadruple[1], Reversed( quadruple[3] ), Reversed( quadruple[4] ) ) );";
+                
             else
                 
                 Error( "this case is not handled yet" );
@@ -592,6 +596,39 @@ InstallMethod( Opposite,
                 FinalizeCategory := CAP_NAMED_ARGUMENTS.FinalizeCategory );
     
 end ) );
+
+##
+InstallMethodForCompilerForCAP( SetOfObjects,
+        "for an opposite category",
+        [ WasCreatedAsOppositeCategory ],
+        
+  function( op_cat )
+    
+    return SetOfObjectsOfCategory( op_cat );
+    
+end );
+
+##
+InstallMethodForCompilerForCAP( SetOfGeneratingMorphisms,
+        "for an opposite category",
+        [ WasCreatedAsOppositeCategory ],
+        
+  function( op_cat )
+    
+    return SetOfGeneratingMorphismsOfCategory( op_cat );
+    
+end );
+
+##
+InstallMethodForCompilerForCAP( SetOfDefiningRelations,
+        "for an opposite category",
+        [ WasCreatedAsOppositeCategory ],
+        
+  function( op_cat )
+    
+    return SetOfDefiningRelationsOfCategory( op_cat );
+    
+end );
 
 ##################################
 ##

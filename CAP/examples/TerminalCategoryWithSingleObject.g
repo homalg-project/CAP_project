@@ -25,8 +25,6 @@ IsIdenticalObj( t, z );
 #! false
 IsWellDefined( z );
 #! true
-Length( SetOfObjects( T ) );
-#! 1
 id_z := IdentityMorphism( z );
 #! <A zero, identity morphism in TerminalCategoryWithSingleObject( )>
 fn_z := ZeroObjectFunctorial( T );
@@ -37,8 +35,18 @@ IsEqualForMorphisms( id_z, fn_z );
 #! true
 IsCongruentForMorphisms( id_z, fn_z );
 #! true
+Length( SetOfObjects( T ) );
+#! 1
 Length( SetOfMorphisms( T ) );
 #! 1
+Length( SetOfGeneratingMorphisms( T ) );
+#! 0
+Length( SetOfDefiningRelations( T ) );
+#! 0
+Length( BasisOfExternalHom( z, z ) );
+#! 0
+Length( CoefficientsOfMorphism( id_z ) );
+#! 0
 IsLiftable( id_z, fn_z );
 #! true
 Lift( id_z, fn_z );
@@ -55,4 +63,40 @@ Coproduct( T, [ ] );
 #! <A zero object in TerminalCategoryWithSingleObject( )>
 Coequalizer( T, z, [ ] );
 #! <A zero object in TerminalCategoryWithSingleObject( )>
+Top := Opposite( T );
+#! Opposite( TerminalCategoryWithSingleObject( ) )
+zop := TerminalObject( Top );
+#! <A zero object in Opposite( TerminalCategoryWithSingleObject( ) )>
+id_zop := IdentityMorphism( zop );
+#! <A zero, identity morphism in Opposite( TerminalCategoryWithSingleObject( ) )>
+Length( SetOfObjects( Top ) );
+#! 1
+Length( SetOfMorphisms( Top ) );
+#! 1
+Length( SetOfGeneratingMorphisms( Top ) );
+#! 0
+Length( SetOfDefiningRelations( Top ) );
+#! 0
+Length( BasisOfExternalHom( zop, zop ) );
+#! 0
+Length( CoefficientsOfMorphism( id_zop ) );
+#! 0
+W := WrapperCategory( T, rec( ) );
+#! WrapperCategory( TerminalCategoryWithSingleObject( ) )
+zw := TerminalObject( W );
+#! <An object in WrapperCategory( TerminalCategoryWithSingleObject( ) )>
+id_zw := IdentityMorphism( zw );
+#! <An identity morphism in WrapperCategory( TerminalCategoryWithSingleObject( ) )>
+Length( SetOfObjects( W ) );
+#! 1
+Length( SetOfMorphisms( W ) );
+#! 1
+Length( SetOfGeneratingMorphisms( W ) );
+#! 0
+Length( SetOfDefiningRelations( W ) );
+#! 0
+Length( BasisOfExternalHom( zw, zw ) );
+#! 0
+Length( CoefficientsOfMorphism( id_zw ) );
+#! 0
 #! @EndExample
