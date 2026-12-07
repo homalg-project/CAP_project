@@ -273,9 +273,9 @@
 <span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap7_mj.html#X7C5DEDED7A7D5F7A">7.6-224 AddRandomMorphismWithFixedSourceByList</a></span>
 <span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap7_mj.html#X8537D28D7C878EB2">7.6-225 AddRandomObjectByInteger</a></span>
 <span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap7_mj.html#X86F6CF9382A4906A">7.6-226 AddRandomObjectByList</a></span>
-<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap7_mj.html#X7AEB640B7C2E5A9D">7.6-227 AddSetOfGeneratingLinearRelationsOfLinearCategory</a></span>
-<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap7_mj.html#X81CDEBC38793343A">7.6-228 AddSetOfGeneratingMorphismsOfCategory</a></span>
-<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap7_mj.html#X7BD6D2598246E09A">7.6-229 AddSetOfGeneratingRelationsOfCategory</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap7_mj.html#X83CEEAC17DD7D65B">7.6-227 AddSetOfDefiningLinearRelationsOfLinearCategory</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap7_mj.html#X833AAB63799D219F">7.6-228 AddSetOfDefiningRelationsOfCategory</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap7_mj.html#X81CDEBC38793343A">7.6-229 AddSetOfGeneratingMorphismsOfCategory</a></span>
 <span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap7_mj.html#X802E75BC780B365B">7.6-230 AddSetOfMorphismsOfFiniteCategory</a></span>
 <span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap7_mj.html#X836997AC786FEA72">7.6-231 AddSetOfObjectsOfCategory</a></span>
 <span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap7_mj.html#X79584C2B7AE88801">7.6-232 AddSimplifyEndo</a></span>
@@ -573,6 +573,7 @@ DeclareOperation( "AddSomeFunc",
         "morphism_datum",
         "nonneg_integer_or_infinity",
         "list_of_elements_of_commutative_semiring_of_linear_structure",
+        "list_for_defining_relations",
     ]
 </pre></div>
 
@@ -2971,35 +2972,35 @@ DeclareOperation( "AddSomeFunc",
 
 <p>The arguments are a category <span class="SimpleMath">\(C\)</span> and a function <span class="SimpleMath">\(F\)</span>. This operation adds the given function <span class="SimpleMath">\(F\)</span> to the category for the basic operation <code class="code">RandomObjectByList</code>. Optionally, a weight (default: 100) can be specified which should roughly correspond to the computational complexity of the function (lower weight = less complex = faster execution). <span class="SimpleMath">\(F: ( L ) \mapsto \mathtt{RandomObjectByList}(L)\)</span>.</p>
 
-<p><a id="X7AEB640B7C2E5A9D" name="X7AEB640B7C2E5A9D"></a></p>
+<p><a id="X83CEEAC17DD7D65B" name="X83CEEAC17DD7D65B"></a></p>
 
-<h5>7.6-227 AddSetOfGeneratingLinearRelationsOfLinearCategory</h5>
+<h5>7.6-227 AddSetOfDefiningLinearRelationsOfLinearCategory</h5>
 
-<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; AddSetOfGeneratingLinearRelationsOfLinearCategory</code>( <var class="Arg">C</var>, <var class="Arg">F</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
-<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; AddSetOfGeneratingLinearRelationsOfLinearCategory</code>( <var class="Arg">C</var>, <var class="Arg">F</var>, <var class="Arg">weight</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; AddSetOfDefiningLinearRelationsOfLinearCategory</code>( <var class="Arg">C</var>, <var class="Arg">F</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; AddSetOfDefiningLinearRelationsOfLinearCategory</code>( <var class="Arg">C</var>, <var class="Arg">F</var>, <var class="Arg">weight</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
 <p>Returns: nothing</p>
 
-<p>The arguments are a category <span class="SimpleMath">\(C\)</span> and a function <span class="SimpleMath">\(F\)</span>. This operation adds the given function <span class="SimpleMath">\(F\)</span> to the category for the basic operation <code class="code">SetOfGeneratingLinearRelationsOfLinearCategory</code>. Optionally, a weight (default: 100) can be specified which should roughly correspond to the computational complexity of the function (lower weight = less complex = faster execution). <span class="SimpleMath">\(F: ( ) \mapsto \mathtt{SetOfGeneratingLinearRelationsOfLinearCategory}()\)</span>.</p>
+<p>The arguments are a category <span class="SimpleMath">\(C\)</span> and a function <span class="SimpleMath">\(F\)</span>. This operation adds the given function <span class="SimpleMath">\(F\)</span> to the category for the basic operation <code class="code">SetOfDefiningLinearRelationsOfLinearCategory</code>. Optionally, a weight (default: 100) can be specified which should roughly correspond to the computational complexity of the function (lower weight = less complex = faster execution). <span class="SimpleMath">\(F: ( ) \mapsto \mathtt{SetOfDefiningLinearRelationsOfLinearCategory}()\)</span>.</p>
+
+<p><a id="X833AAB63799D219F" name="X833AAB63799D219F"></a></p>
+
+<h5>7.6-228 AddSetOfDefiningRelationsOfCategory</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; AddSetOfDefiningRelationsOfCategory</code>( <var class="Arg">C</var>, <var class="Arg">F</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; AddSetOfDefiningRelationsOfCategory</code>( <var class="Arg">C</var>, <var class="Arg">F</var>, <var class="Arg">weight</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Returns: nothing</p>
+
+<p>The arguments are a category <span class="SimpleMath">\(C\)</span> and a function <span class="SimpleMath">\(F\)</span>. This operation adds the given function <span class="SimpleMath">\(F\)</span> to the category for the basic operation <code class="code">SetOfDefiningRelationsOfCategory</code>. Optionally, a weight (default: 100) can be specified which should roughly correspond to the computational complexity of the function (lower weight = less complex = faster execution). <span class="SimpleMath">\(F: ( ) \mapsto \mathtt{SetOfDefiningRelationsOfCategory}()\)</span>.</p>
 
 <p><a id="X81CDEBC38793343A" name="X81CDEBC38793343A"></a></p>
 
-<h5>7.6-228 AddSetOfGeneratingMorphismsOfCategory</h5>
+<h5>7.6-229 AddSetOfGeneratingMorphismsOfCategory</h5>
 
 <div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; AddSetOfGeneratingMorphismsOfCategory</code>( <var class="Arg">C</var>, <var class="Arg">F</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
 <div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; AddSetOfGeneratingMorphismsOfCategory</code>( <var class="Arg">C</var>, <var class="Arg">F</var>, <var class="Arg">weight</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
 <p>Returns: nothing</p>
 
 <p>The arguments are a category <span class="SimpleMath">\(C\)</span> and a function <span class="SimpleMath">\(F\)</span>. This operation adds the given function <span class="SimpleMath">\(F\)</span> to the category for the basic operation <code class="code">SetOfGeneratingMorphismsOfCategory</code>. Optionally, a weight (default: 100) can be specified which should roughly correspond to the computational complexity of the function (lower weight = less complex = faster execution). <span class="SimpleMath">\(F: ( ) \mapsto \mathtt{SetOfGeneratingMorphismsOfCategory}()\)</span>.</p>
-
-<p><a id="X7BD6D2598246E09A" name="X7BD6D2598246E09A"></a></p>
-
-<h5>7.6-229 AddSetOfGeneratingRelationsOfCategory</h5>
-
-<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; AddSetOfGeneratingRelationsOfCategory</code>( <var class="Arg">C</var>, <var class="Arg">F</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
-<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; AddSetOfGeneratingRelationsOfCategory</code>( <var class="Arg">C</var>, <var class="Arg">F</var>, <var class="Arg">weight</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
-<p>Returns: nothing</p>
-
-<p>The arguments are a category <span class="SimpleMath">\(C\)</span> and a function <span class="SimpleMath">\(F\)</span>. This operation adds the given function <span class="SimpleMath">\(F\)</span> to the category for the basic operation <code class="code">SetOfGeneratingRelationsOfCategory</code>. Optionally, a weight (default: 100) can be specified which should roughly correspond to the computational complexity of the function (lower weight = less complex = faster execution). <span class="SimpleMath">\(F: ( ) \mapsto \mathtt{SetOfGeneratingRelationsOfCategory}()\)</span>.</p>
 
 <p><a id="X802E75BC780B365B" name="X802E75BC780B365B"></a></p>
 

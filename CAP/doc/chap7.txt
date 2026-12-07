@@ -206,6 +206,7 @@
     [4X        "morphism_datum",[104X
     [4X        "nonneg_integer_or_infinity",[104X
     [4X        "list_of_elements_of_commutative_semiring_of_linear_structure",[104X
+    [4X        "list_for_defining_relations",[104X
     [4X    ][104X
   [4X[32X[104X
   
@@ -3396,21 +3397,33 @@
   less    complex    =    faster    execution).    [23XF:    (    L    )   \mapsto
   \mathtt{RandomObjectByList}(L)[123X.[133X
   
-  [1X7.6-227 AddSetOfGeneratingLinearRelationsOfLinearCategory[101X
+  [1X7.6-227 AddSetOfDefiningLinearRelationsOfLinearCategory[101X
   
-  [33X[1;0Y[29X[2XAddSetOfGeneratingLinearRelationsOfLinearCategory[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
-  [33X[1;0Y[29X[2XAddSetOfGeneratingLinearRelationsOfLinearCategory[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddSetOfDefiningLinearRelationsOfLinearCategory[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddSetOfDefiningLinearRelationsOfLinearCategory[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
   [6XReturns:[106X  [33X[0;10Ynothing[133X
   
   [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
   given    function    [23XF[123X   to   the   category   for   the   basic   operation
-  [10XSetOfGeneratingLinearRelationsOfLinearCategory[110X.    Optionally,    a   weight
-  (default:  100)  can  be  specified  which  should roughly correspond to the
-  computational  complexity  of  the  function  (lower weight = less complex =
-  faster          execution).          [23XF:          (         )         \mapsto
-  \mathtt{SetOfGeneratingLinearRelationsOfLinearCategory}()[123X.[133X
+  [10XSetOfDefiningLinearRelationsOfLinearCategory[110X. Optionally, a weight (default:
+  100)  can  be specified which should roughly correspond to the computational
+  complexity of the function (lower weight = less complex = faster execution).
+  [23XF: ( ) \mapsto \mathtt{SetOfDefiningLinearRelationsOfLinearCategory}()[123X.[133X
   
-  [1X7.6-228 AddSetOfGeneratingMorphismsOfCategory[101X
+  [1X7.6-228 AddSetOfDefiningRelationsOfCategory[101X
+  
+  [33X[1;0Y[29X[2XAddSetOfDefiningRelationsOfCategory[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddSetOfDefiningRelationsOfCategory[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given    function    [23XF[123X   to   the   category   for   the   basic   operation
+  [10XSetOfDefiningRelationsOfCategory[110X. Optionally, a weight (default: 100) can be
+  specified which should roughly correspond to the computational complexity of
+  the  function  (lower  weight  =  less  complex  = faster execution). [23XF: ( )
+  \mapsto \mathtt{SetOfDefiningRelationsOfCategory}()[123X.[133X
+  
+  [1X7.6-229 AddSetOfGeneratingMorphismsOfCategory[101X
   
   [33X[1;0Y[29X[2XAddSetOfGeneratingMorphismsOfCategory[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddSetOfGeneratingMorphismsOfCategory[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3422,19 +3435,6 @@
   be specified which should roughly correspond to the computational complexity
   of  the  function  (lower  weight = less complex = faster execution). [23XF: ( )
   \mapsto \mathtt{SetOfGeneratingMorphismsOfCategory}()[123X.[133X
-  
-  [1X7.6-229 AddSetOfGeneratingRelationsOfCategory[101X
-  
-  [33X[1;0Y[29X[2XAddSetOfGeneratingRelationsOfCategory[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
-  [33X[1;0Y[29X[2XAddSetOfGeneratingRelationsOfCategory[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
-  [6XReturns:[106X  [33X[0;10Ynothing[133X
-  
-  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
-  given    function    [23XF[123X   to   the   category   for   the   basic   operation
-  [10XSetOfGeneratingRelationsOfCategory[110X.  Optionally, a weight (default: 100) can
-  be specified which should roughly correspond to the computational complexity
-  of  the  function  (lower  weight = less complex = faster execution). [23XF: ( )
-  \mapsto \mathtt{SetOfGeneratingRelationsOfCategory}()[123X.[133X
   
   [1X7.6-230 AddSetOfMorphismsOfFiniteCategory[101X
   

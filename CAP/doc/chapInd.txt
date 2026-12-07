@@ -476,11 +476,11 @@
       for IsCapCategory, IsFunction, IsInt 7.6-225 
   [2XAddRandomObjectByList[102X, for IsCapCategory, IsFunction 7.6-226 
       for IsCapCategory, IsFunction, IsInt 7.6-226 
-  [2XAddSetOfGeneratingLinearRelationsOfLinearCategory[102X, for IsCapCategory, IsFunction 7.6-227 
+  [2XAddSetOfDefiningLinearRelationsOfLinearCategory[102X, for IsCapCategory, IsFunction 7.6-227 
       for IsCapCategory, IsFunction, IsInt 7.6-227 
-  [2XAddSetOfGeneratingMorphismsOfCategory[102X, for IsCapCategory, IsFunction 7.6-228 
+  [2XAddSetOfDefiningRelationsOfCategory[102X, for IsCapCategory, IsFunction 7.6-228 
       for IsCapCategory, IsFunction, IsInt 7.6-228 
-  [2XAddSetOfGeneratingRelationsOfCategory[102X, for IsCapCategory, IsFunction 7.6-229 
+  [2XAddSetOfGeneratingMorphismsOfCategory[102X, for IsCapCategory, IsFunction 7.6-229 
       for IsCapCategory, IsFunction, IsInt 7.6-229 
   [2XAddSetOfMorphismsOfFiniteCategory[102X, for IsCapCategory, IsFunction 7.6-230 
       for IsCapCategory, IsFunction, IsInt 7.6-230 
@@ -1186,12 +1186,12 @@
   [2XSetDefaultCaching[102X 1.9-3 
   [2XSetDefaultCachingCrisp[102X 1.9-3 
   [2XSetDefaultCachingWeak[102X 1.9-3 
-  [2XSetOfGeneratingLinearRelations[102X, for IsCapCategory 3.19-2 
-  [2XSetOfGeneratingLinearRelationsOfLinearCategory[102X, for IsCapCategory 3.19-1 
+  [2XSetOfDefiningLinearRelations[102X, for IsCapCategory 3.19-2 
+  [2XSetOfDefiningLinearRelationsOfLinearCategory[102X, for IsCapCategory 3.19-1 
+  [2XSetOfDefiningRelations[102X, for IsCapCategory 3.18-2 
+  [2XSetOfDefiningRelationsOfCategory[102X, for IsCapCategory 3.18-1 
   [2XSetOfGeneratingMorphisms[102X, for IsCapCategory 3.17-2 
   [2XSetOfGeneratingMorphismsOfCategory[102X, for IsCapCategory 3.17-1 
-  [2XSetOfGeneratingRelations[102X, for IsCapCategory 3.18-2 
-  [2XSetOfGeneratingRelationsOfCategory[102X, for IsCapCategory 3.18-1 
   [2XSetOfMorphisms[102X, for IsCapCategory 3.16-2 
   [2XSetOfMorphismsOfFiniteCategory[102X, for IsCapCategory 3.16-1 
   [2XSetOfObjects[102X, for IsCapCategory 2.9-2 

@@ -855,42 +855,50 @@
   The corresponding CAP operation is [10XSetOfGeneratingMorphismsOfCategory[110X.[133X
   
   
-  [1X3.18 [33X[0;0YSetOfGeneratingRelations[133X[101X
+  [1X3.18 [33X[0;0YSetOfDefiningRelations[133X[101X
   
-  [1X3.18-1 SetOfGeneratingRelationsOfCategory[101X
+  [1X3.18-1 SetOfDefiningRelationsOfCategory[101X
   
-  [33X[1;0Y[29X[2XSetOfGeneratingRelationsOfCategory[102X( [3XC[103X ) [32X attribute[133X
-  [6XReturns:[106X  [33X[0;10Ya list of pairs of a CAP category morphisms[133X
+  [33X[1;0Y[29X[2XSetOfDefiningRelationsOfCategory[102X( [3XC[103X ) [32X attribute[133X
+  [6XReturns:[106X  [33X[0;10Ya list of quadruples[133X
   
-  [33X[0;0YReturn a list of generating relations of the finitely generated category [3XC[103X.[133X
+  [33X[0;0YReturn  a  list  of quadruples where the first two entries are integers (for
+  the   indices   of   the   source   and   target   objects   as   listed  in
+  [10XSetOfObjectsOfCategory[110X)  and  the  third  and  fourth entries are (possibly)
+  empty  list  of integers (for the indices of the generating morphisms listed
+  in [10XSetOfGeneratingMorphismsOfCategory[110X).[133X
   
-  [1X3.18-2 SetOfGeneratingRelations[101X
+  [1X3.18-2 SetOfDefiningRelations[101X
   
-  [33X[1;0Y[29X[2XSetOfGeneratingRelations[102X( [3XC[103X ) [32X attribute[133X
-  [6XReturns:[106X  [33X[0;10Ya list of pairs of a CAP category morphisms[133X
+  [33X[1;0Y[29X[2XSetOfDefiningRelations[102X( [3XC[103X ) [32X attribute[133X
+  [6XReturns:[106X  [33X[0;10Ya list of quadruples[133X
   
-  [33X[0;0YReturn  a list of generating relations of the finitely generated category [3XC[103X.
-  The corresponding CAP operation is [10XSetOfGeneratingRelationsOfCategory[110X.[133X
+  [33X[0;0YReturn  a  list  of quadruples where the first two entries are integers (for
+  the   indices   of   the   source   and   target   objects   as   listed  in
+  [10XSetOfObjectsOfCategory[110X)  and  the  third  and  fourth entries are (possibly)
+  empty  list  of integers (for the indices of the generating morphisms listed
+  in  [10XSetOfGeneratingMorphismsOfCategory[110X).  The corresponding CAP operation is
+  [10XSetOfDefiningRelationsOfCategory[110X.[133X
   
   
-  [1X3.19 [33X[0;0YSetOfGeneratingLinearRelations[133X[101X
+  [1X3.19 [33X[0;0YSetOfDefiningLinearRelations[133X[101X
   
-  [1X3.19-1 SetOfGeneratingLinearRelationsOfLinearCategory[101X
+  [1X3.19-1 SetOfDefiningLinearRelationsOfLinearCategory[101X
   
-  [33X[1;0Y[29X[2XSetOfGeneratingLinearRelationsOfLinearCategory[102X( [3XC[103X ) [32X attribute[133X
+  [33X[1;0Y[29X[2XSetOfDefiningLinearRelationsOfLinearCategory[102X( [3XC[103X ) [32X attribute[133X
   [6XReturns:[106X  [33X[0;10Ya list of a CAP category morphisms[133X
   
   [33X[0;0YReturn  a  list  of  generating  relations  of the finitely generated linear
   category [3XC[103X.[133X
   
-  [1X3.19-2 SetOfGeneratingLinearRelations[101X
+  [1X3.19-2 SetOfDefiningLinearRelations[101X
   
-  [33X[1;0Y[29X[2XSetOfGeneratingLinearRelations[102X( [3XC[103X ) [32X attribute[133X
+  [33X[1;0Y[29X[2XSetOfDefiningLinearRelations[102X( [3XC[103X ) [32X attribute[133X
   [6XReturns:[106X  [33X[0;10Ya list of a CAP category morphisms[133X
   
   [33X[0;0YReturn  a  list  of  generating  relations  of the finitely generated linear
   category      [3XC[103X.      The      corresponding      CAP      operation      is
-  [10XSetOfGeneratingLinearRelationsOfLinearCategory[110X.[133X
+  [10XSetOfDefiningLinearRelationsOfLinearCategory[110X.[133X
   
   
   [1X3.20 [33X[0;0YHomomorphism structures[133X[101X

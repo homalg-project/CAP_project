@@ -88,6 +88,16 @@
     [4X[28Xtrue[128X[104X
     [4X[25Xgap>[125X [27XD := FiniteSkeletalDiscreteCategory( [ 1 .. 5 ] );[127X[104X
     [4X[28XFiniteSkeletalDiscreteCategory( [ 1 .. 5 ] )[128X[104X
+    [4X[25Xgap>[125X [27XDisplay( D );[127X[104X
+    [4X[28XA CAP category with name FiniteSkeletalDiscreteCategory( [ 1 .. 5 ] ):[128X[104X
+    [4X[28X[128X[104X
+    [4X[28X15 primitive operations were used to derive 27 operations for this category \[128X[104X
+    [4X[28Xwhich algorithmically[128X[104X
+    [4X[28X* IsFiniteCategory[128X[104X
+    [4X[28X* IsFinitelyPresentedCategory[128X[104X
+    [4X[28Xand furthermore mathematically[128X[104X
+    [4X[28X* IsDiscreteCategory[128X[104X
+    [4X[28X* IsSkeletalCategory[128X[104X
     [4X[25Xgap>[125X [27Xone := ObjectConstructor( D, 1 );[127X[104X
     [4X[28X<An object in FiniteSkeletalDiscreteCategory( [ 1 .. 5 ] )>[128X[104X
     [4X[25Xgap>[125X [27XIsWellDefinedForObjects( one );[127X[104X
@@ -112,10 +122,14 @@
     [4X[28X1[128X[104X
     [4X[25Xgap>[125X [27XIsEqualForMorphisms( PreCompose( id_one, id_one ), id_one );[127X[104X
     [4X[28Xtrue[128X[104X
-    [4X[25Xgap>[125X [27XLength( SetOfObjectsOfCategory( D ) );[127X[104X
+    [4X[25Xgap>[125X [27XLength( SetOfObjects( D ) );[127X[104X
     [4X[28X5[128X[104X
-    [4X[25Xgap>[125X [27XLength( SetOfMorphismsOfFiniteCategory( D ) );[127X[104X
+    [4X[25Xgap>[125X [27XLength( SetOfMorphisms( D ) );[127X[104X
     [4X[28X5[128X[104X
+    [4X[25Xgap>[125X [27XLength( SetOfGeneratingMorphisms( D ) );[127X[104X
+    [4X[28X0[128X[104X
+    [4X[25Xgap>[125X [27XLength( SetOfDefiningRelations( D ) );[127X[104X
+    [4X[28X0[128X[104X
   [4X[32X[104X
   
   
@@ -386,6 +400,8 @@
     [4X[28X<A zero object in TerminalCategoryWithMultipleObjects( )>[128X[104X
     [4X[25Xgap>[125X [27XCoequalizer( T, z, [ ] );[127X[104X
     [4X[28X<A zero object in TerminalCategoryWithMultipleObjects( )>[128X[104X
+    [4X[25Xgap>[125X [27XTop := Opposite( T );[127X[104X
+    [4X[28XOpposite( TerminalCategoryWithMultipleObjects( ) )[128X[104X
   [4X[32X[104X
   
   [4X[32X  Example  [32X[104X
@@ -411,8 +427,6 @@
     [4X[28Xfalse[128X[104X
     [4X[25Xgap>[125X [27XIsWellDefined( z );[127X[104X
     [4X[28Xtrue[128X[104X
-    [4X[25Xgap>[125X [27XLength( SetOfObjects( T ) );[127X[104X
-    [4X[28X1[128X[104X
     [4X[25Xgap>[125X [27Xid_z := IdentityMorphism( z );[127X[104X
     [4X[28X<A zero, identity morphism in TerminalCategoryWithSingleObject( )>[128X[104X
     [4X[25Xgap>[125X [27Xfn_z := ZeroObjectFunctorial( T );[127X[104X
@@ -423,8 +437,18 @@
     [4X[28Xtrue[128X[104X
     [4X[25Xgap>[125X [27XIsCongruentForMorphisms( id_z, fn_z );[127X[104X
     [4X[28Xtrue[128X[104X
+    [4X[25Xgap>[125X [27XLength( SetOfObjects( T ) );[127X[104X
+    [4X[28X1[128X[104X
     [4X[25Xgap>[125X [27XLength( SetOfMorphisms( T ) );[127X[104X
     [4X[28X1[128X[104X
+    [4X[25Xgap>[125X [27XLength( SetOfGeneratingMorphisms( T ) );[127X[104X
+    [4X[28X0[128X[104X
+    [4X[25Xgap>[125X [27XLength( SetOfDefiningRelations( T ) );[127X[104X
+    [4X[28X0[128X[104X
+    [4X[25Xgap>[125X [27XLength( BasisOfExternalHom( z, z ) );[127X[104X
+    [4X[28X0[128X[104X
+    [4X[25Xgap>[125X [27XLength( CoefficientsOfMorphism( id_z ) );[127X[104X
+    [4X[28X0[128X[104X
     [4X[25Xgap>[125X [27XIsLiftable( id_z, fn_z );[127X[104X
     [4X[28Xtrue[128X[104X
     [4X[25Xgap>[125X [27XLift( id_z, fn_z );[127X[104X
@@ -441,5 +465,41 @@
     [4X[28X<A zero object in TerminalCategoryWithSingleObject( )>[128X[104X
     [4X[25Xgap>[125X [27XCoequalizer( T, z, [ ] );[127X[104X
     [4X[28X<A zero object in TerminalCategoryWithSingleObject( )>[128X[104X
+    [4X[25Xgap>[125X [27XTop := Opposite( T );[127X[104X
+    [4X[28XOpposite( TerminalCategoryWithSingleObject( ) )[128X[104X
+    [4X[25Xgap>[125X [27Xzop := TerminalObject( Top );[127X[104X
+    [4X[28X<A zero object in Opposite( TerminalCategoryWithSingleObject( ) )>[128X[104X
+    [4X[25Xgap>[125X [27Xid_zop := IdentityMorphism( zop );[127X[104X
+    [4X[28X<A zero, identity morphism in Opposite( TerminalCategoryWithSingleObject( ) )>[128X[104X
+    [4X[25Xgap>[125X [27XLength( SetOfObjects( Top ) );[127X[104X
+    [4X[28X1[128X[104X
+    [4X[25Xgap>[125X [27XLength( SetOfMorphisms( Top ) );[127X[104X
+    [4X[28X1[128X[104X
+    [4X[25Xgap>[125X [27XLength( SetOfGeneratingMorphisms( Top ) );[127X[104X
+    [4X[28X0[128X[104X
+    [4X[25Xgap>[125X [27XLength( SetOfDefiningRelations( Top ) );[127X[104X
+    [4X[28X0[128X[104X
+    [4X[25Xgap>[125X [27XLength( BasisOfExternalHom( zop, zop ) );[127X[104X
+    [4X[28X0[128X[104X
+    [4X[25Xgap>[125X [27XLength( CoefficientsOfMorphism( id_zop ) );[127X[104X
+    [4X[28X0[128X[104X
+    [4X[25Xgap>[125X [27XW := WrapperCategory( T, rec( ) );[127X[104X
+    [4X[28XWrapperCategory( TerminalCategoryWithSingleObject( ) )[128X[104X
+    [4X[25Xgap>[125X [27Xzw := TerminalObject( W );[127X[104X
+    [4X[28X<An object in WrapperCategory( TerminalCategoryWithSingleObject( ) )>[128X[104X
+    [4X[25Xgap>[125X [27Xid_zw := IdentityMorphism( zw );[127X[104X
+    [4X[28X<An identity morphism in WrapperCategory( TerminalCategoryWithSingleObject( ) )>[128X[104X
+    [4X[25Xgap>[125X [27XLength( SetOfObjects( W ) );[127X[104X
+    [4X[28X1[128X[104X
+    [4X[25Xgap>[125X [27XLength( SetOfMorphisms( W ) );[127X[104X
+    [4X[28X1[128X[104X
+    [4X[25Xgap>[125X [27XLength( SetOfGeneratingMorphisms( W ) );[127X[104X
+    [4X[28X0[128X[104X
+    [4X[25Xgap>[125X [27XLength( SetOfDefiningRelations( W ) );[127X[104X
+    [4X[28X0[128X[104X
+    [4X[25Xgap>[125X [27XLength( BasisOfExternalHom( zw, zw ) );[127X[104X
+    [4X[28X0[128X[104X
+    [4X[25Xgap>[125X [27XLength( CoefficientsOfMorphism( id_zw ) );[127X[104X
+    [4X[28X0[128X[104X
   [4X[32X[104X
   

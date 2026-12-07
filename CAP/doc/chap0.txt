@@ -6,10 +6,10 @@
                      [1X Categories, Algorithms, Programming [101X
   
   
-                                   2026.12-07
+                                   2026.12-14
   
   
-                                5 December 2026
+                                7 December 2026
   
   
                                Sebastian Gutsche
@@ -310,12 +310,12 @@
     3.17 [33X[0;0YSetOfGeneratingMorphisms[133X
       3.17-1 SetOfGeneratingMorphismsOfCategory
       3.17-2 SetOfGeneratingMorphisms
-    3.18 [33X[0;0YSetOfGeneratingRelations[133X
-      3.18-1 SetOfGeneratingRelationsOfCategory
-      3.18-2 SetOfGeneratingRelations
-    3.19 [33X[0;0YSetOfGeneratingLinearRelations[133X
-      3.19-1 SetOfGeneratingLinearRelationsOfLinearCategory
-      3.19-2 SetOfGeneratingLinearRelations
+    3.18 [33X[0;0YSetOfDefiningRelations[133X
+      3.18-1 SetOfDefiningRelationsOfCategory
+      3.18-2 SetOfDefiningRelations
+    3.19 [33X[0;0YSetOfDefiningLinearRelations[133X
+      3.19-1 SetOfDefiningLinearRelationsOfLinearCategory
+      3.19-2 SetOfDefiningLinearRelations
     3.20 [33X[0;0YHomomorphism structures[133X
       3.20-1 HomomorphismStructureOnObjects
       3.20-2 HomomorphismStructureOnMorphisms
@@ -862,9 +862,9 @@
       7.6-224 AddRandomMorphismWithFixedSourceByList
       7.6-225 AddRandomObjectByInteger
       7.6-226 AddRandomObjectByList
-      7.6-227 AddSetOfGeneratingLinearRelationsOfLinearCategory
-      7.6-228 AddSetOfGeneratingMorphismsOfCategory
-      7.6-229 AddSetOfGeneratingRelationsOfCategory
+      7.6-227 AddSetOfDefiningLinearRelationsOfLinearCategory
+      7.6-228 AddSetOfDefiningRelationsOfCategory
+      7.6-229 AddSetOfGeneratingMorphismsOfCategory
       7.6-230 AddSetOfMorphismsOfFiniteCategory
       7.6-231 AddSetOfObjectsOfCategory
       7.6-232 AddSimplifyEndo

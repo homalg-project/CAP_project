@@ -144,6 +144,16 @@ true
 true
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">D := FiniteSkeletalDiscreteCategory( [ 1 .. 5 ] );</span>
 FiniteSkeletalDiscreteCategory( [ 1 .. 5 ] )
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( D );</span>
+A CAP category with name FiniteSkeletalDiscreteCategory( [ 1 .. 5 ] ):
+
+15 primitive operations were used to derive 27 operations for this category \
+which algorithmically
+* IsFiniteCategory
+* IsFinitelyPresentedCategory
+and furthermore mathematically
+* IsDiscreteCategory
+* IsSkeletalCategory
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">one := ObjectConstructor( D, 1 );</span>
 &lt;An object in FiniteSkeletalDiscreteCategory( [ 1 .. 5 ] )&gt;
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsWellDefinedForObjects( one );</span>
@@ -168,10 +178,14 @@ v
 1
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsEqualForMorphisms( PreCompose( id_one, id_one ), id_one );</span>
 true
-<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Length( SetOfObjectsOfCategory( D ) );</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Length( SetOfObjects( D ) );</span>
 5
-<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Length( SetOfMorphismsOfFiniteCategory( D ) );</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Length( SetOfMorphisms( D ) );</span>
 5
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Length( SetOfGeneratingMorphisms( D ) );</span>
+0
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Length( SetOfDefiningRelations( D ) );</span>
+0
 </pre></div>
 
 <p><a id="X78D1062D78BE08C1" name="X78D1062D78BE08C1"></a></p>
@@ -448,6 +462,8 @@ b
 &lt;A zero object in TerminalCategoryWithMultipleObjects( )&gt;
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Coequalizer( T, z, [ ] );</span>
 &lt;A zero object in TerminalCategoryWithMultipleObjects( )&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Top := Opposite( T );</span>
+Opposite( TerminalCategoryWithMultipleObjects( ) )
 </pre></div>
 
 
@@ -474,8 +490,6 @@ false
 false
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsWellDefined( z );</span>
 true
-<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Length( SetOfObjects( T ) );</span>
-1
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">id_z := IdentityMorphism( z );</span>
 &lt;A zero, identity morphism in TerminalCategoryWithSingleObject( )&gt;
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">fn_z := ZeroObjectFunctorial( T );</span>
@@ -486,8 +500,18 @@ true
 true
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsCongruentForMorphisms( id_z, fn_z );</span>
 true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Length( SetOfObjects( T ) );</span>
+1
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Length( SetOfMorphisms( T ) );</span>
 1
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Length( SetOfGeneratingMorphisms( T ) );</span>
+0
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Length( SetOfDefiningRelations( T ) );</span>
+0
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Length( BasisOfExternalHom( z, z ) );</span>
+0
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Length( CoefficientsOfMorphism( id_z ) );</span>
+0
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsLiftable( id_z, fn_z );</span>
 true
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Lift( id_z, fn_z );</span>
@@ -504,6 +528,42 @@ true
 &lt;A zero object in TerminalCategoryWithSingleObject( )&gt;
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Coequalizer( T, z, [ ] );</span>
 &lt;A zero object in TerminalCategoryWithSingleObject( )&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Top := Opposite( T );</span>
+Opposite( TerminalCategoryWithSingleObject( ) )
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">zop := TerminalObject( Top );</span>
+&lt;A zero object in Opposite( TerminalCategoryWithSingleObject( ) )&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">id_zop := IdentityMorphism( zop );</span>
+&lt;A zero, identity morphism in Opposite( TerminalCategoryWithSingleObject( ) )&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Length( SetOfObjects( Top ) );</span>
+1
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Length( SetOfMorphisms( Top ) );</span>
+1
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Length( SetOfGeneratingMorphisms( Top ) );</span>
+0
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Length( SetOfDefiningRelations( Top ) );</span>
+0
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Length( BasisOfExternalHom( zop, zop ) );</span>
+0
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Length( CoefficientsOfMorphism( id_zop ) );</span>
+0
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">W := WrapperCategory( T, rec( ) );</span>
+WrapperCategory( TerminalCategoryWithSingleObject( ) )
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">zw := TerminalObject( W );</span>
+&lt;An object in WrapperCategory( TerminalCategoryWithSingleObject( ) )&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">id_zw := IdentityMorphism( zw );</span>
+&lt;An identity morphism in WrapperCategory( TerminalCategoryWithSingleObject( ) )&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Length( SetOfObjects( W ) );</span>
+1
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Length( SetOfMorphisms( W ) );</span>
+1
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Length( SetOfGeneratingMorphisms( W ) );</span>
+0
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Length( SetOfDefiningRelations( W ) );</span>
+0
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Length( BasisOfExternalHom( zw, zw ) );</span>
+0
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Length( CoefficientsOfMorphism( id_zw ) );</span>
+0
 </pre></div>
 
 

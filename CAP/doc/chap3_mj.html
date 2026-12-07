@@ -168,17 +168,17 @@
 <span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap3_mj.html#X7D0B4EDB7BB21E60">3.17-1 SetOfGeneratingMorphismsOfCategory</a></span>
 <span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap3_mj.html#X7ED5B6C0809B0E16">3.17-2 SetOfGeneratingMorphisms</a></span>
 </div></div>
-<div class="ContSect"><span class="tocline"><span class="nocss">&nbsp;</span><a href="chap3_mj.html#X7FE0C9727BE76AFF">3.18 <span class="Heading">SetOfGeneratingRelations</span></a>
+<div class="ContSect"><span class="tocline"><span class="nocss">&nbsp;</span><a href="chap3_mj.html#X8370B93E7937A476">3.18 <span class="Heading">SetOfDefiningRelations</span></a>
 </span>
 <div class="ContSSBlock">
-<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap3_mj.html#X81BEB30281BEEC58">3.18-1 SetOfGeneratingRelationsOfCategory</a></span>
-<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap3_mj.html#X7D043C5F7A97FC2E">3.18-2 SetOfGeneratingRelations</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap3_mj.html#X78CB8B4079EECFBA">3.18-1 SetOfDefiningRelationsOfCategory</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap3_mj.html#X7B3F2C7084B34C91">3.18-2 SetOfDefiningRelations</a></span>
 </div></div>
-<div class="ContSect"><span class="tocline"><span class="nocss">&nbsp;</span><a href="chap3_mj.html#X8050C38C78FC0089">3.19 <span class="Heading">SetOfGeneratingLinearRelations</span></a>
+<div class="ContSect"><span class="tocline"><span class="nocss">&nbsp;</span><a href="chap3_mj.html#X8795C57D7B7D933C">3.19 <span class="Heading">SetOfDefiningLinearRelations</span></a>
 </span>
 <div class="ContSSBlock">
-<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap3_mj.html#X7C44CAFD7DB262E3">3.19-1 SetOfGeneratingLinearRelationsOfLinearCategory</a></span>
-<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap3_mj.html#X858B5C688354B505">3.19-2 SetOfGeneratingLinearRelations</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap3_mj.html#X7E4941BF81E99016">3.19-1 SetOfDefiningLinearRelationsOfLinearCategory</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap3_mj.html#X84329926807B4DA7">3.19-2 SetOfDefiningLinearRelations</a></span>
 </div></div>
 <div class="ContSect"><span class="tocline"><span class="nocss">&nbsp;</span><a href="chap3_mj.html#X7F065B9A78922547">3.20 <span class="Heading">Homomorphism structures</span></a>
 </span>
@@ -1058,49 +1058,49 @@
 
 <p>Return a list of generating morphisms of the finitely generated category <var class="Arg">C</var>. The corresponding CAP operation is <code class="code">SetOfGeneratingMorphismsOfCategory</code>.</p>
 
-<p><a id="X7FE0C9727BE76AFF" name="X7FE0C9727BE76AFF"></a></p>
+<p><a id="X8370B93E7937A476" name="X8370B93E7937A476"></a></p>
 
-<h4>3.18 <span class="Heading">SetOfGeneratingRelations</span></h4>
+<h4>3.18 <span class="Heading">SetOfDefiningRelations</span></h4>
 
-<p><a id="X81BEB30281BEEC58" name="X81BEB30281BEEC58"></a></p>
+<p><a id="X78CB8B4079EECFBA" name="X78CB8B4079EECFBA"></a></p>
 
-<h5>3.18-1 SetOfGeneratingRelationsOfCategory</h5>
+<h5>3.18-1 SetOfDefiningRelationsOfCategory</h5>
 
-<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; SetOfGeneratingRelationsOfCategory</code>( <var class="Arg">C</var> )</td><td class="tdright">(&nbsp;attribute&nbsp;)</td></tr></table></div>
-<p>Returns: a list of pairs of a CAP category morphisms</p>
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; SetOfDefiningRelationsOfCategory</code>( <var class="Arg">C</var> )</td><td class="tdright">(&nbsp;attribute&nbsp;)</td></tr></table></div>
+<p>Returns: a list of quadruples</p>
 
-<p>Return a list of generating relations of the finitely generated category <var class="Arg">C</var>.</p>
+<p>Return a list of quadruples where the first two entries are integers (for the indices of the source and target objects as listed in <code class="code">SetOfObjectsOfCategory</code>) and the third and fourth entries are (possibly) empty list of integers (for the indices of the generating morphisms listed in <code class="code">SetOfGeneratingMorphismsOfCategory</code>).</p>
 
-<p><a id="X7D043C5F7A97FC2E" name="X7D043C5F7A97FC2E"></a></p>
+<p><a id="X7B3F2C7084B34C91" name="X7B3F2C7084B34C91"></a></p>
 
-<h5>3.18-2 SetOfGeneratingRelations</h5>
+<h5>3.18-2 SetOfDefiningRelations</h5>
 
-<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; SetOfGeneratingRelations</code>( <var class="Arg">C</var> )</td><td class="tdright">(&nbsp;attribute&nbsp;)</td></tr></table></div>
-<p>Returns: a list of pairs of a CAP category morphisms</p>
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; SetOfDefiningRelations</code>( <var class="Arg">C</var> )</td><td class="tdright">(&nbsp;attribute&nbsp;)</td></tr></table></div>
+<p>Returns: a list of quadruples</p>
 
-<p>Return a list of generating relations of the finitely generated category <var class="Arg">C</var>. The corresponding CAP operation is <code class="code">SetOfGeneratingRelationsOfCategory</code>.</p>
+<p>Return a list of quadruples where the first two entries are integers (for the indices of the source and target objects as listed in <code class="code">SetOfObjectsOfCategory</code>) and the third and fourth entries are (possibly) empty list of integers (for the indices of the generating morphisms listed in <code class="code">SetOfGeneratingMorphismsOfCategory</code>). The corresponding CAP operation is <code class="code">SetOfDefiningRelationsOfCategory</code>.</p>
 
-<p><a id="X8050C38C78FC0089" name="X8050C38C78FC0089"></a></p>
+<p><a id="X8795C57D7B7D933C" name="X8795C57D7B7D933C"></a></p>
 
-<h4>3.19 <span class="Heading">SetOfGeneratingLinearRelations</span></h4>
+<h4>3.19 <span class="Heading">SetOfDefiningLinearRelations</span></h4>
 
-<p><a id="X7C44CAFD7DB262E3" name="X7C44CAFD7DB262E3"></a></p>
+<p><a id="X7E4941BF81E99016" name="X7E4941BF81E99016"></a></p>
 
-<h5>3.19-1 SetOfGeneratingLinearRelationsOfLinearCategory</h5>
+<h5>3.19-1 SetOfDefiningLinearRelationsOfLinearCategory</h5>
 
-<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; SetOfGeneratingLinearRelationsOfLinearCategory</code>( <var class="Arg">C</var> )</td><td class="tdright">(&nbsp;attribute&nbsp;)</td></tr></table></div>
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; SetOfDefiningLinearRelationsOfLinearCategory</code>( <var class="Arg">C</var> )</td><td class="tdright">(&nbsp;attribute&nbsp;)</td></tr></table></div>
 <p>Returns: a list of a CAP category morphisms</p>
 
 <p>Return a list of generating relations of the finitely generated linear category <var class="Arg">C</var>.</p>
 
-<p><a id="X858B5C688354B505" name="X858B5C688354B505"></a></p>
+<p><a id="X84329926807B4DA7" name="X84329926807B4DA7"></a></p>
 
-<h5>3.19-2 SetOfGeneratingLinearRelations</h5>
+<h5>3.19-2 SetOfDefiningLinearRelations</h5>
 
-<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; SetOfGeneratingLinearRelations</code>( <var class="Arg">C</var> )</td><td class="tdright">(&nbsp;attribute&nbsp;)</td></tr></table></div>
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; SetOfDefiningLinearRelations</code>( <var class="Arg">C</var> )</td><td class="tdright">(&nbsp;attribute&nbsp;)</td></tr></table></div>
 <p>Returns: a list of a CAP category morphisms</p>
 
-<p>Return a list of generating relations of the finitely generated linear category <var class="Arg">C</var>. The corresponding CAP operation is <code class="code">SetOfGeneratingLinearRelationsOfLinearCategory</code>.</p>
+<p>Return a list of generating relations of the finitely generated linear category <var class="Arg">C</var>. The corresponding CAP operation is <code class="code">SetOfDefiningLinearRelationsOfLinearCategory</code>.</p>
 
 <p><a id="X7F065B9A78922547" name="X7F065B9A78922547"></a></p>
 
