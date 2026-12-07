@@ -212,6 +212,21 @@ InstallMethod( ReinterpretationOfCategory,
         
     end );
     
+    if "SetOfGeneratingMorphismsOfCategory" in list_of_operations_to_install then
+        
+        AddSetOfGeneratingMorphismsOfCategory( D,
+          function( D )
+            
+            return List( SetOfGeneratingMorphismsOfCategory( ModelingCategory( D ) ), mor ->
+                         ReinterpretationOfMorphism( D,
+                                 ReinterpretationOfObject( D, Source( mor ) ),
+                                 mor,
+                                 ReinterpretationOfObject( D, Target( mor ) ) ) );
+            
+        end, OperationWeight( C, "SetOfGeneratingMorphismsOfCategory" ) );
+        
+    fi;
+    
     if "MorphismsOfExternalHom" in list_of_operations_to_install then
         
         AddMorphismsOfExternalHom( D,
