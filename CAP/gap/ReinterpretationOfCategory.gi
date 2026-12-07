@@ -179,36 +179,36 @@ InstallMethod( ReinterpretationOfCategory,
     InstallMethodForCompilerForCAP( ModelingObject,
         [ CategoryFilter( D ), ObjectFilter( D ) ],
         
-      function ( cat, obj )
+      function ( D, obj )
         
-        return ModelingTowerObjectConstructor( cat, ObjectDatum( cat, obj ) );
+        return ModelingTowerObjectConstructor( D, ObjectDatum( D, obj ) );
         
     end );
     
     InstallMethodForCompilerForCAP( ReinterpretationOfObject,
         [ CategoryFilter( D ), ObjectFilter( C ) ],
         
-      function ( cat, obj )
+      function ( D, obj )
         
-        return ObjectConstructor( cat, ModelingTowerObjectDatum( cat, obj ) );
+        return ObjectConstructor( D, ModelingTowerObjectDatum( D, obj ) );
         
     end );
     
     InstallMethodForCompilerForCAP( ModelingMorphism,
         [ CategoryFilter( D ), MorphismFilter( D ) ],
         
-      function ( cat, mor )
+      function ( D, mor )
         
-        return ModelingTowerMorphismConstructor( cat, ModelingObject( cat, Source( mor ) ), MorphismDatum( cat, mor ), ModelingObject( cat, Range( mor ) ) );
+        return ModelingTowerMorphismConstructor( D, ModelingObject( D, Source( mor ) ), MorphismDatum( D, mor ), ModelingObject( D, Range( mor ) ) );
         
     end );
     
     InstallMethodForCompilerForCAP( ReinterpretationOfMorphism,
         [ CategoryFilter( D ), ObjectFilter( D ), MorphismFilter( C ), ObjectFilter( D ) ],
         
-      function ( cat, source, mor, range )
+      function ( D, source, mor, range )
         
-        return MorphismConstructor( cat, source, ModelingTowerMorphismDatum( cat, mor ), range );
+        return MorphismConstructor( D, source, ModelingTowerMorphismDatum( D, mor ), range );
         
     end );
     
@@ -230,10 +230,10 @@ InstallMethod( ReinterpretationOfCategory,
     if "MorphismsOfExternalHom" in list_of_operations_to_install then
         
         AddMorphismsOfExternalHom( D,
-          function( cat, a, b )
+          function( D, a, b )
             
-            return List( MorphismsOfExternalHom( ModelingCategory( cat ), ModelingObject( cat, a ), ModelingObject( cat, b ) ),
-                         mor -> ReinterpretationOfMorphism( cat, a, mor, b ) );
+            return List( MorphismsOfExternalHom( ModelingCategory( D ), ModelingObject( D, a ), ModelingObject( D, b ) ),
+                         mor -> ReinterpretationOfMorphism( D, a, mor, b ) );
             
         end, OperationWeight( C, "MorphismsOfExternalHom" ) );
         
@@ -242,10 +242,10 @@ InstallMethod( ReinterpretationOfCategory,
     if "BasisOfExternalHom" in list_of_operations_to_install then
         
         AddBasisOfExternalHom( D,
-          function( cat, a, b )
+          function( D, a, b )
             
-            return List( BasisOfExternalHom( ModelingCategory( cat ), ModelingObject( cat, a ), ModelingObject( cat, b ) ),
-                         mor -> ReinterpretationOfMorphism( cat, a, mor, b ) );
+            return List( BasisOfExternalHom( ModelingCategory( D ), ModelingObject( D, a ), ModelingObject( D, b ) ),
+                         mor -> ReinterpretationOfMorphism( D, a, mor, b ) );
             
         end, OperationWeight( C, "BasisOfExternalHom" ) );
         
@@ -254,9 +254,9 @@ InstallMethod( ReinterpretationOfCategory,
     if "CoefficientsOfMorphism" in list_of_operations_to_install then
         
         AddCoefficientsOfMorphism( D,
-          function( cat, alpha )
+          function( D, alpha )
             
-            return CoefficientsOfMorphism( ModelingCategory( cat ), ModelingMorphism( cat, alpha ) );
+            return CoefficientsOfMorphism( ModelingCategory( D ), ModelingMorphism( D, alpha ) );
             
         end, OperationWeight( C, "CoefficientsOfMorphism" ) );
         
@@ -343,63 +343,63 @@ InstallMethod( ReinterpretationOfCategory,
         
         if "DistinguishedObjectOfHomomorphismStructure" in list_of_operations_to_install then
             AddDistinguishedObjectOfHomomorphismStructure( D,
-              function( cat )
+              function( D )
                 
-                return DistinguishedObjectOfHomomorphismStructureExtendedByFullEmbedding( ModelingCategory( cat ), HC );
+                return DistinguishedObjectOfHomomorphismStructureExtendedByFullEmbedding( ModelingCategory( D ), HC );
                 
             end, OperationWeight( C, "DistinguishedObjectOfHomomorphismStructure" ) );
         fi;
         
         if "HomomorphismStructureOnObjects" in list_of_operations_to_install then
             AddHomomorphismStructureOnObjects( D,
-              function( cat, a, b )
+              function( D, a, b )
                 
-                return HomomorphismStructureOnObjectsExtendedByFullEmbedding( ModelingCategory( cat ), HC, ModelingObject( cat, a ), ModelingObject( cat, b ) );
+                return HomomorphismStructureOnObjectsExtendedByFullEmbedding( ModelingCategory( D ), HC, ModelingObject( D, a ), ModelingObject( D, b ) );
                 
             end, OperationWeight( C, "HomomorphismStructureOnObjects" ) );
         fi;
         
         if "HomomorphismStructureOnMorphisms" in list_of_operations_to_install then
             AddHomomorphismStructureOnMorphisms( D,
-              function( cat, alpha, beta )
+              function( D, alpha, beta )
                 
-                return HomomorphismStructureOnMorphismsExtendedByFullEmbedding( ModelingCategory( cat ), HC, ModelingMorphism( cat, alpha ), ModelingMorphism( cat, beta ) );
+                return HomomorphismStructureOnMorphismsExtendedByFullEmbedding( ModelingCategory( D ), HC, ModelingMorphism( D, alpha ), ModelingMorphism( D, beta ) );
                 
             end, OperationWeight( C, "HomomorphismStructureOnMorphisms" ) );
         fi;
         
         if "HomomorphismStructureOnMorphismsWithGivenObjects" in list_of_operations_to_install then
             AddHomomorphismStructureOnMorphismsWithGivenObjects( D,
-              function( cat, s, alpha, beta, r )
+              function( D, s, alpha, beta, r )
                 
-                return HomomorphismStructureOnMorphismsWithGivenObjectsExtendedByFullEmbedding( ModelingCategory( cat ), HC, s, ModelingMorphism( cat, alpha ), ModelingMorphism( cat, beta ), r );
+                return HomomorphismStructureOnMorphismsWithGivenObjectsExtendedByFullEmbedding( ModelingCategory( D ), HC, s, ModelingMorphism( D, alpha ), ModelingMorphism( D, beta ), r );
                 
             end, OperationWeight( C, "HomomorphismStructureOnMorphismsWithGivenObjects" ) );
         fi;
         
         if "InterpretMorphismAsMorphismFromDistinguishedObjectToHomomorphismStructure" in list_of_operations_to_install then
             AddInterpretMorphismAsMorphismFromDistinguishedObjectToHomomorphismStructure( D,
-              function( cat, alpha )
+              function( D, alpha )
                 
-                return InterpretMorphismAsMorphismFromDistinguishedObjectToHomomorphismStructureExtendedByFullEmbedding( ModelingCategory( cat ), HC, ModelingMorphism( cat, alpha ) );
+                return InterpretMorphismAsMorphismFromDistinguishedObjectToHomomorphismStructureExtendedByFullEmbedding( ModelingCategory( D ), HC, ModelingMorphism( D, alpha ) );
                 
             end, OperationWeight( C, "InterpretMorphismAsMorphismFromDistinguishedObjectToHomomorphismStructure" ) );
         fi;
         
         if "InterpretMorphismAsMorphismFromDistinguishedObjectToHomomorphismStructureWithGivenObjects" in list_of_operations_to_install then
             AddInterpretMorphismAsMorphismFromDistinguishedObjectToHomomorphismStructureWithGivenObjects( D,
-              function( cat, s, alpha, r )
+              function( D, s, alpha, r )
                 
-                return InterpretMorphismAsMorphismFromDistinguishedObjectToHomomorphismStructureWithGivenObjectsExtendedByFullEmbedding( ModelingCategory( cat ), HC, s, ModelingMorphism( cat, alpha ), r );
+                return InterpretMorphismAsMorphismFromDistinguishedObjectToHomomorphismStructureWithGivenObjectsExtendedByFullEmbedding( ModelingCategory( D ), HC, s, ModelingMorphism( D, alpha ), r );
                 
             end, OperationWeight( C, "InterpretMorphismAsMorphismFromDistinguishedObjectToHomomorphismStructureWithGivenObjects" ) );
         fi;
         
         if "InterpretMorphismFromDistinguishedObjectToHomomorphismStructureAsMorphism" in list_of_operations_to_install then
             AddInterpretMorphismFromDistinguishedObjectToHomomorphismStructureAsMorphism( D,
-              function( cat, a, b, iota )
+              function( D, a, b, iota )
                 
-                return ReinterpretationOfMorphism( cat, a, InterpretMorphismFromDistinguishedObjectToHomomorphismStructureAsMorphismExtendedByFullEmbedding( ModelingCategory( cat ), HC, ModelingObject( cat, a ), ModelingObject( cat, b ), iota ), b );
+                return ReinterpretationOfMorphism( D, a, InterpretMorphismFromDistinguishedObjectToHomomorphismStructureAsMorphismExtendedByFullEmbedding( ModelingCategory( D ), HC, ModelingObject( D, a ), ModelingObject( D, b ), iota ), b );
                 
             end, OperationWeight( C, "InterpretMorphismFromDistinguishedObjectToHomomorphismStructureAsMorphism" ) );
         fi;
