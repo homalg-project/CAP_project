@@ -40,6 +40,8 @@ InstallGlobalFunction( FiniteSkeletalDiscreteCategory,
     
     SetIsFiniteCategory( D, true );
     
+    SetIsFinitelyPresentedCategory( D, true );
+    
     SetIsSkeletalCategory( D, true );
     
     SetIsDiscreteCategory( D, true );
@@ -153,6 +155,22 @@ InstallGlobalFunction( FiniteSkeletalDiscreteCategory,
     end );
     
     ##
+    AddSetOfGeneratingMorphismsOfCategory( D,
+      function( D )
+        
+        return CapJitTypedExpression( [ ], {} -> CAP_INTERNAL_GET_DATA_TYPE_FROM_STRING( "list_of_morphisms", D ) );
+        
+    end );
+    
+    ##
+    AddSetOfDefiningRelationsOfCategory( D,
+      function( D )
+        
+        return CapJitTypedExpression( [ ], {} -> CAP_INTERNAL_GET_DATA_TYPE_FROM_STRING( "list_for_defining_relations", D ) );
+        
+    end, 1 );
+    
+    ##
     AddMorphismsOfExternalHom( D,
       function( D, source, target )
         
@@ -169,6 +187,39 @@ InstallGlobalFunction( FiniteSkeletalDiscreteCategory,
     return D;
     
 end ) );
+
+##
+InstallMethodForCompilerForCAP( SetOfObjects,
+        "for a finite skeletal discrete category",
+        [ IsFiniteSkeletalDiscreteCategory ],
+        
+  function( D )
+    
+    return SetOfObjectsOfCategory( D );
+    
+end );
+
+##
+InstallMethodForCompilerForCAP( SetOfGeneratingMorphisms,
+        "for a finite skeletal discrete category",
+        [ IsFiniteSkeletalDiscreteCategory ],
+        
+  function( D )
+    
+    return SetOfGeneratingMorphismsOfCategory( D );
+    
+end );
+
+##
+InstallMethodForCompilerForCAP( SetOfDefiningRelations,
+        "for a finite skeletal discrete category",
+        [ IsFiniteSkeletalDiscreteCategory ],
+        
+  function( D )
+    
+    return SetOfDefiningRelationsOfCategory( D );
+    
+end );
 
 #################################
 #

@@ -7,6 +7,16 @@ LoadPackage( "CAP", false );
 #! true
 D := FiniteSkeletalDiscreteCategory( [ 1 .. 5 ] );
 #! FiniteSkeletalDiscreteCategory( [ 1 .. 5 ] )
+Display( D );
+#! A CAP category with name FiniteSkeletalDiscreteCategory( [ 1 .. 5 ] ):
+#! 
+#! 15 primitive operations were used to derive 27 operations for this category \
+#! which algorithmically
+#! * IsFiniteCategory
+#! * IsFinitelyPresentedCategory
+#! and furthermore mathematically
+#! * IsDiscreteCategory
+#! * IsSkeletalCategory
 one := ObjectConstructor( D, 1 );
 #! <An object in FiniteSkeletalDiscreteCategory( [ 1 .. 5 ] )>
 IsWellDefinedForObjects( one );
@@ -31,8 +41,12 @@ Display( id_one );
 #! 1
 IsEqualForMorphisms( PreCompose( id_one, id_one ), id_one );
 #! true
-Length( SetOfObjectsOfCategory( D ) );
+Length( SetOfObjects( D ) );
 #! 5
-Length( SetOfMorphismsOfFiniteCategory( D ) );
+Length( SetOfMorphisms( D ) );
 #! 5
+Length( SetOfGeneratingMorphisms( D ) );
+#! 0
+Length( SetOfDefiningRelations( D ) );
+#! 0
 #! @EndExample
