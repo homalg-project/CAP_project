@@ -41,7 +41,13 @@ Length( SetOfMorphisms( T ) );
 #! 1
 Length( SetOfGeneratingMorphisms( T ) );
 #! 0
+DecompositionOfMorphismInFinitelyGeneratedCategory( id_z );
+#! [  ]
+DecompositionOfMorphismInFinitelyGeneratedLinearCategory( id_z );
+#! [ [  ], [  ] ]
 Length( SetOfDefiningRelations( T ) );
+#! 0
+Length( SetOfDefiningLinearRelations( T ) );
 #! 0
 Length( BasisOfExternalHom( z, z ) );
 #! 0
@@ -75,7 +81,13 @@ Length( SetOfMorphisms( Top ) );
 #! 1
 Length( SetOfGeneratingMorphisms( Top ) );
 #! 0
+DecompositionOfMorphismInFinitelyGeneratedCategory( id_zop );
+#! [  ]
+DecompositionOfMorphismInFinitelyGeneratedLinearCategory( id_zop );
+#! [ [  ], [  ] ]
 Length( SetOfDefiningRelations( Top ) );
+#! 0
+Length( SetOfDefiningLinearRelations( Top ) );
 #! 0
 Length( BasisOfExternalHom( zop, zop ) );
 #! 0
@@ -93,7 +105,13 @@ Length( SetOfMorphisms( W ) );
 #! 1
 Length( SetOfGeneratingMorphisms( W ) );
 #! 0
+DecompositionOfMorphismInFinitelyGeneratedCategory( id_zw );
+#! [  ]
+DecompositionOfMorphismInFinitelyGeneratedLinearCategory( id_zw );
+#! [ [  ], [  ] ]
 Length( SetOfDefiningRelations( W ) );
+#! 0
+Length( SetOfDefiningLinearRelations( W ) );
 #! 0
 Length( BasisOfExternalHom( zw, zw ) );
 #! 0

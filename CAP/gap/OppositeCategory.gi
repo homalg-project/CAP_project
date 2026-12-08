@@ -354,6 +354,10 @@ BindGlobal( "CAP_INTERNAL_INSTALL_OPPOSITE_ADDS_FROM_CATEGORY",
                 
                 return_statement := "return List( result, quadruple -> NTuple( 4, quadruple[2], quadruple[1], Reversed( quadruple[3] ), Reversed( quadruple[4] ) ) );";
                 
+            elif return_type = "list_for_defining_linear_relations" then
+                
+                return_statement := "return List( result, quadruple -> NTuple( 4, quadruple[2], quadruple[1], quadruple[3], List( quadruple[4], word -> Reversed( word ) ) ) );";
+                
             else
                 
                 Error( "this case is not handled yet" );
@@ -627,6 +631,17 @@ InstallMethodForCompilerForCAP( SetOfDefiningRelations,
   function( op_cat )
     
     return SetOfDefiningRelationsOfCategory( op_cat );
+    
+end );
+
+##
+InstallMethodForCompilerForCAP( SetOfDefiningLinearRelations,
+        "for an opposite category",
+        [ WasCreatedAsOppositeCategory ],
+        
+  function( op_cat )
+    
+    return SetOfDefiningLinearRelationsOfLinearCategory( op_cat );
     
 end );
 

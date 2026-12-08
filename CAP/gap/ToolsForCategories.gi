@@ -158,6 +158,15 @@ InstallGlobalFunction( "CAP_INTERNAL_GET_DATA_TYPE_FROM_STRING", function ( stri
         
         return CapJitDataTypeOfListOf( CapJitDataTypeOfNTupleOf( 4, integer, integer, list_of_integers, list_of_integers ) );
         
+    elif string = "list_for_defining_linear_relations" then
+        
+        return CapJitDataTypeOfListOf(
+                       CapJitDataTypeOfNTupleOf( 4,
+                               integer,
+                               integer,
+                               CAP_INTERNAL_GET_DATA_TYPE_FROM_STRING( "list_of_elements_of_commutative_semiring_of_linear_structure", category ),
+                               CapJitDataTypeOfListOf( list_of_integers ) ) );
+        
     elif string = "list_of_twocells" then
         
         return CapJitDataTypeOfListOf( CapJitDataTypeOfTwoCellOfCategory( category ) );
@@ -243,6 +252,12 @@ InstallGlobalFunction( "CAP_INTERNAL_GET_DATA_TYPE_FROM_STRING", function ( stri
     elif string = "list_of_elements_of_commutative_semiring_of_linear_structure" then
         
         return CapJitDataTypeOfListOf( CAP_INTERNAL_GET_DATA_TYPE_FROM_STRING( "element_of_commutative_semiring_of_linear_structure", category ) );
+        
+    elif string = "list_of_elements_of_commutative_semiring_of_linear_structure_and_list_of_lists_of_integers" then
+        
+        return CapJitDataTypeOfNTupleOf( 2,
+                       CAP_INTERNAL_GET_DATA_TYPE_FROM_STRING( "list_of_elements_of_commutative_semiring_of_linear_structure", category ),
+                       CapJitDataTypeOfListOf( CAP_INTERNAL_GET_DATA_TYPE_FROM_STRING( "list_of_integers" ) ) );
         
     elif string = "list_of_integers_and_list_of_morphisms" then
         

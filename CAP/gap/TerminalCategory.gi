@@ -281,6 +281,23 @@ InstallGlobalFunction( TerminalCategoryWithSingleObject, FunctionWithNamedArgume
         
     end, 1 );
     
+    ## the unique morphism is the identity morphism, which is represented by the empty word
+    AddDecompositionOfMorphismInFinitelyGeneratedCategory( T,
+      function( T, morphism )
+        
+        return CapJitTypedExpression( [ ], {} -> CAP_INTERNAL_GET_DATA_TYPE_FROM_STRING( "list_of_integers", T ) );
+        
+    end, 1 );
+    
+    ## the unique morphism is the zero morphism, which is represented by the empty linear combination
+    AddDecompositionOfMorphismInFinitelyGeneratedLinearCategory( T,
+      function( T, morphism )
+        
+        return Pair( CapJitTypedExpression( [ ], {} -> CAP_INTERNAL_GET_DATA_TYPE_FROM_STRING( "list_of_elements_of_commutative_semiring_of_linear_structure", T ) ),
+                     CapJitTypedExpression( [ ], {} -> CapJitDataTypeOfListOf( CAP_INTERNAL_GET_DATA_TYPE_FROM_STRING( "list_of_integers", T ) ) ) );
+        
+    end, 1 );
+    
     ##
     AddSetOfDefiningRelationsOfCategory( T,
       function( T )
@@ -293,7 +310,7 @@ InstallGlobalFunction( TerminalCategoryWithSingleObject, FunctionWithNamedArgume
     AddSetOfDefiningLinearRelationsOfLinearCategory( T,
       function( T )
         
-        return CapJitTypedExpression( [ ], {} -> CAP_INTERNAL_GET_DATA_TYPE_FROM_STRING( "list_of_morphisms", T ) );
+        return CapJitTypedExpression( [ ], {} -> CAP_INTERNAL_GET_DATA_TYPE_FROM_STRING( "list_for_defining_linear_relations", T ) );
         
     end, 1 );
     
@@ -352,6 +369,16 @@ InstallMethodForCompilerForCAP( SetOfDefiningRelations,
   function( T )
     
     return SetOfDefiningRelationsOfCategory( T );
+    
+end );
+
+##
+InstallMethodForCompilerForCAP( SetOfDefiningLinearRelations,
+        [ IsCapTerminalCategoryWithSingleObject ],
+        
+  function( T )
+    
+    return SetOfDefiningLinearRelationsOfLinearCategory( T );
     
 end );
 

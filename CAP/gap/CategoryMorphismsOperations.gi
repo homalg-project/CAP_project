@@ -443,6 +443,12 @@ InstallMethod( SetOfDefiningRelationsAsUnresolvableAttribute,
         
   SetOfDefiningRelationsOfCategory );
 
+##
+InstallMethod( SetOfDefiningLinearRelationsAsUnresolvableAttribute,
+        [ IsCapCategory ],
+        
+  SetOfDefiningLinearRelationsOfLinearCategory );
+
 InstallMethod( HomStructure,
                [ IsCapCategoryMorphism, IsCapCategoryMorphism ],
                

@@ -1185,6 +1185,56 @@ AddDerivationToCAP( CoproductFunctorial,
     
 end : is_with_given_derivation := true );
 
+## DecompositionOfMorphismInFinitelyGeneratedCategory
+InstallMethod( AddDecompositionOfMorphismInFinitelyGeneratedCategory,
+               [ IsCapCategory, IsFunction ],
+               
+  function( category, func )
+    
+    AddCapOperation( "DecompositionOfMorphismInFinitelyGeneratedCategory", category, func, -1 );
+    
+end );
+
+InstallMethod( AddDecompositionOfMorphismInFinitelyGeneratedCategory,
+               [ IsCapCategory, IsFunction, IsInt ],
+               
+    FunctionWithNamedArguments(
+        [
+            [ "IsPrecompiledDerivation", false ],
+        ],
+        function( CAP_NAMED_ARGUMENTS, category, func, weight )
+            
+            AddCapOperation( "DecompositionOfMorphismInFinitelyGeneratedCategory", category, func, weight : IsPrecompiledDerivation := CAP_NAMED_ARGUMENTS.IsPrecompiledDerivation );
+            
+        end
+    )
+);
+
+## DecompositionOfMorphismInFinitelyGeneratedLinearCategory
+InstallMethod( AddDecompositionOfMorphismInFinitelyGeneratedLinearCategory,
+               [ IsCapCategory, IsFunction ],
+               
+  function( category, func )
+    
+    AddCapOperation( "DecompositionOfMorphismInFinitelyGeneratedLinearCategory", category, func, -1 );
+    
+end );
+
+InstallMethod( AddDecompositionOfMorphismInFinitelyGeneratedLinearCategory,
+               [ IsCapCategory, IsFunction, IsInt ],
+               
+    FunctionWithNamedArguments(
+        [
+            [ "IsPrecompiledDerivation", false ],
+        ],
+        function( CAP_NAMED_ARGUMENTS, category, func, weight )
+            
+            AddCapOperation( "DecompositionOfMorphismInFinitelyGeneratedLinearCategory", category, func, weight : IsPrecompiledDerivation := CAP_NAMED_ARGUMENTS.IsPrecompiledDerivation );
+            
+        end
+    )
+);
+
 ## DirectProduct
 InstallMethod( AddDirectProduct,
                [ IsCapCategory, IsFunction ],

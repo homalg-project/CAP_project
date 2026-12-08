@@ -215,6 +215,14 @@ DeclareProperty( "IsFinitelyPresentedCategory",
 AddCategoricalProperty( [ "IsFinitelyPresentedCategory", "IsFinitelyPresentedCategory" ] );
 
 #! @Description
+#!  The (evil) property of <A>C</A> being a finitely generated linear category.
+#! @Arguments C
+DeclareProperty( "IsFinitelyGeneratedLinearCategory",
+        IsCapCategory );
+
+AddCategoricalProperty( [ "IsFinitelyGeneratedLinearCategory", "IsFinitelyGeneratedLinearCategory" ] );
+
+#! @Description
 #!  The (evil) property of <A>C</A> being a finitely presented.
 #! @Arguments C
 DeclareProperty( "IsFinitelyPresentedLinearCategory",
