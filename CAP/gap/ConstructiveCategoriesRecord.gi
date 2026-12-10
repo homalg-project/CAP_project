@@ -36,7 +36,15 @@ CAP_INTERNAL_CONSTRUCTIVE_CATEGORIES_RECORD.IsFinitelyGeneratedCategory :=
   DuplicateFreeList(
           Concatenation(
                   ListOfDefiningOperations( "IsObjectFiniteCategory" ),
-                  [ "SetOfGeneratingMorphismsOfCategory" ] ) );
+                  [ "SetOfGeneratingMorphismsOfCategory",
+                    "DecompositionOfMorphismInFinitelyGeneratedCategory" ] ) );
+
+CAP_INTERNAL_CONSTRUCTIVE_CATEGORIES_RECORD.IsFinitelyGeneratedLinearCategory :=
+  DuplicateFreeList(
+          Concatenation(
+                  ListOfDefiningOperations( "IsObjectFiniteCategory" ),
+                  [ "SetOfGeneratingMorphismsOfCategory",
+                    "DecompositionOfMorphismInFinitelyGeneratedLinearCategory" ] ) );
 
 CAP_INTERNAL_CONSTRUCTIVE_CATEGORIES_RECORD.IsFinitelyPresentedCategory :=
   DuplicateFreeList(
@@ -47,7 +55,7 @@ CAP_INTERNAL_CONSTRUCTIVE_CATEGORIES_RECORD.IsFinitelyPresentedCategory :=
 CAP_INTERNAL_CONSTRUCTIVE_CATEGORIES_RECORD.IsFinitelyPresentedLinearCategory :=
   DuplicateFreeList(
           Concatenation(
-                  ListOfDefiningOperations( "IsFinitelyGeneratedCategory" ),
+                  ListOfDefiningOperations( "IsFinitelyGeneratedLinearCategory" ),
                   [ "SetOfDefiningLinearRelationsOfLinearCategory" ] ) );
 
 CAP_INTERNAL_CONSTRUCTIVE_CATEGORIES_RECORD.IsEquippedWithHomomorphismStructure := Concatenation(

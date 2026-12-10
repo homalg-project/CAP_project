@@ -275,6 +275,17 @@ InstallMethodForCompilerForCAP( SetOfDefiningRelations,
     
 end );
 
+##
+InstallMethodForCompilerForCAP( SetOfDefiningLinearRelations,
+        "for a wrapper category",
+        [ IsWrapperCapCategory ],
+        
+  function( W )
+    
+    return SetOfDefiningLinearRelationsOfLinearCategory( W );
+    
+end );
+
 ##################################
 ##
 ## View & Display

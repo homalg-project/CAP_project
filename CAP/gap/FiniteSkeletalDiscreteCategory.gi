@@ -162,6 +162,14 @@ InstallGlobalFunction( FiniteSkeletalDiscreteCategory,
         
     end );
     
+    ## all morphisms are identity morphisms, which are represented by the empty word
+    AddDecompositionOfMorphismInFinitelyGeneratedCategory( D,
+      function( D, morphism )
+        
+        return CapJitTypedExpression( [ ], {} -> CAP_INTERNAL_GET_DATA_TYPE_FROM_STRING( "list_of_integers", D ) );
+        
+    end );
+    
     ##
     AddSetOfDefiningRelationsOfCategory( D,
       function( D )

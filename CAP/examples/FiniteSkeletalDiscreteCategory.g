@@ -10,7 +10,7 @@ D := FiniteSkeletalDiscreteCategory( [ 1 .. 5 ] );
 Display( D );
 #! A CAP category with name FiniteSkeletalDiscreteCategory( [ 1 .. 5 ] ):
 #! 
-#! 15 primitive operations were used to derive 27 operations for this category \
+#! 16 primitive operations were used to derive 28 operations for this category \
 #! which algorithmically
 #! * IsFiniteCategory
 #! * IsFinitelyPresentedCategory
@@ -47,6 +47,8 @@ Length( SetOfMorphisms( D ) );
 #! 5
 Length( SetOfGeneratingMorphisms( D ) );
 #! 0
+DecompositionOfMorphismInFinitelyGeneratedCategory( id_one );
+#! [  ]
 Length( SetOfDefiningRelations( D ) );
 #! 0
 #! @EndExample

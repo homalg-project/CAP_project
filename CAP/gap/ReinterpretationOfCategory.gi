@@ -227,6 +227,29 @@ InstallMethod( ReinterpretationOfCategory,
         
     fi;
     
+    ## the i-th generating morphism of D is the reinterpretation of the i-th generating morphism of the modeling category
+    if "DecompositionOfMorphismInFinitelyGeneratedCategory" in list_of_operations_to_install then
+        
+        AddDecompositionOfMorphismInFinitelyGeneratedCategory( D,
+          function( D, mor )
+            
+            return DecompositionOfMorphismInFinitelyGeneratedCategory( ModelingCategory( D ), ModelingMorphism( D, mor ) );
+            
+        end, OperationWeight( C, "DecompositionOfMorphismInFinitelyGeneratedCategory" ) );
+        
+    fi;
+    
+    if "DecompositionOfMorphismInFinitelyGeneratedLinearCategory" in list_of_operations_to_install then
+        
+        AddDecompositionOfMorphismInFinitelyGeneratedLinearCategory( D,
+          function( D, mor )
+            
+            return DecompositionOfMorphismInFinitelyGeneratedLinearCategory( ModelingCategory( D ), ModelingMorphism( D, mor ) );
+            
+        end, OperationWeight( C, "DecompositionOfMorphismInFinitelyGeneratedLinearCategory" ) );
+        
+    fi;
+    
     if "SetOfDefiningRelationsOfCategory" in list_of_operations_to_install then
         
         AddSetOfDefiningRelationsOfCategory( D,
@@ -235,6 +258,17 @@ InstallMethod( ReinterpretationOfCategory,
             return SetOfDefiningRelationsOfCategory( ModelingCategory( D ) );
             
         end, OperationWeight( C, "SetOfDefiningRelationsOfCategory" ) );
+        
+    fi;
+    
+    if "SetOfDefiningLinearRelationsOfLinearCategory" in list_of_operations_to_install then
+        
+        AddSetOfDefiningLinearRelationsOfLinearCategory( D,
+          function( D )
+            
+            return SetOfDefiningLinearRelationsOfLinearCategory( ModelingCategory( D ) );
+            
+        end, OperationWeight( C, "SetOfDefiningLinearRelationsOfLinearCategory" ) );
         
     fi;
     
