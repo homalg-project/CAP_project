@@ -177,70 +177,77 @@
   
   [33X[0;0YThe (evil) property of [3XC[103X being a finitely presented.[133X
   
-  [1X1.2-9 IsFinitelyPresentedLinearCategory[101X
+  [1X1.2-9 IsFinitelyGeneratedLinearCategory[101X
+  
+  [33X[1;0Y[29X[2XIsFinitelyGeneratedLinearCategory[102X( [3XC[103X ) [32X property[133X
+  [6XReturns:[106X  [33X[0;10Y[9Xtrue[109X or [9Xfalse[109X[133X
+  
+  [33X[0;0YThe (evil) property of [3XC[103X being a finitely generated linear category.[133X
+  
+  [1X1.2-10 IsFinitelyPresentedLinearCategory[101X
   
   [33X[1;0Y[29X[2XIsFinitelyPresentedLinearCategory[102X( [3XC[103X ) [32X property[133X
   [6XReturns:[106X  [33X[0;10Y[9Xtrue[109X or [9Xfalse[109X[133X
   
   [33X[0;0YThe (evil) property of [3XC[103X being a finitely presented.[133X
   
-  [1X1.2-10 IsEquippedWithHomomorphismStructure[101X
+  [1X1.2-11 IsEquippedWithHomomorphismStructure[101X
   
   [33X[1;0Y[29X[2XIsEquippedWithHomomorphismStructure[102X( [3XC[103X ) [32X property[133X
   [6XReturns:[106X  [33X[0;10Y[9Xtrue[109X or [9Xfalse[109X[133X
   
   [33X[0;0YThe property of the category [3XC[103X being equipped with a homomorphism structure.[133X
   
-  [1X1.2-11 IsCategoryWithDecidableLifts[101X
+  [1X1.2-12 IsCategoryWithDecidableLifts[101X
   
   [33X[1;0Y[29X[2XIsCategoryWithDecidableLifts[102X( [3XC[103X ) [32X property[133X
   [6XReturns:[106X  [33X[0;10Y[9Xtrue[109X or [9Xfalse[109X[133X
   
   [33X[0;0YThe property of the category [3XC[103X having decidable lifts.[133X
   
-  [1X1.2-12 IsCategoryWithDecidableColifts[101X
+  [1X1.2-13 IsCategoryWithDecidableColifts[101X
   
   [33X[1;0Y[29X[2XIsCategoryWithDecidableColifts[102X( [3XC[103X ) [32X property[133X
   [6XReturns:[106X  [33X[0;10Y[9Xtrue[109X or [9Xfalse[109X[133X
   
   [33X[0;0YThe property of the category [3XC[103X having decidable colifts.[133X
   
-  [1X1.2-13 IsCategoryWithInitialObject[101X
+  [1X1.2-14 IsCategoryWithInitialObject[101X
   
   [33X[1;0Y[29X[2XIsCategoryWithInitialObject[102X( [3XC[103X ) [32X property[133X
   [6XReturns:[106X  [33X[0;10Y[9Xtrue[109X or [9Xfalse[109X[133X
   
   [33X[0;0YThe property of the category [3XC[103X having an initial object.[133X
   
-  [1X1.2-14 IsCategoryWithTerminalObject[101X
+  [1X1.2-15 IsCategoryWithTerminalObject[101X
   
   [33X[1;0Y[29X[2XIsCategoryWithTerminalObject[102X( [3XC[103X ) [32X property[133X
   [6XReturns:[106X  [33X[0;10Y[9Xtrue[109X or [9Xfalse[109X[133X
   
   [33X[0;0YThe property of the category [3XC[103X having a terminal object.[133X
   
-  [1X1.2-15 IsCategoryWithZeroObject[101X
+  [1X1.2-16 IsCategoryWithZeroObject[101X
   
   [33X[1;0Y[29X[2XIsCategoryWithZeroObject[102X( [3XC[103X ) [32X property[133X
   [6XReturns:[106X  [33X[0;10Y[9Xtrue[109X or [9Xfalse[109X[133X
   
   [33X[0;0YThe property of the category [3XC[103X having a zero object.[133X
   
-  [1X1.2-16 IsCategoryWithEqualizers[101X
+  [1X1.2-17 IsCategoryWithEqualizers[101X
   
   [33X[1;0Y[29X[2XIsCategoryWithEqualizers[102X( [3XC[103X ) [32X property[133X
   [6XReturns:[106X  [33X[0;10Y[9Xtrue[109X or [9Xfalse[109X[133X
   
   [33X[0;0YThe property of the category [3XC[103X having all equalizers.[133X
   
-  [1X1.2-17 IsCategoryWithCoequalizers[101X
+  [1X1.2-18 IsCategoryWithCoequalizers[101X
   
   [33X[1;0Y[29X[2XIsCategoryWithCoequalizers[102X( [3XC[103X ) [32X property[133X
   [6XReturns:[106X  [33X[0;10Y[9Xtrue[109X or [9Xfalse[109X[133X
   
   [33X[0;0YThe property of the category [3XC[103X having all coequalizers.[133X
   
-  [1X1.2-18 IsCategoryWithCoequalizersOfIdentityAndAutomorphisms[101X
+  [1X1.2-19 IsCategoryWithCoequalizersOfIdentityAndAutomorphisms[101X
   
   [33X[1;0Y[29X[2XIsCategoryWithCoequalizersOfIdentityAndAutomorphisms[102X( [3XC[103X ) [32X property[133X
   [6XReturns:[106X  [33X[0;10Y[9Xtrue[109X or [9Xfalse[109X[133X
@@ -248,7 +255,7 @@
   [33X[0;0YThe  property  of  the category [3XC[103X having all coequalizers of an identity and
   automorphisms.[133X
   
-  [1X1.2-19 IsCategoryWithEqualizersOfIdentityAndAutomorphisms[101X
+  [1X1.2-20 IsCategoryWithEqualizersOfIdentityAndAutomorphisms[101X
   
   [33X[1;0Y[29X[2XIsCategoryWithEqualizersOfIdentityAndAutomorphisms[102X( [3XC[103X ) [32X property[133X
   [6XReturns:[106X  [33X[0;10Y[9Xtrue[109X or [9Xfalse[109X[133X
@@ -256,7 +263,7 @@
   [33X[0;0YThe  property  of  the  category  [3XC[103X having all equalizers of an identity and
   automorphisms.[133X
   
-  [1X1.2-20 IsEnrichedOverCommutativeRegularSemigroup[101X
+  [1X1.2-21 IsEnrichedOverCommutativeRegularSemigroup[101X
   
   [33X[1;0Y[29X[2XIsEnrichedOverCommutativeRegularSemigroup[102X( [3XC[103X ) [32X property[133X
   [6XReturns:[106X  [33X[0;10Y[9Xtrue[109X or [9Xfalse[109X[133X
@@ -264,7 +271,7 @@
   [33X[0;0YThe  property  of  the  category [3XC[103X being enriched over a commutative regular
   semigroup.[133X
   
-  [1X1.2-21 IsSkeletalCategory[101X
+  [1X1.2-22 IsSkeletalCategory[101X
   
   [33X[1;0Y[29X[2XIsSkeletalCategory[102X( [3XC[103X ) [32X property[133X
   [6XReturns:[106X  [33X[0;10Y[9Xtrue[109X or [9Xfalse[109X[133X
@@ -272,21 +279,21 @@
   [33X[0;0YThe   property   of   the  category  [3XC[103X  being  skeletal,  that  is,  whether
   [10XIsEqualForObjects[110X and [10XIsIsomorphicForObjects[110X coincide.[133X
   
-  [1X1.2-22 IsAbCategory[101X
+  [1X1.2-23 IsAbCategory[101X
   
   [33X[1;0Y[29X[2XIsAbCategory[102X( [3XC[103X ) [32X property[133X
   [6XReturns:[106X  [33X[0;10Y[9Xtrue[109X or [9Xfalse[109X[133X
   
   [33X[0;0YThe property of the category [3XC[103X being preadditive.[133X
   
-  [1X1.2-23 IsLinearCategoryOverCommutativeSemiring[101X
+  [1X1.2-24 IsLinearCategoryOverCommutativeSemiring[101X
   
   [33X[1;0Y[29X[2XIsLinearCategoryOverCommutativeSemiring[102X( [3XC[103X ) [32X property[133X
   [6XReturns:[106X  [33X[0;10Y[9Xtrue[109X or [9Xfalse[109X[133X
   
   [33X[0;0YThe property of the category [3XC[103X being linear over a commutative semiring.[133X
   
-  [1X1.2-24 IsLinearCategoryOverCommutativeSemiringWithFinitelyGeneratedFreeExternalHoms[101X
+  [1X1.2-25 IsLinearCategoryOverCommutativeSemiringWithFinitelyGeneratedFreeExternalHoms[101X
   
   [33X[1;0Y[29X[2XIsLinearCategoryOverCommutativeSemiringWithFinitelyGeneratedFreeExternalHoms[102X( [3XC[103X ) [32X property[133X
   [6XReturns:[106X  [33X[0;10Y[9Xtrue[109X or [9Xfalse[109X[133X
@@ -294,14 +301,14 @@
   [33X[0;0YThe  property  of  the category [3XC[103X being linear over a commutative semiring [23Xk[123X
   such that all external homs are finitely generated free [23Xk[123X-modules.[133X
   
-  [1X1.2-25 IsLinearCategoryOverCommutativeRing[101X
+  [1X1.2-26 IsLinearCategoryOverCommutativeRing[101X
   
   [33X[1;0Y[29X[2XIsLinearCategoryOverCommutativeRing[102X( [3XC[103X ) [32X property[133X
   [6XReturns:[106X  [33X[0;10Y[9Xtrue[109X or [9Xfalse[109X[133X
   
   [33X[0;0YThe property of the category [3XC[103X being linear over a commutative ring.[133X
   
-  [1X1.2-26 IsLinearCategoryOverCommutativeRingWithFinitelyGeneratedFreeExternalHoms[101X
+  [1X1.2-27 IsLinearCategoryOverCommutativeRingWithFinitelyGeneratedFreeExternalHoms[101X
   
   [33X[1;0Y[29X[2XIsLinearCategoryOverCommutativeRingWithFinitelyGeneratedFreeExternalHoms[102X( [3XC[103X ) [32X property[133X
   [6XReturns:[106X  [33X[0;10Y[9Xtrue[109X or [9Xfalse[109X[133X
@@ -309,70 +316,70 @@
   [33X[0;0YThe  property  of the category [3XC[103X being linear over a commutative ring [23Xk[123X such
   that all external homs are finitely generated free [23Xk[123X-modules.[133X
   
-  [1X1.2-27 IsCategoryWithKernels[101X
+  [1X1.2-28 IsCategoryWithKernels[101X
   
   [33X[1;0Y[29X[2XIsCategoryWithKernels[102X( [3XC[103X ) [32X property[133X
   [6XReturns:[106X  [33X[0;10Y[9Xtrue[109X or [9Xfalse[109X[133X
   
   [33X[0;0YThe property of the category [3XC[103X having all kernels.[133X
   
-  [1X1.2-28 IsCategoryWithCokernels[101X
+  [1X1.2-29 IsCategoryWithCokernels[101X
   
   [33X[1;0Y[29X[2XIsCategoryWithCokernels[102X( [3XC[103X ) [32X property[133X
   [6XReturns:[106X  [33X[0;10Y[9Xtrue[109X or [9Xfalse[109X[133X
   
   [33X[0;0YThe property of the category [3XC[103X having all cokernels.[133X
   
-  [1X1.2-29 IsAdditiveCategory[101X
+  [1X1.2-30 IsAdditiveCategory[101X
   
   [33X[1;0Y[29X[2XIsAdditiveCategory[102X( [3XC[103X ) [32X property[133X
   [6XReturns:[106X  [33X[0;10Y[9Xtrue[109X or [9Xfalse[109X[133X
   
   [33X[0;0YThe property of the category [3XC[103X being additive.[133X
   
-  [1X1.2-30 IsPreAbelianCategory[101X
+  [1X1.2-31 IsPreAbelianCategory[101X
   
   [33X[1;0Y[29X[2XIsPreAbelianCategory[102X( [3XC[103X ) [32X property[133X
   [6XReturns:[106X  [33X[0;10Y[9Xtrue[109X or [9Xfalse[109X[133X
   
   [33X[0;0YThe property of the category [3XC[103X being preabelian.[133X
   
-  [1X1.2-31 IsAbelianCategory[101X
+  [1X1.2-32 IsAbelianCategory[101X
   
   [33X[1;0Y[29X[2XIsAbelianCategory[102X( [3XC[103X ) [32X property[133X
   [6XReturns:[106X  [33X[0;10Y[9Xtrue[109X or [9Xfalse[109X[133X
   
   [33X[0;0YThe property of the category [3XC[103X being abelian.[133X
   
-  [1X1.2-32 IsAbelianCategoryWithEnoughProjectives[101X
+  [1X1.2-33 IsAbelianCategoryWithEnoughProjectives[101X
   
   [33X[1;0Y[29X[2XIsAbelianCategoryWithEnoughProjectives[102X( [3XC[103X ) [32X property[133X
   [6XReturns:[106X  [33X[0;10Y[9Xtrue[109X or [9Xfalse[109X[133X
   
   [33X[0;0YThe property of the category [3XC[103X being abelian with enough projectives.[133X
   
-  [1X1.2-33 IsAbelianCategoryWithEnoughInjectives[101X
+  [1X1.2-34 IsAbelianCategoryWithEnoughInjectives[101X
   
   [33X[1;0Y[29X[2XIsAbelianCategoryWithEnoughInjectives[102X( [3XC[103X ) [32X property[133X
   [6XReturns:[106X  [33X[0;10Y[9Xtrue[109X or [9Xfalse[109X[133X
   
   [33X[0;0YThe property of the category [3XC[103X being abelian with enough injectives.[133X
   
-  [1X1.2-34 IsLocallyOfFiniteProjectiveDimension[101X
+  [1X1.2-35 IsLocallyOfFiniteProjectiveDimension[101X
   
   [33X[1;0Y[29X[2XIsLocallyOfFiniteProjectiveDimension[102X( [3XC[103X ) [32X property[133X
   [6XReturns:[106X  [33X[0;10Y[9Xtrue[109X or [9Xfalse[109X[133X
   
   [33X[0;0YThe property of the category [3XC[103X being locally of finite projective dimension.[133X
   
-  [1X1.2-35 IsLocallyOfFiniteInjectiveDimension[101X
+  [1X1.2-36 IsLocallyOfFiniteInjectiveDimension[101X
   
   [33X[1;0Y[29X[2XIsLocallyOfFiniteInjectiveDimension[102X( [3XC[103X ) [32X property[133X
   [6XReturns:[106X  [33X[0;10Y[9Xtrue[109X or [9Xfalse[109X[133X
   
   [33X[0;0YThe property of the category [3XC[103X being locally of finite injective dimension.[133X
   
-  [1X1.2-36 ListOfDefiningOperations[101X
+  [1X1.2-37 ListOfDefiningOperations[101X
   
   [33X[1;0Y[29X[2XListOfDefiningOperations[102X( [3Xcategorical_property[103X ) [32X function[133X
   [6XReturns:[106X  [33X[0;10Ya list[133X

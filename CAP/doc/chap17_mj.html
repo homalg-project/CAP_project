@@ -150,7 +150,7 @@ FiniteSkeletalDiscreteCategory( [ 1 .. 5 ] )
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( D );</span>
 A CAP category with name FiniteSkeletalDiscreteCategory( [ 1 .. 5 ] ):
 
-15 primitive operations were used to derive 27 operations for this category \
+16 primitive operations were used to derive 28 operations for this category \
 which algorithmically
 * IsFiniteCategory
 * IsFinitelyPresentedCategory
@@ -187,6 +187,8 @@ true
 5
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Length( SetOfGeneratingMorphisms( D ) );</span>
 0
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">DecompositionOfMorphismInFinitelyGeneratedCategory( id_one );</span>
+[  ]
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Length( SetOfDefiningRelations( D ) );</span>
 0
 </pre></div>
@@ -509,7 +511,13 @@ true
 1
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Length( SetOfGeneratingMorphisms( T ) );</span>
 0
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">DecompositionOfMorphismInFinitelyGeneratedCategory( id_z );</span>
+[  ]
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">DecompositionOfMorphismInFinitelyGeneratedLinearCategory( id_z );</span>
+[ [  ], [  ] ]
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Length( SetOfDefiningRelations( T ) );</span>
+0
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Length( SetOfDefiningLinearRelations( T ) );</span>
 0
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Length( BasisOfExternalHom( z, z ) );</span>
 0
@@ -543,7 +551,13 @@ Opposite( TerminalCategoryWithSingleObject( ) )
 1
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Length( SetOfGeneratingMorphisms( Top ) );</span>
 0
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">DecompositionOfMorphismInFinitelyGeneratedCategory( id_zop );</span>
+[  ]
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">DecompositionOfMorphismInFinitelyGeneratedLinearCategory( id_zop );</span>
+[ [  ], [  ] ]
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Length( SetOfDefiningRelations( Top ) );</span>
+0
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Length( SetOfDefiningLinearRelations( Top ) );</span>
 0
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Length( BasisOfExternalHom( zop, zop ) );</span>
 0
@@ -561,7 +575,13 @@ WrapperCategory( TerminalCategoryWithSingleObject( ) )
 1
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Length( SetOfGeneratingMorphisms( W ) );</span>
 0
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">DecompositionOfMorphismInFinitelyGeneratedCategory( id_zw );</span>
+[  ]
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">DecompositionOfMorphismInFinitelyGeneratedLinearCategory( id_zw );</span>
+[ [  ], [  ] ]
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Length( SetOfDefiningRelations( W ) );</span>
+0
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Length( SetOfDefiningLinearRelations( W ) );</span>
 0
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Length( BasisOfExternalHom( zw, zw ) );</span>
 0

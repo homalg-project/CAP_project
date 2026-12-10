@@ -91,7 +91,7 @@
     [4X[25Xgap>[125X [27XDisplay( D );[127X[104X
     [4X[28XA CAP category with name FiniteSkeletalDiscreteCategory( [ 1 .. 5 ] ):[128X[104X
     [4X[28X[128X[104X
-    [4X[28X15 primitive operations were used to derive 27 operations for this category \[128X[104X
+    [4X[28X16 primitive operations were used to derive 28 operations for this category \[128X[104X
     [4X[28Xwhich algorithmically[128X[104X
     [4X[28X* IsFiniteCategory[128X[104X
     [4X[28X* IsFinitelyPresentedCategory[128X[104X
@@ -128,6 +128,8 @@
     [4X[28X5[128X[104X
     [4X[25Xgap>[125X [27XLength( SetOfGeneratingMorphisms( D ) );[127X[104X
     [4X[28X0[128X[104X
+    [4X[25Xgap>[125X [27XDecompositionOfMorphismInFinitelyGeneratedCategory( id_one );[127X[104X
+    [4X[28X[  ][128X[104X
     [4X[25Xgap>[125X [27XLength( SetOfDefiningRelations( D ) );[127X[104X
     [4X[28X0[128X[104X
   [4X[32X[104X
@@ -443,7 +445,13 @@
     [4X[28X1[128X[104X
     [4X[25Xgap>[125X [27XLength( SetOfGeneratingMorphisms( T ) );[127X[104X
     [4X[28X0[128X[104X
+    [4X[25Xgap>[125X [27XDecompositionOfMorphismInFinitelyGeneratedCategory( id_z );[127X[104X
+    [4X[28X[  ][128X[104X
+    [4X[25Xgap>[125X [27XDecompositionOfMorphismInFinitelyGeneratedLinearCategory( id_z );[127X[104X
+    [4X[28X[ [  ], [  ] ][128X[104X
     [4X[25Xgap>[125X [27XLength( SetOfDefiningRelations( T ) );[127X[104X
+    [4X[28X0[128X[104X
+    [4X[25Xgap>[125X [27XLength( SetOfDefiningLinearRelations( T ) );[127X[104X
     [4X[28X0[128X[104X
     [4X[25Xgap>[125X [27XLength( BasisOfExternalHom( z, z ) );[127X[104X
     [4X[28X0[128X[104X
@@ -477,7 +485,13 @@
     [4X[28X1[128X[104X
     [4X[25Xgap>[125X [27XLength( SetOfGeneratingMorphisms( Top ) );[127X[104X
     [4X[28X0[128X[104X
+    [4X[25Xgap>[125X [27XDecompositionOfMorphismInFinitelyGeneratedCategory( id_zop );[127X[104X
+    [4X[28X[  ][128X[104X
+    [4X[25Xgap>[125X [27XDecompositionOfMorphismInFinitelyGeneratedLinearCategory( id_zop );[127X[104X
+    [4X[28X[ [  ], [  ] ][128X[104X
     [4X[25Xgap>[125X [27XLength( SetOfDefiningRelations( Top ) );[127X[104X
+    [4X[28X0[128X[104X
+    [4X[25Xgap>[125X [27XLength( SetOfDefiningLinearRelations( Top ) );[127X[104X
     [4X[28X0[128X[104X
     [4X[25Xgap>[125X [27XLength( BasisOfExternalHom( zop, zop ) );[127X[104X
     [4X[28X0[128X[104X
@@ -495,7 +509,13 @@
     [4X[28X1[128X[104X
     [4X[25Xgap>[125X [27XLength( SetOfGeneratingMorphisms( W ) );[127X[104X
     [4X[28X0[128X[104X
+    [4X[25Xgap>[125X [27XDecompositionOfMorphismInFinitelyGeneratedCategory( id_zw );[127X[104X
+    [4X[28X[  ][128X[104X
+    [4X[25Xgap>[125X [27XDecompositionOfMorphismInFinitelyGeneratedLinearCategory( id_zw );[127X[104X
+    [4X[28X[ [  ], [  ] ][128X[104X
     [4X[25Xgap>[125X [27XLength( SetOfDefiningRelations( W ) );[127X[104X
+    [4X[28X0[128X[104X
+    [4X[25Xgap>[125X [27XLength( SetOfDefiningLinearRelations( W ) );[127X[104X
     [4X[28X0[128X[104X
     [4X[25Xgap>[125X [27XLength( BasisOfExternalHom( zw, zw ) );[127X[104X
     [4X[28X0[128X[104X
