@@ -122,8 +122,11 @@
     [4X[28X1[128X[104X
     [4X[25Xgap>[125X [27XIsEqualForMorphisms( PreCompose( id_one, id_one ), id_one );[127X[104X
     [4X[28Xtrue[128X[104X
-    [4X[25Xgap>[125X [27XLength( SetOfObjects( D ) );[127X[104X
+    [4X[25Xgap>[125X [27Xobjects := SetOfObjects( D );;[127X[104X
+    [4X[25Xgap>[125X [27XLength( objects );[127X[104X
     [4X[28X5[128X[104X
+    [4X[25Xgap>[125X [27XForAll( objects, o -> ForAll( MorphismsOfExternalHom( o, o ), IsOne ) );[127X[104X
+    [4X[28Xtrue[128X[104X
     [4X[25Xgap>[125X [27XLength( SetOfMorphisms( D ) );[127X[104X
     [4X[28X5[128X[104X
     [4X[25Xgap>[125X [27XLength( SetOfGeneratingMorphisms( D ) );[127X[104X

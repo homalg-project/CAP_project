@@ -181,8 +181,11 @@ v
 1
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsEqualForMorphisms( PreCompose( id_one, id_one ), id_one );</span>
 true
-<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Length( SetOfObjects( D ) );</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">objects := SetOfObjects( D );;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Length( objects );</span>
 5
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">ForAll( objects, o -&gt; ForAll( MorphismsOfExternalHom( o, o ), IsOne ) );</span>
+true
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Length( SetOfMorphisms( D ) );</span>
 5
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Length( SetOfGeneratingMorphisms( D ) );</span>
