@@ -181,8 +181,12 @@ InstallGlobalFunction( FiniteSkeletalDiscreteCategory,
     ##
     AddMorphismsOfExternalHom( D,
       function( D, source, target )
+        local endo;
         
-        return [ IdentityMorphism( D, source ) ]{Filtered( [ 1 ], i -> IsEqualForObjects( D, source, target ) )};
+        ## a trick to avoid an if/else statement (see ?CompilerForCAP:Requirements):
+        endo := IsEqualForObjects( D, source, target );
+        
+        return [ IdentityMorphism( D, source ) ]{Filtered( [ 1 ], i -> endo )};
         
     end );
     
