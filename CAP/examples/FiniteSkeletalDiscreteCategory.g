@@ -10,8 +10,8 @@ D := FiniteSkeletalDiscreteCategory( [ 1 .. 5 ] );
 Display( D );
 #! A CAP category with name FiniteSkeletalDiscreteCategory( [ 1 .. 5 ] ):
 #! 
-#! 16 primitive operations were used to derive 28 operations for this category \
-#! which algorithmically
+#! 16 primitive operations were used to derive 32 operations for this category wh\
+#! ich algorithmically
 #! * IsFiniteCategory
 #! * IsFinitelyPresentedCategory
 #! and furthermore mathematically
