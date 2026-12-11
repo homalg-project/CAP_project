@@ -41,8 +41,11 @@ Display( id_one );
 #! 1
 IsEqualForMorphisms( PreCompose( id_one, id_one ), id_one );
 #! true
-Length( SetOfObjects( D ) );
+objects := SetOfObjects( D );;
+Length( objects );
 #! 5
+ForAll( objects, o -> ForAll( MorphismsOfExternalHom( o, o ), IsOne ) );
+#! true
 Length( SetOfMorphisms( D ) );
 #! 5
 Length( SetOfGeneratingMorphisms( D ) );
