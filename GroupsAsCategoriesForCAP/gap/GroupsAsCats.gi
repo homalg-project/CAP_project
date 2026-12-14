@@ -347,6 +347,14 @@ InstallGlobalFunction( INSTALL_FUNCTIONS_FOR_GROUP_AS_CATEGORY,
         
     end );
     
+    ##
+    AddIsHomSetInhabited( group_as_category,
+      function( group_as_category, source, range )
+        
+        return true;
+        
+    end );
+    
     if is_finite then
         
         ##
