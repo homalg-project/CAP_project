@@ -6,10 +6,10 @@
                      [1X Categories, Algorithms, Programming [101X
   
   
-                                   2026.12-16
+                                   2026.12-17
   
   
-                                11 December 2026
+                                14 December 2026
   
   
                                Sebastian Gutsche
@@ -1142,14 +1142,16 @@
     16.4 [33X[0;0YProperties[133X
       16.4-1 IsDiscreteCategory
   17 [33X[0;0YExamples and Tests[133X
-    17.1 [33X[0;0YDummy implementations[133X
-      17.1-1 [33X[0;0YDummy categories[133X
-      17.1-2 [33X[0;0YDummy rings[133X
-      17.1-3 [33X[0;0YDummy semirings[133X
-    17.2 [33X[0;0YFinite skeletal discrete categories[133X
-    17.3 [33X[0;0YFunctors[133X
-    17.4 [33X[0;0YHandlePrecompiledTowers[133X
-    17.5 [33X[0;0YTerminal category[133X
+    17.1 [33X[0;0YDerived Random Methods[133X
+      17.1-1 [33X[0;0YDerived Random Methods in GroupsAsCategoriesForCAP[133X
+    17.2 [33X[0;0YDummy implementations[133X
+      17.2-1 [33X[0;0YDummy categories[133X
+      17.2-2 [33X[0;0YDummy rings[133X
+      17.2-3 [33X[0;0YDummy semirings[133X
+    17.3 [33X[0;0YFinite skeletal discrete categories[133X
+    17.4 [33X[0;0YFunctors[133X
+    17.5 [33X[0;0YHandlePrecompiledTowers[133X
+    17.6 [33X[0;0YTerminal category[133X
   
   
   [32X

@@ -22,39 +22,107 @@
 <p id="mathjaxlink" class="pcenter"><a href="chap17_mj.html">[MathJax on]</a></p>
 <p><a id="X7967FE8E7BBDF485" name="X7967FE8E7BBDF485"></a></p>
 <div class="ChapSects"><a href="chap17.html#X7967FE8E7BBDF485">17 <span class="Heading">Examples and Tests</span></a>
-<div class="ContSect"><span class="tocline"><span class="nocss">&nbsp;</span><a href="chap17.html#X7CA5B46383A5CE09">17.1 <span class="Heading">Dummy implementations</span></a>
+<div class="ContSect"><span class="tocline"><span class="nocss">&nbsp;</span><a href="chap17.html#X7EB1D7C479709BFF">17.1 <span class="Heading">Derived Random Methods</span></a>
 </span>
 <div class="ContSSBlock">
-<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap17.html#X82A623E78640E822">17.1-1 <span class="Heading">Dummy categories</span></a>
-</span>
-<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap17.html#X7B19E3AE7AB1B31B">17.1-2 <span class="Heading">Dummy rings</span></a>
-</span>
-<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap17.html#X8521B35878F81695">17.1-3 <span class="Heading">Dummy semirings</span></a>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap17.html#X7BDD9AE181155DC6">17.1-1 <span class="Heading">Derived Random Methods in GroupsAsCategoriesForCAP</span></a>
 </span>
 </div></div>
-<div class="ContSect"><span class="tocline"><span class="nocss">&nbsp;</span><a href="chap17.html#X7BAE6D0285667B1F">17.2 <span class="Heading">Finite skeletal discrete categories</span></a>
+<div class="ContSect"><span class="tocline"><span class="nocss">&nbsp;</span><a href="chap17.html#X7CA5B46383A5CE09">17.2 <span class="Heading">Dummy implementations</span></a>
+</span>
+<div class="ContSSBlock">
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap17.html#X82A623E78640E822">17.2-1 <span class="Heading">Dummy categories</span></a>
+</span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap17.html#X7B19E3AE7AB1B31B">17.2-2 <span class="Heading">Dummy rings</span></a>
+</span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap17.html#X8521B35878F81695">17.2-3 <span class="Heading">Dummy semirings</span></a>
+</span>
+</div></div>
+<div class="ContSect"><span class="tocline"><span class="nocss">&nbsp;</span><a href="chap17.html#X7BAE6D0285667B1F">17.3 <span class="Heading">Finite skeletal discrete categories</span></a>
 </span>
 </div>
-<div class="ContSect"><span class="tocline"><span class="nocss">&nbsp;</span><a href="chap17.html#X78D1062D78BE08C1">17.3 <span class="Heading">Functors</span></a>
+<div class="ContSect"><span class="tocline"><span class="nocss">&nbsp;</span><a href="chap17.html#X78D1062D78BE08C1">17.4 <span class="Heading">Functors</span></a>
 </span>
 </div>
-<div class="ContSect"><span class="tocline"><span class="nocss">&nbsp;</span><a href="chap17.html#X7B339750826300B4">17.4 <span class="Heading">HandlePrecompiledTowers</span></a>
+<div class="ContSect"><span class="tocline"><span class="nocss">&nbsp;</span><a href="chap17.html#X7B339750826300B4">17.5 <span class="Heading">HandlePrecompiledTowers</span></a>
 </span>
 </div>
-<div class="ContSect"><span class="tocline"><span class="nocss">&nbsp;</span><a href="chap17.html#X7EA29B7D7BA60F42">17.5 <span class="Heading">Terminal category</span></a>
+<div class="ContSect"><span class="tocline"><span class="nocss">&nbsp;</span><a href="chap17.html#X7EA29B7D7BA60F42">17.6 <span class="Heading">Terminal category</span></a>
 </span>
 </div>
 </div>
 
 <h3>17 <span class="Heading">Examples and Tests</span></h3>
 
+<p><a id="X7EB1D7C479709BFF" name="X7EB1D7C479709BFF"></a></p>
+
+<h4>17.1 <span class="Heading">Derived Random Methods</span></h4>
+
+<p><a id="X7BDD9AE181155DC6" name="X7BDD9AE181155DC6"></a></p>
+
+<h5>17.1-1 <span class="Heading">Derived Random Methods in GroupsAsCategoriesForCAP</span></h5>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">LoadPackage( "CAP", false );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">LoadPackage( "MonoidalCategories", false );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">T := TerminalCategoryWithSingleObject( );</span>
+TerminalCategoryWithSingleObject( )
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsFiniteCategory( T );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">obj0 := RandomObjectByInteger( T, 1 );</span>
+&lt;A zero object in TerminalCategoryWithSingleObject( )&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsEmpty( MissingOperationsForConstructivenessOfCategory( T, "IsEquippedWithHomomorphismStructure" ) );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">RandomMorphismWithFixedSourceByInteger( T, obj0, 1 );</span>
+&lt;A zero, identity morphism in TerminalCategoryWithSingleObject( )&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">RandomMorphismWithFixedRangeByInteger( T, obj0, 1 );</span>
+&lt;A zero, identity morphism in TerminalCategoryWithSingleObject( )&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">RandomMorphismWithFixedSourceAndRangeByInteger( T, obj0, obj0, 1 );</span>
+&lt;A zero, identity morphism in TerminalCategoryWithSingleObject( )&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">T := TerminalCategoryWithMultipleObjects( );</span>
+TerminalCategoryWithMultipleObjects( )
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">CanCompute( T, "RandomObjectByInteger" );</span>
+false
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">CanCompute( T, "RandomMorphismByInteger" );</span>
+false
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">CanCompute( T, "RandomMorphismWithFixedSourceAndRangeByInteger" );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">obj1 := InitialObject(T);</span>
+&lt;A zero object in TerminalCategoryWithMultipleObjects( )&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">obj2 := TerminalObject(T);</span>
+&lt;A zero object in TerminalCategoryWithMultipleObjects( )&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsEqualForObjects( obj1, obj2 );</span>
+false
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">RandomMorphismWithFixedSourceAndRangeByInteger(T, obj1, obj2, 1);</span>
+&lt;A zero, isomorphism in TerminalCategoryWithMultipleObjects( )&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">D := FiniteSkeletalDiscreteCategory( [ 1 .. 10 ] );</span>
+FiniteSkeletalDiscreteCategory( [ 1 .. 10 ] )
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsFiniteCategory( D );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">obj3 := RandomObjectByInteger( D, 1 );</span>
+&lt;An object in FiniteSkeletalDiscreteCategory( [ 1 .. 10 ] )&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">HasIsEquippedWithHomomorphismStructure( D ) and IsEquippedWithHomomorphismStructure( D );</span>
+false
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsLocallyFiniteCategory( T );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">mor1 := RandomMorphismByInteger( D, 1 );</span>
+&lt;An identity morphism in FiniteSkeletalDiscreteCategory( [ 1 .. 10 ] )&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">mor2 := RandomMorphismWithFixedRangeByInteger( D, obj3, 1 );</span>
+&lt;An identity morphism in FiniteSkeletalDiscreteCategory( [ 1 .. 10 ] )&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">mor3 := RandomMorphismWithFixedSourceByInteger( D, obj3, 1 );</span>
+&lt;An identity morphism in FiniteSkeletalDiscreteCategory( [ 1 .. 10 ] )&gt;
+</pre></div>
+
 <p><a id="X7CA5B46383A5CE09" name="X7CA5B46383A5CE09"></a></p>
 
-<h4>17.1 <span class="Heading">Dummy implementations</span></h4>
+<h4>17.2 <span class="Heading">Dummy implementations</span></h4>
 
 <p><a id="X82A623E78640E822" name="X82A623E78640E822"></a></p>
 
-<h5>17.1-1 <span class="Heading">Dummy categories</span></h5>
+<h5>17.2-1 <span class="Heading">Dummy categories</span></h5>
 
 
 <div class="example"><pre>
@@ -82,7 +150,7 @@ true
 
 <p><a id="X7B19E3AE7AB1B31B" name="X7B19E3AE7AB1B31B"></a></p>
 
-<h5>17.1-2 <span class="Heading">Dummy rings</span></h5>
+<h5>17.2-2 <span class="Heading">Dummy rings</span></h5>
 
 
 <div class="example"><pre>
@@ -118,7 +186,7 @@ true
 
 <p><a id="X8521B35878F81695" name="X8521B35878F81695"></a></p>
 
-<h5>17.1-3 <span class="Heading">Dummy semirings</span></h5>
+<h5>17.2-3 <span class="Heading">Dummy semirings</span></h5>
 
 
 <div class="example"><pre>
@@ -136,7 +204,7 @@ true
 
 <p><a id="X7BAE6D0285667B1F" name="X7BAE6D0285667B1F"></a></p>
 
-<h4>17.2 <span class="Heading">Finite skeletal discrete categories</span></h4>
+<h4>17.3 <span class="Heading">Finite skeletal discrete categories</span></h4>
 
 
 <div class="example"><pre>
@@ -147,7 +215,7 @@ FiniteSkeletalDiscreteCategory( [ 1 .. 5 ] )
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( D );</span>
 A CAP category with name FiniteSkeletalDiscreteCategory( [ 1 .. 5 ] ):
 
-16 primitive operations were used to derive 28 operations for this category \
+16 primitive operations were used to derive 32 operations for this category \
 which algorithmically
 * IsFiniteCategory
 * IsFinitelyPresentedCategory
@@ -195,7 +263,7 @@ true
 
 <p><a id="X78D1062D78BE08C1" name="X78D1062D78BE08C1"></a></p>
 
-<h4>17.3 <span class="Heading">Functors</span></h4>
+<h4>17.4 <span class="Heading">Functors</span></h4>
 
 <p>We create a binary functor <span class="Math">F</span> with one covariant and one contravariant component in two ways. Here is the first way to model a binary functor:</p>
 
@@ -278,7 +346,7 @@ true
 
 <p><a id="X7B339750826300B4" name="X7B339750826300B4"></a></p>
 
-<h4>17.4 <span class="Heading">HandlePrecompiledTowers</span></h4>
+<h4>17.5 <span class="Heading">HandlePrecompiledTowers</span></h4>
 
 
 <div class="example"><pre>
@@ -310,7 +378,7 @@ Adding precompiled operations for Constructor2
 
 <p><a id="X7EA29B7D7BA60F42" name="X7EA29B7D7BA60F42"></a></p>
 
-<h4>17.5 <span class="Heading">Terminal category</span></h4>
+<h4>17.6 <span class="Heading">Terminal category</span></h4>
 
 
 <div class="example"><pre>
