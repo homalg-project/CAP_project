@@ -56,4 +56,5 @@ mor2 := RandomMorphismWithFixedRangeByInteger( D, obj3, 1 );
 #! <An identity morphism in FiniteSkeletalDiscreteCategory( [ 1 .. 10 ] )>
 mor3 := RandomMorphismWithFixedSourceByInteger( D, obj3, 1 );
 #! <An identity morphism in FiniteSkeletalDiscreteCategory( [ 1 .. 10 ] )>
+# @drop_example_in_Julia
 #! @EndExample
