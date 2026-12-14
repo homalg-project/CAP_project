@@ -379,6 +379,18 @@ DeclareAttribute( "NaturalIsomorphismFromIdentityToCanonicalizeZeroMorphisms",
 DeclareOperation( "AdditiveFunctorDataFromValuesOnBasisMorphisms",
                   [ IsCapCategory, IsCapCategory, IsFunction, IsFunction ] );
 
+#= comment for Julia
+#! @Description
+#!  The arguments are a &CAP; category <A>A</A>, a list <A>imgs_of_objs</A> of the images of the objects of <A>A</A> in <A>C</A>,
+#!  a list <A>imgs_of_gmors</A> of the images of the generating morphisms of <A>A</A> in <A>C</A>, and a &CAP; category <A>C</A>.
+#!  The output is the functor <A>A</A> $\to$ <A>C</A> determined by these images.
+#! @Arguments A, imgs_of_objs, imgs_of_gmors, C
+#! @Returns a &CAP; functor
+DeclareOperation( "CreateFunctor",
+        [ IsCapCategory, IsList, IsList, IsCapCategory ] );
+# =#
+#% G2J:julia-only @DeclareFilterDispatchedOperation( "CreateFunctor" )
+
 ####################################
 ##
 #! @Section Natural transformations
