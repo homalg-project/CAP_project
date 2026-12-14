@@ -50,8 +50,8 @@ Length( SetOfMorphisms( D ) );
 #! 5
 Length( SetOfGeneratingMorphisms( D ) );
 #! 0
-DecompositionOfMorphismInFinitelyGeneratedCategory( id_one );
-#! [  ]
+DecompositionOfMorphismInFinitelyGeneratedCategory( id_one ) = [  ];
+#! true
 Length( SetOfDefiningRelations( D ) );
 #! 0
 #! @EndExample
