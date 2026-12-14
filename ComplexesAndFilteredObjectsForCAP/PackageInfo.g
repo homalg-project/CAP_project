@@ -10,8 +10,8 @@ SetPackageInfo( rec(
 
 PackageName := "ComplexesAndFilteredObjectsForCAP",
 Subtitle := "Implementation of complexes, cocomplexes and filtered objects for CAP",
-Version := "2026.12-01",
-Date := "2026-12-01",
+Version := "2026.12-02",
+Date := "2026-12-15",
 License := "GPL-2.0-or-later",
 
 Persons := [
