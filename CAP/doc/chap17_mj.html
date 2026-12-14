@@ -117,6 +117,7 @@ true
 &lt;An identity morphism in FiniteSkeletalDiscreteCategory( [ 1 .. 10 ] )&gt;
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">mor3 := RandomMorphismWithFixedSourceByInteger( D, obj3, 1 );</span>
 &lt;An identity morphism in FiniteSkeletalDiscreteCategory( [ 1 .. 10 ] )&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput"># @drop_example_in_Julia</span>
 </pre></div>
 
 <p><a id="X7CA5B46383A5CE09" name="X7CA5B46383A5CE09"></a></p>
@@ -258,8 +259,8 @@ true
 5
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Length( SetOfGeneratingMorphisms( D ) );</span>
 0
-<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">DecompositionOfMorphismInFinitelyGeneratedCategory( id_one );</span>
-[  ]
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">DecompositionOfMorphismInFinitelyGeneratedCategory( id_one ) = [  ];</span>
+true
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Length( SetOfDefiningRelations( D ) );</span>
 0
 </pre></div>
@@ -582,10 +583,10 @@ true
 1
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Length( SetOfGeneratingMorphisms( T ) );</span>
 0
-<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">DecompositionOfMorphismInFinitelyGeneratedCategory( id_z );</span>
-[  ]
-<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">DecompositionOfMorphismInFinitelyGeneratedLinearCategory( id_z );</span>
-[ [  ], [  ] ]
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">DecompositionOfMorphismInFinitelyGeneratedCategory( id_z ) = [  ];</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">DecompositionOfMorphismInFinitelyGeneratedLinearCategory( id_z ) = [[], []];</span>
+true
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Length( SetOfDefiningRelations( T ) );</span>
 0
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Length( SetOfDefiningLinearRelations( T ) );</span>
@@ -622,10 +623,10 @@ Opposite( TerminalCategoryWithSingleObject( ) )
 1
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Length( SetOfGeneratingMorphisms( Top ) );</span>
 0
-<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">DecompositionOfMorphismInFinitelyGeneratedCategory( id_zop );</span>
-[  ]
-<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">DecompositionOfMorphismInFinitelyGeneratedLinearCategory( id_zop );</span>
-[ [  ], [  ] ]
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">DecompositionOfMorphismInFinitelyGeneratedCategory( id_zop ) = [  ];</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">DecompositionOfMorphismInFinitelyGeneratedLinearCategory( id_zop ) = [[], []];</span>
+true
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Length( SetOfDefiningRelations( Top ) );</span>
 0
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Length( SetOfDefiningLinearRelations( Top ) );</span>
@@ -646,10 +647,10 @@ WrapperCategory( TerminalCategoryWithSingleObject( ) )
 1
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Length( SetOfGeneratingMorphisms( W ) );</span>
 0
-<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">DecompositionOfMorphismInFinitelyGeneratedCategory( id_zw );</span>
-[  ]
-<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">DecompositionOfMorphismInFinitelyGeneratedLinearCategory( id_zw );</span>
-[ [  ], [  ] ]
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">DecompositionOfMorphismInFinitelyGeneratedCategory( id_zw ) = [  ];</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">DecompositionOfMorphismInFinitelyGeneratedLinearCategory( id_zw ) = [[], []];</span>
+true
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Length( SetOfDefiningRelations( W ) );</span>
 0
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Length( SetOfDefiningLinearRelations( W ) );</span>
