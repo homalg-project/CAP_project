@@ -44,3 +44,24 @@
     [4X[28X#@fi[128X[104X
   [4X[32X[104X
   
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XLoadPackage( "GroupsAsCategoriesForCAP" );[127X[104X
+    [4X[28Xtrue[128X[104X
+    [4X[25Xgap>[125X [27XS5 := SymmetricGroup( 5 );; SetName( S5, "S5" );;[127X[104X
+    [4X[25Xgap>[125X [27XCS5 := GroupAsCategory( S5 );;[127X[104X
+    [4X[25Xgap>[125X [27XHasIsObjectFiniteCategory( CS5 ) and IsObjectFiniteCategory( CS5 );[127X[104X
+    [4X[28Xtrue[128X[104X
+    [4X[25Xgap>[125X [27XCanCompute( CS5, "RandomObjectByInteger" );[127X[104X
+    [4X[28Xtrue[128X[104X
+    [4X[25Xgap>[125X [27Xobj1 := RandomObjectByInteger( CS5, 1 );[127X[104X
+    [4X[28X*[128X[104X
+    [4X[25Xgap>[125X [27XIsHomSetInhabited( CS5, obj1, obj1 );[127X[104X
+    [4X[28Xtrue[128X[104X
+    [4X[25Xgap>[125X [27XCanCompute( CS5, "RandomMorphismByInteger" );[127X[104X
+    [4X[28Xtrue[128X[104X
+    [4X[25Xgap>[125X [27XRandomMorphismByInteger( CS5, 1 );;[127X[104X
+    [4X[25Xgap>[125X [27XRandomMorphismWithFixedSourceByInteger( CS5, obj1, 1 );;[127X[104X
+    [4X[25Xgap>[125X [27XRandomMorphismWithFixedRangeByInteger( CS5, obj1, 1 );;[127X[104X
+    [4X[25Xgap>[125X [27XRandomMorphismWithFixedSourceAndRangeByInteger( CS5, obj1, obj1, 1 );;[127X[104X
+  [4X[32X[104X
+  
