@@ -2809,6 +2809,18 @@ IsInjective := rec(
   dual_operation := "IsProjective",
 ),
 
+IsWeakTerminal := rec(
+  filter_list := [ "category", "object" ],
+  return_type := "bool",
+  dual_operation := "IsWeakInitial",
+),
+
+IsWeakInitial := rec(
+  filter_list := [ "category", "object" ],
+  return_type := "bool",
+  dual_operation := "IsWeakTerminal",
+),
+
 IsTerminal := rec(
   filter_list := [ "category", "object" ],
   return_type := "bool",
