@@ -6,10 +6,10 @@
         [1X Cartesian and cocartesian categories and various subdoctrines [101X
   
   
-                                   2026.12-05
+                                   2026.12-06
   
   
-                                5 December 2026
+                                15 December 2026
   
   
                                 Mohamed Barakat
