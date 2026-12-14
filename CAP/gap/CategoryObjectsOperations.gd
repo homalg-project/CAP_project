@@ -76,6 +76,24 @@ DeclareProperty( "IsInjective",
 
 #! @Description
 #! The argument is an object $a$ of a category $\mathbf{C}$.
+#! The output is <C>true</C> if $a$ is weak terminal $\mathbf{C}$,
+#! otherwise the output is <C>false</C>.
+#! @Returns a boolean
+#! @Arguments a
+DeclareProperty( "IsWeakTerminal",
+                 IsCapCategoryObject );
+
+#! @Description
+#! The argument is an object $a$ of a category $\mathbf{C}$.
+#! The output is <C>true</C> if $a$ is weak initial in $\mathbf{C}$,
+#! otherwise the output is <C>false</C>.
+#! @Returns a boolean
+#! @Arguments a
+DeclareProperty( "IsWeakInitial",
+                 IsCapCategoryObject );
+
+#! @Description
+#! The argument is an object $a$ of a category $\mathbf{C}$.
 #! The output is <C>true</C> if $a$ is isomorphic to the terminal object of $\mathbf{C}$, 
 #! otherwise the output is <C>false</C>.
 #! @Returns a boolean
