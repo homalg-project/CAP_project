@@ -2018,7 +2018,33 @@
   less    complex    =    faster    execution).    [23XF:   (   arg2   )   \mapsto
   \mathtt{IsTerminal}(arg2)[123X.[133X
   
-  [1X7.6-126 AddIsWellDefinedForMorphisms[101X
+  [1X7.6-126 AddIsWeakInitial[101X
+  
+  [33X[1;0Y[29X[2XAddIsWeakInitial[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddIsWeakInitial[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given  function  [23XF[123X  to  the  category for the basic operation [10XIsWeakInitial[110X.
+  Optionally,  a  weight  (default: 100) can be specified which should roughly
+  correspond  to  the computational complexity of the function (lower weight =
+  less    complex    =    faster    execution).    [23XF:   (   arg2   )   \mapsto
+  \mathtt{IsWeakInitial}(arg2)[123X.[133X
+  
+  [1X7.6-127 AddIsWeakTerminal[101X
+  
+  [33X[1;0Y[29X[2XAddIsWeakTerminal[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddIsWeakTerminal[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given  function  [23XF[123X  to  the category for the basic operation [10XIsWeakTerminal[110X.
+  Optionally,  a  weight  (default: 100) can be specified which should roughly
+  correspond  to  the computational complexity of the function (lower weight =
+  less    complex    =    faster    execution).    [23XF:   (   arg2   )   \mapsto
+  \mathtt{IsWeakTerminal}(arg2)[123X.[133X
+  
+  [1X7.6-128 AddIsWellDefinedForMorphisms[101X
   
   [33X[1;0Y[29X[2XAddIsWellDefinedForMorphisms[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddIsWellDefinedForMorphisms[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -2031,7 +2057,7 @@
   the  function (lower weight = less complex = faster execution). [23XF: ( alpha )
   \mapsto \mathtt{IsWellDefinedForMorphisms}(alpha)[123X.[133X
   
-  [1X7.6-127 AddIsWellDefinedForMorphismsWithGivenSourceAndRange[101X
+  [1X7.6-129 AddIsWellDefinedForMorphismsWithGivenSourceAndRange[101X
   
   [33X[1;0Y[29X[2XAddIsWellDefinedForMorphismsWithGivenSourceAndRange[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddIsWellDefinedForMorphismsWithGivenSourceAndRange[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -2046,7 +2072,7 @@
   \mathtt{IsWellDefinedForMorphismsWithGivenSourceAndRange}(source,     alpha,
   range)[123X.[133X
   
-  [1X7.6-128 AddIsWellDefinedForObjects[101X
+  [1X7.6-130 AddIsWellDefinedForObjects[101X
   
   [33X[1;0Y[29X[2XAddIsWellDefinedForObjects[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddIsWellDefinedForObjects[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -2059,7 +2085,7 @@
   the  function  (lower weight = less complex = faster execution). [23XF: ( arg2 )
   \mapsto \mathtt{IsWellDefinedForObjects}(arg2)[123X.[133X
   
-  [1X7.6-129 AddIsWellDefinedForTwoCells[101X
+  [1X7.6-131 AddIsWellDefinedForTwoCells[101X
   
   [33X[1;0Y[29X[2XAddIsWellDefinedForTwoCells[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddIsWellDefinedForTwoCells[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -2072,7 +2098,7 @@
   the  function  (lower weight = less complex = faster execution). [23XF: ( arg2 )
   \mapsto \mathtt{IsWellDefinedForTwoCells}(arg2)[123X.[133X
   
-  [1X7.6-130 AddIsZeroForMorphisms[101X
+  [1X7.6-132 AddIsZeroForMorphisms[101X
   
   [33X[1;0Y[29X[2XAddIsZeroForMorphisms[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddIsZeroForMorphisms[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -2085,7 +2111,7 @@
   less    complex    =    faster    execution).    [23XF:   (   arg2   )   \mapsto
   \mathtt{IsZeroForMorphisms}(arg2)[123X.[133X
   
-  [1X7.6-131 AddIsZeroForObjects[101X
+  [1X7.6-133 AddIsZeroForObjects[101X
   
   [33X[1;0Y[29X[2XAddIsZeroForObjects[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddIsZeroForObjects[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -2098,7 +2124,7 @@
   less    complex    =    faster    execution).    [23XF:   (   arg2   )   \mapsto
   \mathtt{IsZeroForObjects}(arg2)[123X.[133X
   
-  [1X7.6-132 AddIsomorphismFromCoequalizerOfCoproductDiagramToPushout[101X
+  [1X7.6-134 AddIsomorphismFromCoequalizerOfCoproductDiagramToPushout[101X
   
   [33X[1;0Y[29X[2XAddIsomorphismFromCoequalizerOfCoproductDiagramToPushout[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddIsomorphismFromCoequalizerOfCoproductDiagramToPushout[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -2112,7 +2138,7 @@
   faster        execution).        [23XF:        (        D        )       \mapsto
   \mathtt{IsomorphismFromCoequalizerOfCoproductDiagramToPushout}(D)[123X.[133X
   
-  [1X7.6-133 AddIsomorphismFromCoequalizerOfIdentityAndAutomorphismsToCoequalizer[101X
+  [1X7.6-135 AddIsomorphismFromCoequalizerOfIdentityAndAutomorphismsToCoequalizer[101X
   
   [33X[1;0Y[29X[2XAddIsomorphismFromCoequalizerOfIdentityAndAutomorphismsToCoequalizer[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddIsomorphismFromCoequalizerOfIdentityAndAutomorphismsToCoequalizer[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -2127,7 +2153,7 @@
   \mathtt{IsomorphismFromCoequalizerOfIdentityAndAutomorphismsToCoequalizer}(Y,
   automorphisms)[123X.[133X
   
-  [1X7.6-134 AddIsomorphismFromCoequalizerToCoequalizerOfIdentityAndAutomorphisms[101X
+  [1X7.6-136 AddIsomorphismFromCoequalizerToCoequalizerOfIdentityAndAutomorphisms[101X
   
   [33X[1;0Y[29X[2XAddIsomorphismFromCoequalizerToCoequalizerOfIdentityAndAutomorphisms[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddIsomorphismFromCoequalizerToCoequalizerOfIdentityAndAutomorphisms[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -2142,7 +2168,7 @@
   \mathtt{IsomorphismFromCoequalizerToCoequalizerOfIdentityAndAutomorphisms}(Y,
   automorphisms)[123X.[133X
   
-  [1X7.6-135 AddIsomorphismFromCoequalizerToCokernelOfJointPairwiseDifferencesOfMorphismsFromCoproduct[101X
+  [1X7.6-137 AddIsomorphismFromCoequalizerToCokernelOfJointPairwiseDifferencesOfMorphismsFromCoproduct[101X
   
   [33X[1;0Y[29X[2XAddIsomorphismFromCoequalizerToCokernelOfJointPairwiseDifferencesOfMorphismsFromCoproduct[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddIsomorphismFromCoequalizerToCokernelOfJointPairwiseDifferencesOfMorphismsFromCoproduct[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -2157,7 +2183,7 @@
   \mathtt{IsomorphismFromCoequalizerToCokernelOfJointPairwiseDifferencesOfMorphismsFromCoproduct}(A,
   D)[123X.[133X
   
-  [1X7.6-136 AddIsomorphismFromCoimageToCokernelOfKernel[101X
+  [1X7.6-138 AddIsomorphismFromCoimageToCokernelOfKernel[101X
   
   [33X[1;0Y[29X[2XAddIsomorphismFromCoimageToCokernelOfKernel[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddIsomorphismFromCoimageToCokernelOfKernel[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -2171,7 +2197,7 @@
   [23XF:               (               alpha               )               \mapsto
   \mathtt{IsomorphismFromCoimageToCokernelOfKernel}(alpha)[123X.[133X
   
-  [1X7.6-137 AddIsomorphismFromCokernelOfJointPairwiseDifferencesOfMorphismsFromCoproductToCoequalizer[101X
+  [1X7.6-139 AddIsomorphismFromCokernelOfJointPairwiseDifferencesOfMorphismsFromCoproductToCoequalizer[101X
   
   [33X[1;0Y[29X[2XAddIsomorphismFromCokernelOfJointPairwiseDifferencesOfMorphismsFromCoproductToCoequalizer[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddIsomorphismFromCokernelOfJointPairwiseDifferencesOfMorphismsFromCoproductToCoequalizer[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -2186,7 +2212,7 @@
   \mathtt{IsomorphismFromCokernelOfJointPairwiseDifferencesOfMorphismsFromCoproductToCoequalizer}(A,
   D)[123X.[133X
   
-  [1X7.6-138 AddIsomorphismFromCokernelOfKernelToCoimage[101X
+  [1X7.6-140 AddIsomorphismFromCokernelOfKernelToCoimage[101X
   
   [33X[1;0Y[29X[2XAddIsomorphismFromCokernelOfKernelToCoimage[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddIsomorphismFromCokernelOfKernelToCoimage[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -2200,7 +2226,7 @@
   [23XF:               (               alpha               )               \mapsto
   \mathtt{IsomorphismFromCokernelOfKernelToCoimage}(alpha)[123X.[133X
   
-  [1X7.6-139 AddIsomorphismFromCoproductToDirectSum[101X
+  [1X7.6-141 AddIsomorphismFromCoproductToDirectSum[101X
   
   [33X[1;0Y[29X[2XAddIsomorphismFromCoproductToDirectSum[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddIsomorphismFromCoproductToDirectSum[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -2213,7 +2239,7 @@
   of  the  function (lower weight = less complex = faster execution). [23XF: ( D )
   \mapsto \mathtt{IsomorphismFromCoproductToDirectSum}(D)[123X.[133X
   
-  [1X7.6-140 AddIsomorphismFromDirectProductToDirectSum[101X
+  [1X7.6-142 AddIsomorphismFromDirectProductToDirectSum[101X
   
   [33X[1;0Y[29X[2XAddIsomorphismFromDirectProductToDirectSum[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddIsomorphismFromDirectProductToDirectSum[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -2226,7 +2252,7 @@
   complexity of the function (lower weight = less complex = faster execution).
   [23XF: ( D ) \mapsto \mathtt{IsomorphismFromDirectProductToDirectSum}(D)[123X.[133X
   
-  [1X7.6-141 AddIsomorphismFromDirectSumToCoproduct[101X
+  [1X7.6-143 AddIsomorphismFromDirectSumToCoproduct[101X
   
   [33X[1;0Y[29X[2XAddIsomorphismFromDirectSumToCoproduct[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddIsomorphismFromDirectSumToCoproduct[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -2239,7 +2265,7 @@
   of  the  function (lower weight = less complex = faster execution). [23XF: ( D )
   \mapsto \mathtt{IsomorphismFromDirectSumToCoproduct}(D)[123X.[133X
   
-  [1X7.6-142 AddIsomorphismFromDirectSumToDirectProduct[101X
+  [1X7.6-144 AddIsomorphismFromDirectSumToDirectProduct[101X
   
   [33X[1;0Y[29X[2XAddIsomorphismFromDirectSumToDirectProduct[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddIsomorphismFromDirectSumToDirectProduct[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -2252,7 +2278,7 @@
   complexity of the function (lower weight = less complex = faster execution).
   [23XF: ( D ) \mapsto \mathtt{IsomorphismFromDirectSumToDirectProduct}(D)[123X.[133X
   
-  [1X7.6-143 AddIsomorphismFromEqualizerOfDirectProductDiagramToFiberProduct[101X
+  [1X7.6-145 AddIsomorphismFromEqualizerOfDirectProductDiagramToFiberProduct[101X
   
   [33X[1;0Y[29X[2XAddIsomorphismFromEqualizerOfDirectProductDiagramToFiberProduct[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddIsomorphismFromEqualizerOfDirectProductDiagramToFiberProduct[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -2266,7 +2292,7 @@
   faster        execution).        [23XF:        (        D        )       \mapsto
   \mathtt{IsomorphismFromEqualizerOfDirectProductDiagramToFiberProduct}(D)[123X.[133X
   
-  [1X7.6-144 AddIsomorphismFromEqualizerToKernelOfJointPairwiseDifferencesOfMorphismsIntoDirectProduct[101X
+  [1X7.6-146 AddIsomorphismFromEqualizerToKernelOfJointPairwiseDifferencesOfMorphismsIntoDirectProduct[101X
   
   [33X[1;0Y[29X[2XAddIsomorphismFromEqualizerToKernelOfJointPairwiseDifferencesOfMorphismsIntoDirectProduct[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddIsomorphismFromEqualizerToKernelOfJointPairwiseDifferencesOfMorphismsIntoDirectProduct[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -2281,7 +2307,7 @@
   \mathtt{IsomorphismFromEqualizerToKernelOfJointPairwiseDifferencesOfMorphismsIntoDirectProduct}(A,
   D)[123X.[133X
   
-  [1X7.6-145 AddIsomorphismFromFiberProductToEqualizerOfDirectProductDiagram[101X
+  [1X7.6-147 AddIsomorphismFromFiberProductToEqualizerOfDirectProductDiagram[101X
   
   [33X[1;0Y[29X[2XAddIsomorphismFromFiberProductToEqualizerOfDirectProductDiagram[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddIsomorphismFromFiberProductToEqualizerOfDirectProductDiagram[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -2295,7 +2321,7 @@
   faster        execution).        [23XF:        (        D        )       \mapsto
   \mathtt{IsomorphismFromFiberProductToEqualizerOfDirectProductDiagram}(D)[123X.[133X
   
-  [1X7.6-146 AddIsomorphismFromHomologyObjectToItsConstructionAsAnImageObject[101X
+  [1X7.6-148 AddIsomorphismFromHomologyObjectToItsConstructionAsAnImageObject[101X
   
   [33X[1;0Y[29X[2XAddIsomorphismFromHomologyObjectToItsConstructionAsAnImageObject[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddIsomorphismFromHomologyObjectToItsConstructionAsAnImageObject[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -2310,7 +2336,7 @@
   \mathtt{IsomorphismFromHomologyObjectToItsConstructionAsAnImageObject}(alpha,
   beta)[123X.[133X
   
-  [1X7.6-147 AddIsomorphismFromImageObjectToKernelOfCokernel[101X
+  [1X7.6-149 AddIsomorphismFromImageObjectToKernelOfCokernel[101X
   
   [33X[1;0Y[29X[2XAddIsomorphismFromImageObjectToKernelOfCokernel[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddIsomorphismFromImageObjectToKernelOfCokernel[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -2324,7 +2350,7 @@
   [23XF:               (               alpha               )               \mapsto
   \mathtt{IsomorphismFromImageObjectToKernelOfCokernel}(alpha)[123X.[133X
   
-  [1X7.6-148 AddIsomorphismFromInitialObjectToZeroObject[101X
+  [1X7.6-150 AddIsomorphismFromInitialObjectToZeroObject[101X
   
   [33X[1;0Y[29X[2XAddIsomorphismFromInitialObjectToZeroObject[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddIsomorphismFromInitialObjectToZeroObject[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -2337,7 +2363,7 @@
   complexity of the function (lower weight = less complex = faster execution).
   [23XF: ( ) \mapsto \mathtt{IsomorphismFromInitialObjectToZeroObject}()[123X.[133X
   
-  [1X7.6-149 AddIsomorphismFromItsConstructionAsAnImageObjectToHomologyObject[101X
+  [1X7.6-151 AddIsomorphismFromItsConstructionAsAnImageObjectToHomologyObject[101X
   
   [33X[1;0Y[29X[2XAddIsomorphismFromItsConstructionAsAnImageObjectToHomologyObject[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddIsomorphismFromItsConstructionAsAnImageObjectToHomologyObject[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -2352,7 +2378,7 @@
   \mathtt{IsomorphismFromItsConstructionAsAnImageObjectToHomologyObject}(alpha,
   beta)[123X.[133X
   
-  [1X7.6-150 AddIsomorphismFromKernelOfCokernelToImageObject[101X
+  [1X7.6-152 AddIsomorphismFromKernelOfCokernelToImageObject[101X
   
   [33X[1;0Y[29X[2XAddIsomorphismFromKernelOfCokernelToImageObject[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddIsomorphismFromKernelOfCokernelToImageObject[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -2366,7 +2392,7 @@
   [23XF:               (               alpha               )               \mapsto
   \mathtt{IsomorphismFromKernelOfCokernelToImageObject}(alpha)[123X.[133X
   
-  [1X7.6-151 AddIsomorphismFromKernelOfJointPairwiseDifferencesOfMorphismsIntoDirectProductToEqualizer[101X
+  [1X7.6-153 AddIsomorphismFromKernelOfJointPairwiseDifferencesOfMorphismsIntoDirectProductToEqualizer[101X
   
   [33X[1;0Y[29X[2XAddIsomorphismFromKernelOfJointPairwiseDifferencesOfMorphismsIntoDirectProductToEqualizer[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddIsomorphismFromKernelOfJointPairwiseDifferencesOfMorphismsIntoDirectProductToEqualizer[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -2381,7 +2407,7 @@
   \mathtt{IsomorphismFromKernelOfJointPairwiseDifferencesOfMorphismsIntoDirectProductToEqualizer}(A,
   D)[123X.[133X
   
-  [1X7.6-152 AddIsomorphismFromPushoutToCoequalizerOfCoproductDiagram[101X
+  [1X7.6-154 AddIsomorphismFromPushoutToCoequalizerOfCoproductDiagram[101X
   
   [33X[1;0Y[29X[2XAddIsomorphismFromPushoutToCoequalizerOfCoproductDiagram[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddIsomorphismFromPushoutToCoequalizerOfCoproductDiagram[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -2395,7 +2421,7 @@
   faster        execution).        [23XF:        (        D        )       \mapsto
   \mathtt{IsomorphismFromPushoutToCoequalizerOfCoproductDiagram}(D)[123X.[133X
   
-  [1X7.6-153 AddIsomorphismFromTerminalObjectToZeroObject[101X
+  [1X7.6-155 AddIsomorphismFromTerminalObjectToZeroObject[101X
   
   [33X[1;0Y[29X[2XAddIsomorphismFromTerminalObjectToZeroObject[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddIsomorphismFromTerminalObjectToZeroObject[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -2408,7 +2434,7 @@
   complexity of the function (lower weight = less complex = faster execution).
   [23XF: ( ) \mapsto \mathtt{IsomorphismFromTerminalObjectToZeroObject}()[123X.[133X
   
-  [1X7.6-154 AddIsomorphismFromZeroObjectToInitialObject[101X
+  [1X7.6-156 AddIsomorphismFromZeroObjectToInitialObject[101X
   
   [33X[1;0Y[29X[2XAddIsomorphismFromZeroObjectToInitialObject[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddIsomorphismFromZeroObjectToInitialObject[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -2421,7 +2447,7 @@
   complexity of the function (lower weight = less complex = faster execution).
   [23XF: ( ) \mapsto \mathtt{IsomorphismFromZeroObjectToInitialObject}()[123X.[133X
   
-  [1X7.6-155 AddIsomorphismFromZeroObjectToTerminalObject[101X
+  [1X7.6-157 AddIsomorphismFromZeroObjectToTerminalObject[101X
   
   [33X[1;0Y[29X[2XAddIsomorphismFromZeroObjectToTerminalObject[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddIsomorphismFromZeroObjectToTerminalObject[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -2434,7 +2460,7 @@
   complexity of the function (lower weight = less complex = faster execution).
   [23XF: ( ) \mapsto \mathtt{IsomorphismFromZeroObjectToTerminalObject}()[123X.[133X
   
-  [1X7.6-156 AddJointPairwiseDifferencesOfMorphismsFromCoproduct[101X
+  [1X7.6-158 AddJointPairwiseDifferencesOfMorphismsFromCoproduct[101X
   
   [33X[1;0Y[29X[2XAddJointPairwiseDifferencesOfMorphismsFromCoproduct[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddJointPairwiseDifferencesOfMorphismsFromCoproduct[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -2448,7 +2474,7 @@
   faster       execution).       [23XF:       (      A,      D      )      \mapsto
   \mathtt{JointPairwiseDifferencesOfMorphismsFromCoproduct}(A, D)[123X.[133X
   
-  [1X7.6-157 AddJointPairwiseDifferencesOfMorphismsIntoDirectProduct[101X
+  [1X7.6-159 AddJointPairwiseDifferencesOfMorphismsIntoDirectProduct[101X
   
   [33X[1;0Y[29X[2XAddJointPairwiseDifferencesOfMorphismsIntoDirectProduct[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddJointPairwiseDifferencesOfMorphismsIntoDirectProduct[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -2462,7 +2488,7 @@
   faster       execution).       [23XF:       (      A,      D      )      \mapsto
   \mathtt{JointPairwiseDifferencesOfMorphismsIntoDirectProduct}(A, D)[123X.[133X
   
-  [1X7.6-158 AddKernelEmbedding[101X
+  [1X7.6-160 AddKernelEmbedding[101X
   
   [33X[1;0Y[29X[2XAddKernelEmbedding[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddKernelEmbedding[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -2475,7 +2501,7 @@
   less    complex    =    faster    execution).   [23XF:   (   alpha   )   \mapsto
   \mathtt{KernelEmbedding}(alpha)[123X.[133X
   
-  [1X7.6-159 AddKernelEmbeddingWithGivenKernelObject[101X
+  [1X7.6-161 AddKernelEmbeddingWithGivenKernelObject[101X
   
   [33X[1;0Y[29X[2XAddKernelEmbeddingWithGivenKernelObject[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddKernelEmbeddingWithGivenKernelObject[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -2489,7 +2515,7 @@
   [23XF: ( alpha, P ) \mapsto \mathtt{KernelEmbeddingWithGivenKernelObject}(alpha,
   P)[123X.[133X
   
-  [1X7.6-160 AddKernelLift[101X
+  [1X7.6-162 AddKernelLift[101X
   
   [33X[1;0Y[29X[2XAddKernelLift[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddKernelLift[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -2502,7 +2528,7 @@
   less   complex   =   faster  execution).  [23XF:  (  alpha,  T,  tau  )  \mapsto
   \mathtt{KernelLift}(alpha, T, tau)[123X.[133X
   
-  [1X7.6-161 AddKernelLiftWithGivenKernelObject[101X
+  [1X7.6-163 AddKernelLiftWithGivenKernelObject[101X
   
   [33X[1;0Y[29X[2XAddKernelLiftWithGivenKernelObject[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddKernelLiftWithGivenKernelObject[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -2516,7 +2542,7 @@
   T,  tau, P ) \mapsto \mathtt{KernelLiftWithGivenKernelObject}(alpha, T, tau,
   P)[123X.[133X
   
-  [1X7.6-162 AddKernelObject[101X
+  [1X7.6-164 AddKernelObject[101X
   
   [33X[1;0Y[29X[2XAddKernelObject[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddKernelObject[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -2529,7 +2555,7 @@
   less    complex    =    faster    execution).   [23XF:   (   alpha   )   \mapsto
   \mathtt{KernelObject}(alpha)[123X.[133X
   
-  [1X7.6-163 AddKernelObjectFunctorial[101X
+  [1X7.6-165 AddKernelObjectFunctorial[101X
   
   [33X[1;0Y[29X[2XAddKernelObjectFunctorial[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddKernelObjectFunctorial[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -2542,7 +2568,7 @@
   function  (lower  weight = less complex = faster execution). [23XF: ( alpha, mu,
   alphap ) \mapsto \mathtt{KernelObjectFunctorial}(alpha, mu, alphap)[123X.[133X
   
-  [1X7.6-164 AddKernelObjectFunctorialWithGivenKernelObjects[101X
+  [1X7.6-166 AddKernelObjectFunctorialWithGivenKernelObjects[101X
   
   [33X[1;0Y[29X[2XAddKernelObjectFunctorialWithGivenKernelObjects[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddKernelObjectFunctorialWithGivenKernelObjects[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -2557,7 +2583,7 @@
   \mathtt{KernelObjectFunctorialWithGivenKernelObjects}(P,  alpha, mu, alphap,
   Pp)[123X.[133X
   
-  [1X7.6-165 AddLift[101X
+  [1X7.6-167 AddLift[101X
   
   [33X[1;0Y[29X[2XAddLift[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddLift[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -2569,7 +2595,7 @@
   the  computational complexity of the function (lower weight = less complex =
   faster execution). [23XF: ( alpha, beta ) \mapsto \mathtt{Lift}(alpha, beta)[123X.[133X
   
-  [1X7.6-166 AddLiftAlongMonomorphism[101X
+  [1X7.6-168 AddLiftAlongMonomorphism[101X
   
   [33X[1;0Y[29X[2XAddLiftAlongMonomorphism[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddLiftAlongMonomorphism[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -2582,7 +2608,7 @@
   function  (lower weight = less complex = faster execution). [23XF: ( iota, tau )
   \mapsto \mathtt{LiftAlongMonomorphism}(iota, tau)[123X.[133X
   
-  [1X7.6-167 AddLinearCombinationOfMorphisms[101X
+  [1X7.6-169 AddLinearCombinationOfMorphisms[101X
   
   [33X[1;0Y[29X[2XAddLinearCombinationOfMorphisms[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddLinearCombinationOfMorphisms[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -2597,7 +2623,7 @@
   \mathtt{LinearCombinationOfMorphisms}(source,         list_of_ring_elements,
   list_of_morphisms, range)[123X.[133X
   
-  [1X7.6-168 AddMereExistenceOfSolutionOfLinearSystemInAbCategory[101X
+  [1X7.6-170 AddMereExistenceOfSolutionOfLinearSystemInAbCategory[101X
   
   [33X[1;0Y[29X[2XAddMereExistenceOfSolutionOfLinearSystemInAbCategory[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddMereExistenceOfSolutionOfLinearSystemInAbCategory[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -2612,7 +2638,7 @@
   \mathtt{MereExistenceOfSolutionOfLinearSystemInAbCategory}(arg2,       arg3,
   arg4)[123X.[133X
   
-  [1X7.6-169 AddMereExistenceOfUniqueSolutionOfHomogeneousLinearSystemInAbCategory[101X
+  [1X7.6-171 AddMereExistenceOfUniqueSolutionOfHomogeneousLinearSystemInAbCategory[101X
   
   [33X[1;0Y[29X[2XAddMereExistenceOfUniqueSolutionOfHomogeneousLinearSystemInAbCategory[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddMereExistenceOfUniqueSolutionOfHomogeneousLinearSystemInAbCategory[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -2627,7 +2653,7 @@
   \mathtt{MereExistenceOfUniqueSolutionOfHomogeneousLinearSystemInAbCategory}(arg2,
   arg3)[123X.[133X
   
-  [1X7.6-170 AddMereExistenceOfUniqueSolutionOfLinearSystemInAbCategory[101X
+  [1X7.6-172 AddMereExistenceOfUniqueSolutionOfLinearSystemInAbCategory[101X
   
   [33X[1;0Y[29X[2XAddMereExistenceOfUniqueSolutionOfLinearSystemInAbCategory[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddMereExistenceOfUniqueSolutionOfLinearSystemInAbCategory[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -2642,7 +2668,7 @@
   \mathtt{MereExistenceOfUniqueSolutionOfLinearSystemInAbCategory}(arg2, arg3,
   arg4)[123X.[133X
   
-  [1X7.6-171 AddMonomorphismIntoInjectiveEnvelopeObject[101X
+  [1X7.6-173 AddMonomorphismIntoInjectiveEnvelopeObject[101X
   
   [33X[1;0Y[29X[2XAddMonomorphismIntoInjectiveEnvelopeObject[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddMonomorphismIntoInjectiveEnvelopeObject[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -2655,7 +2681,7 @@
   complexity of the function (lower weight = less complex = faster execution).
   [23XF: ( A ) \mapsto \mathtt{MonomorphismIntoInjectiveEnvelopeObject}(A)[123X.[133X
   
-  [1X7.6-172 AddMonomorphismIntoInjectiveEnvelopeObjectWithGivenInjectiveEnvelopeObject[101X
+  [1X7.6-174 AddMonomorphismIntoInjectiveEnvelopeObjectWithGivenInjectiveEnvelopeObject[101X
   
   [33X[1;0Y[29X[2XAddMonomorphismIntoInjectiveEnvelopeObjectWithGivenInjectiveEnvelopeObject[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddMonomorphismIntoInjectiveEnvelopeObjectWithGivenInjectiveEnvelopeObject[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -2670,7 +2696,7 @@
   \mathtt{MonomorphismIntoInjectiveEnvelopeObjectWithGivenInjectiveEnvelopeObject}(A,
   I)[123X.[133X
   
-  [1X7.6-173 AddMonomorphismIntoSomeInjectiveObject[101X
+  [1X7.6-175 AddMonomorphismIntoSomeInjectiveObject[101X
   
   [33X[1;0Y[29X[2XAddMonomorphismIntoSomeInjectiveObject[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddMonomorphismIntoSomeInjectiveObject[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -2683,7 +2709,7 @@
   of  the  function (lower weight = less complex = faster execution). [23XF: ( A )
   \mapsto \mathtt{MonomorphismIntoSomeInjectiveObject}(A)[123X.[133X
   
-  [1X7.6-174 AddMonomorphismIntoSomeInjectiveObjectWithGivenSomeInjectiveObject[101X
+  [1X7.6-176 AddMonomorphismIntoSomeInjectiveObjectWithGivenSomeInjectiveObject[101X
   
   [33X[1;0Y[29X[2XAddMonomorphismIntoSomeInjectiveObjectWithGivenSomeInjectiveObject[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddMonomorphismIntoSomeInjectiveObjectWithGivenSomeInjectiveObject[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -2698,7 +2724,7 @@
   \mathtt{MonomorphismIntoSomeInjectiveObjectWithGivenSomeInjectiveObject}(A,
   I)[123X.[133X
   
-  [1X7.6-175 AddMorphismBetweenDirectSums[101X
+  [1X7.6-177 AddMorphismBetweenDirectSums[101X
   
   [33X[1;0Y[29X[2XAddMorphismBetweenDirectSums[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddMorphismBetweenDirectSums[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -2712,7 +2738,7 @@
   source_diagram,         mat,         range_diagram         )         \mapsto
   \mathtt{MorphismBetweenDirectSums}(source_diagram, mat, range_diagram)[123X.[133X
   
-  [1X7.6-176 AddMorphismBetweenDirectSumsWithGivenDirectSums[101X
+  [1X7.6-178 AddMorphismBetweenDirectSumsWithGivenDirectSums[101X
   
   [33X[1;0Y[29X[2XAddMorphismBetweenDirectSumsWithGivenDirectSums[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddMorphismBetweenDirectSumsWithGivenDirectSums[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -2727,7 +2753,7 @@
   \mathtt{MorphismBetweenDirectSumsWithGivenDirectSums}(S,     source_diagram,
   mat, range_diagram, T)[123X.[133X
   
-  [1X7.6-177 AddMorphismConstructor[101X
+  [1X7.6-179 AddMorphismConstructor[101X
   
   [33X[1;0Y[29X[2XAddMorphismConstructor[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddMorphismConstructor[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -2740,7 +2766,7 @@
   function  (lower weight = less complex = faster execution). [23XF: ( arg2, arg3,
   arg4 ) \mapsto \mathtt{MorphismConstructor}(arg2, arg3, arg4)[123X.[133X
   
-  [1X7.6-178 AddMorphismDatum[101X
+  [1X7.6-180 AddMorphismDatum[101X
   
   [33X[1;0Y[29X[2XAddMorphismDatum[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddMorphismDatum[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -2753,7 +2779,7 @@
   less    complex    =    faster    execution).    [23XF:   (   arg2   )   \mapsto
   \mathtt{MorphismDatum}(arg2)[123X.[133X
   
-  [1X7.6-179 AddMorphismFromCoimageToImage[101X
+  [1X7.6-181 AddMorphismFromCoimageToImage[101X
   
   [33X[1;0Y[29X[2XAddMorphismFromCoimageToImage[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddMorphismFromCoimageToImage[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -2766,7 +2792,7 @@
   the  function (lower weight = less complex = faster execution). [23XF: ( alpha )
   \mapsto \mathtt{MorphismFromCoimageToImage}(alpha)[123X.[133X
   
-  [1X7.6-180 AddMorphismFromCoimageToImageWithGivenObjects[101X
+  [1X7.6-182 AddMorphismFromCoimageToImageWithGivenObjects[101X
   
   [33X[1;0Y[29X[2XAddMorphismFromCoimageToImageWithGivenObjects[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddMorphismFromCoimageToImageWithGivenObjects[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -2780,7 +2806,7 @@
   [23XF:          (          C,         alpha,         I         )         \mapsto
   \mathtt{MorphismFromCoimageToImageWithGivenObjects}(C, alpha, I)[123X.[133X
   
-  [1X7.6-181 AddMorphismFromEqualizerToSink[101X
+  [1X7.6-183 AddMorphismFromEqualizerToSink[101X
   
   [33X[1;0Y[29X[2XAddMorphismFromEqualizerToSink[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddMorphismFromEqualizerToSink[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -2793,7 +2819,7 @@
   the  function  (lower  weight  =  less  complex = faster execution). [23XF: ( Y,
   morphisms ) \mapsto \mathtt{MorphismFromEqualizerToSink}(Y, morphisms)[123X.[133X
   
-  [1X7.6-182 AddMorphismFromEqualizerToSinkWithGivenEqualizer[101X
+  [1X7.6-184 AddMorphismFromEqualizerToSinkWithGivenEqualizer[101X
   
   [33X[1;0Y[29X[2XAddMorphismFromEqualizerToSinkWithGivenEqualizer[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddMorphismFromEqualizerToSinkWithGivenEqualizer[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -2807,7 +2833,7 @@
   faster     execution).     [23XF:     (    Y,    morphisms,    P    )    \mapsto
   \mathtt{MorphismFromEqualizerToSinkWithGivenEqualizer}(Y, morphisms, P)[123X.[133X
   
-  [1X7.6-183 AddMorphismFromFiberProductToSink[101X
+  [1X7.6-185 AddMorphismFromFiberProductToSink[101X
   
   [33X[1;0Y[29X[2XAddMorphismFromFiberProductToSink[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddMorphismFromFiberProductToSink[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -2820,7 +2846,7 @@
   the  function  (lower  weight  =  less  complex  =  faster  execution). [23XF: (
   morphisms ) \mapsto \mathtt{MorphismFromFiberProductToSink}(morphisms)[123X.[133X
   
-  [1X7.6-184 AddMorphismFromFiberProductToSinkWithGivenFiberProduct[101X
+  [1X7.6-186 AddMorphismFromFiberProductToSinkWithGivenFiberProduct[101X
   
   [33X[1;0Y[29X[2XAddMorphismFromFiberProductToSinkWithGivenFiberProduct[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddMorphismFromFiberProductToSinkWithGivenFiberProduct[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -2834,7 +2860,7 @@
   faster      execution).      [23XF:     (     morphisms,     P     )     \mapsto
   \mathtt{MorphismFromFiberProductToSinkWithGivenFiberProduct}(morphisms, P)[123X.[133X
   
-  [1X7.6-185 AddMorphismFromKernelObjectToSink[101X
+  [1X7.6-187 AddMorphismFromKernelObjectToSink[101X
   
   [33X[1;0Y[29X[2XAddMorphismFromKernelObjectToSink[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddMorphismFromKernelObjectToSink[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -2847,7 +2873,7 @@
   the  function (lower weight = less complex = faster execution). [23XF: ( alpha )
   \mapsto \mathtt{MorphismFromKernelObjectToSink}(alpha)[123X.[133X
   
-  [1X7.6-186 AddMorphismFromKernelObjectToSinkWithGivenKernelObject[101X
+  [1X7.6-188 AddMorphismFromKernelObjectToSinkWithGivenKernelObject[101X
   
   [33X[1;0Y[29X[2XAddMorphismFromKernelObjectToSinkWithGivenKernelObject[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddMorphismFromKernelObjectToSinkWithGivenKernelObject[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -2861,7 +2887,7 @@
   faster      execution).      [23XF:      (      alpha,      P      )     \mapsto
   \mathtt{MorphismFromKernelObjectToSinkWithGivenKernelObject}(alpha, P)[123X.[133X
   
-  [1X7.6-187 AddMorphismFromSourceToCoequalizer[101X
+  [1X7.6-189 AddMorphismFromSourceToCoequalizer[101X
   
   [33X[1;0Y[29X[2XAddMorphismFromSourceToCoequalizer[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddMorphismFromSourceToCoequalizer[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -2874,7 +2900,7 @@
   the  function  (lower  weight  =  less  complex = faster execution). [23XF: ( Y,
   morphisms ) \mapsto \mathtt{MorphismFromSourceToCoequalizer}(Y, morphisms)[123X.[133X
   
-  [1X7.6-188 AddMorphismFromSourceToCoequalizerWithGivenCoequalizer[101X
+  [1X7.6-190 AddMorphismFromSourceToCoequalizerWithGivenCoequalizer[101X
   
   [33X[1;0Y[29X[2XAddMorphismFromSourceToCoequalizerWithGivenCoequalizer[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddMorphismFromSourceToCoequalizerWithGivenCoequalizer[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -2889,7 +2915,7 @@
   \mathtt{MorphismFromSourceToCoequalizerWithGivenCoequalizer}(Y,   morphisms,
   P)[123X.[133X
   
-  [1X7.6-189 AddMorphismFromSourceToCokernelObject[101X
+  [1X7.6-191 AddMorphismFromSourceToCokernelObject[101X
   
   [33X[1;0Y[29X[2XAddMorphismFromSourceToCokernelObject[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddMorphismFromSourceToCokernelObject[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -2902,7 +2928,7 @@
   of the function (lower weight = less complex = faster execution). [23XF: ( alpha
   ) \mapsto \mathtt{MorphismFromSourceToCokernelObject}(alpha)[123X.[133X
   
-  [1X7.6-190 AddMorphismFromSourceToCokernelObjectWithGivenCokernelObject[101X
+  [1X7.6-192 AddMorphismFromSourceToCokernelObjectWithGivenCokernelObject[101X
   
   [33X[1;0Y[29X[2XAddMorphismFromSourceToCokernelObjectWithGivenCokernelObject[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddMorphismFromSourceToCokernelObjectWithGivenCokernelObject[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -2917,7 +2943,7 @@
   \mathtt{MorphismFromSourceToCokernelObjectWithGivenCokernelObject}(alpha,
   P)[123X.[133X
   
-  [1X7.6-191 AddMorphismFromSourceToPushout[101X
+  [1X7.6-193 AddMorphismFromSourceToPushout[101X
   
   [33X[1;0Y[29X[2XAddMorphismFromSourceToPushout[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddMorphismFromSourceToPushout[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -2930,7 +2956,7 @@
   the  function  (lower  weight  =  less  complex  =  faster  execution). [23XF: (
   morphisms ) \mapsto \mathtt{MorphismFromSourceToPushout}(morphisms)[123X.[133X
   
-  [1X7.6-192 AddMorphismFromSourceToPushoutWithGivenPushout[101X
+  [1X7.6-194 AddMorphismFromSourceToPushoutWithGivenPushout[101X
   
   [33X[1;0Y[29X[2XAddMorphismFromSourceToPushoutWithGivenPushout[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddMorphismFromSourceToPushoutWithGivenPushout[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -2944,7 +2970,7 @@
   [23XF:           (           morphisms,           P           )          \mapsto
   \mathtt{MorphismFromSourceToPushoutWithGivenPushout}(morphisms, P)[123X.[133X
   
-  [1X7.6-193 AddMorphismsOfExternalHom[101X
+  [1X7.6-195 AddMorphismsOfExternalHom[101X
   
   [33X[1;0Y[29X[2XAddMorphismsOfExternalHom[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddMorphismsOfExternalHom[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -2957,7 +2983,7 @@
   function (lower weight = less complex = faster execution). [23XF: ( arg2, arg3 )
   \mapsto \mathtt{MorphismsOfExternalHom}(arg2, arg3)[123X.[133X
   
-  [1X7.6-194 AddMultiplyWithElementOfCommutativeSemiringForMorphisms[101X
+  [1X7.6-196 AddMultiplyWithElementOfCommutativeSemiringForMorphisms[101X
   
   [33X[1;0Y[29X[2XAddMultiplyWithElementOfCommutativeSemiringForMorphisms[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddMultiplyWithElementOfCommutativeSemiringForMorphisms[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -2971,7 +2997,7 @@
   faster      execution).      [23XF:      (      r,      alpha      )     \mapsto
   \mathtt{MultiplyWithElementOfCommutativeSemiringForMorphisms}(r, alpha)[123X.[133X
   
-  [1X7.6-195 AddObjectConstructor[101X
+  [1X7.6-197 AddObjectConstructor[101X
   
   [33X[1;0Y[29X[2XAddObjectConstructor[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddObjectConstructor[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -2984,7 +3010,7 @@
   less    complex    =    faster    execution).    [23XF:   (   arg2   )   \mapsto
   \mathtt{ObjectConstructor}(arg2)[123X.[133X
   
-  [1X7.6-196 AddObjectDatum[101X
+  [1X7.6-198 AddObjectDatum[101X
   
   [33X[1;0Y[29X[2XAddObjectDatum[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddObjectDatum[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -2997,7 +3023,7 @@
   less    complex    =    faster    execution).    [23XF:   (   arg2   )   \mapsto
   \mathtt{ObjectDatum}(arg2)[123X.[133X
   
-  [1X7.6-197 AddPostCompose[101X
+  [1X7.6-199 AddPostCompose[101X
   
   [33X[1;0Y[29X[2XAddPostCompose[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddPostCompose[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3010,7 +3036,7 @@
   less   complex   =   faster   execution).   [23XF:   (  beta,  alpha  )  \mapsto
   \mathtt{PostCompose}(beta, alpha)[123X.[133X
   
-  [1X7.6-198 AddPostComposeList[101X
+  [1X7.6-200 AddPostComposeList[101X
   
   [33X[1;0Y[29X[2XAddPostComposeList[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddPostComposeList[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3023,7 +3049,7 @@
   less  complex  =  faster execution). [23XF: ( source, list_of_morphisms, range )
   \mapsto \mathtt{PostComposeList}(source, list_of_morphisms, range)[123X.[133X
   
-  [1X7.6-199 AddPostInverseForMorphisms[101X
+  [1X7.6-201 AddPostInverseForMorphisms[101X
   
   [33X[1;0Y[29X[2XAddPostInverseForMorphisms[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddPostInverseForMorphisms[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3036,7 +3062,7 @@
   the  function (lower weight = less complex = faster execution). [23XF: ( alpha )
   \mapsto \mathtt{PostInverseForMorphisms}(alpha)[123X.[133X
   
-  [1X7.6-200 AddPreCompose[101X
+  [1X7.6-202 AddPreCompose[101X
   
   [33X[1;0Y[29X[2XAddPreCompose[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddPreCompose[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3049,7 +3075,7 @@
   less   complex   =   faster   execution).   [23XF:   (  alpha,  beta  )  \mapsto
   \mathtt{PreCompose}(alpha, beta)[123X.[133X
   
-  [1X7.6-201 AddPreComposeList[101X
+  [1X7.6-203 AddPreComposeList[101X
   
   [33X[1;0Y[29X[2XAddPreComposeList[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddPreComposeList[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3062,7 +3088,7 @@
   less  complex  =  faster execution). [23XF: ( source, list_of_morphisms, range )
   \mapsto \mathtt{PreComposeList}(source, list_of_morphisms, range)[123X.[133X
   
-  [1X7.6-202 AddPreInverseForMorphisms[101X
+  [1X7.6-204 AddPreInverseForMorphisms[101X
   
   [33X[1;0Y[29X[2XAddPreInverseForMorphisms[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddPreInverseForMorphisms[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3075,7 +3101,7 @@
   function  (lower  weight  =  less  complex = faster execution). [23XF: ( alpha )
   \mapsto \mathtt{PreInverseForMorphisms}(alpha)[123X.[133X
   
-  [1X7.6-203 AddProjectionInFactorOfDirectProduct[101X
+  [1X7.6-205 AddProjectionInFactorOfDirectProduct[101X
   
   [33X[1;0Y[29X[2XAddProjectionInFactorOfDirectProduct[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddProjectionInFactorOfDirectProduct[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3088,7 +3114,7 @@
   of  the  function  (lower  weight  =  less complex = faster execution). [23XF: (
   objects, k ) \mapsto \mathtt{ProjectionInFactorOfDirectProduct}(objects, k)[123X.[133X
   
-  [1X7.6-204 AddProjectionInFactorOfDirectProductWithGivenDirectProduct[101X
+  [1X7.6-206 AddProjectionInFactorOfDirectProductWithGivenDirectProduct[101X
   
   [33X[1;0Y[29X[2XAddProjectionInFactorOfDirectProductWithGivenDirectProduct[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddProjectionInFactorOfDirectProductWithGivenDirectProduct[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3103,7 +3129,7 @@
   \mathtt{ProjectionInFactorOfDirectProductWithGivenDirectProduct}(objects, k,
   P)[123X.[133X
   
-  [1X7.6-205 AddProjectionInFactorOfDirectSum[101X
+  [1X7.6-207 AddProjectionInFactorOfDirectSum[101X
   
   [33X[1;0Y[29X[2XAddProjectionInFactorOfDirectSum[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddProjectionInFactorOfDirectSum[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3116,7 +3142,7 @@
   the function (lower weight = less complex = faster execution). [23XF: ( objects,
   k ) \mapsto \mathtt{ProjectionInFactorOfDirectSum}(objects, k)[123X.[133X
   
-  [1X7.6-206 AddProjectionInFactorOfDirectSumWithGivenDirectSum[101X
+  [1X7.6-208 AddProjectionInFactorOfDirectSumWithGivenDirectSum[101X
   
   [33X[1;0Y[29X[2XAddProjectionInFactorOfDirectSumWithGivenDirectSum[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddProjectionInFactorOfDirectSumWithGivenDirectSum[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3130,7 +3156,7 @@
   faster     execution).     [23XF:     (     objects,     k,    P    )    \mapsto
   \mathtt{ProjectionInFactorOfDirectSumWithGivenDirectSum}(objects, k, P)[123X.[133X
   
-  [1X7.6-207 AddProjectionInFactorOfFiberProduct[101X
+  [1X7.6-209 AddProjectionInFactorOfFiberProduct[101X
   
   [33X[1;0Y[29X[2XAddProjectionInFactorOfFiberProduct[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddProjectionInFactorOfFiberProduct[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3144,7 +3170,7 @@
   morphisms,  k ) \mapsto \mathtt{ProjectionInFactorOfFiberProduct}(morphisms,
   k)[123X.[133X
   
-  [1X7.6-208 AddProjectionInFactorOfFiberProductWithGivenFiberProduct[101X
+  [1X7.6-210 AddProjectionInFactorOfFiberProductWithGivenFiberProduct[101X
   
   [33X[1;0Y[29X[2XAddProjectionInFactorOfFiberProductWithGivenFiberProduct[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddProjectionInFactorOfFiberProductWithGivenFiberProduct[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3159,7 +3185,7 @@
   \mathtt{ProjectionInFactorOfFiberProductWithGivenFiberProduct}(morphisms, k,
   P)[123X.[133X
   
-  [1X7.6-209 AddProjectionOntoCoequalizer[101X
+  [1X7.6-211 AddProjectionOntoCoequalizer[101X
   
   [33X[1;0Y[29X[2XAddProjectionOntoCoequalizer[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddProjectionOntoCoequalizer[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3172,7 +3198,7 @@
   the  function  (lower  weight  =  less  complex = faster execution). [23XF: ( Y,
   morphisms ) \mapsto \mathtt{ProjectionOntoCoequalizer}(Y, morphisms)[123X.[133X
   
-  [1X7.6-210 AddProjectionOntoCoequalizerOfIdentityAndAutomorphisms[101X
+  [1X7.6-212 AddProjectionOntoCoequalizerOfIdentityAndAutomorphisms[101X
   
   [33X[1;0Y[29X[2XAddProjectionOntoCoequalizerOfIdentityAndAutomorphisms[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddProjectionOntoCoequalizerOfIdentityAndAutomorphisms[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3187,7 +3213,7 @@
   \mathtt{ProjectionOntoCoequalizerOfIdentityAndAutomorphisms}(Y,
   automorphisms)[123X.[133X
   
-  [1X7.6-211 AddProjectionOntoCoequalizerOfIdentityAndAutomorphismsWithGivenCoequalizer[101X
+  [1X7.6-213 AddProjectionOntoCoequalizerOfIdentityAndAutomorphismsWithGivenCoequalizer[101X
   
   [33X[1;0Y[29X[2XAddProjectionOntoCoequalizerOfIdentityAndAutomorphismsWithGivenCoequalizer[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddProjectionOntoCoequalizerOfIdentityAndAutomorphismsWithGivenCoequalizer[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3202,7 +3228,7 @@
   \mathtt{ProjectionOntoCoequalizerOfIdentityAndAutomorphismsWithGivenCoequalizer}(Y,
   automorphisms, P)[123X.[133X
   
-  [1X7.6-212 AddProjectionOntoCoequalizerWithGivenCoequalizer[101X
+  [1X7.6-214 AddProjectionOntoCoequalizerWithGivenCoequalizer[101X
   
   [33X[1;0Y[29X[2XAddProjectionOntoCoequalizerWithGivenCoequalizer[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddProjectionOntoCoequalizerWithGivenCoequalizer[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3216,7 +3242,7 @@
   faster     execution).     [23XF:     (    Y,    morphisms,    P    )    \mapsto
   \mathtt{ProjectionOntoCoequalizerWithGivenCoequalizer}(Y, morphisms, P)[123X.[133X
   
-  [1X7.6-213 AddProjectiveCoverObject[101X
+  [1X7.6-215 AddProjectiveCoverObject[101X
   
   [33X[1;0Y[29X[2XAddProjectiveCoverObject[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddProjectiveCoverObject[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3229,7 +3255,7 @@
   function  (lower  weight  =  less  complex  = faster execution). [23XF: ( arg2 )
   \mapsto \mathtt{ProjectiveCoverObject}(arg2)[123X.[133X
   
-  [1X7.6-214 AddProjectiveDimension[101X
+  [1X7.6-216 AddProjectiveDimension[101X
   
   [33X[1;0Y[29X[2XAddProjectiveDimension[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddProjectiveDimension[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3242,7 +3268,7 @@
   function  (lower  weight  =  less  complex  = faster execution). [23XF: ( arg2 )
   \mapsto \mathtt{ProjectiveDimension}(arg2)[123X.[133X
   
-  [1X7.6-215 AddProjectiveLift[101X
+  [1X7.6-217 AddProjectiveLift[101X
   
   [33X[1;0Y[29X[2XAddProjectiveLift[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddProjectiveLift[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3255,7 +3281,7 @@
   less   complex   =   faster   execution).   [23XF:   (  alpha,  beta  )  \mapsto
   \mathtt{ProjectiveLift}(alpha, beta)[123X.[133X
   
-  [1X7.6-216 AddPushout[101X
+  [1X7.6-218 AddPushout[101X
   
   [33X[1;0Y[29X[2XAddPushout[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddPushout[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3268,7 +3294,7 @@
   less   complex   =   faster   execution).   [23XF:   (   morphisms   )   \mapsto
   \mathtt{Pushout}(morphisms)[123X.[133X
   
-  [1X7.6-217 AddPushoutFunctorial[101X
+  [1X7.6-219 AddPushoutFunctorial[101X
   
   [33X[1;0Y[29X[2XAddPushoutFunctorial[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddPushoutFunctorial[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3281,7 +3307,7 @@
   less  complex  =  faster execution). [23XF: ( morphisms, L, morphismsp ) \mapsto
   \mathtt{PushoutFunctorial}(morphisms, L, morphismsp)[123X.[133X
   
-  [1X7.6-218 AddPushoutFunctorialWithGivenPushouts[101X
+  [1X7.6-220 AddPushoutFunctorialWithGivenPushouts[101X
   
   [33X[1;0Y[29X[2XAddPushoutFunctorialWithGivenPushouts[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddPushoutFunctorialWithGivenPushouts[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3296,7 +3322,7 @@
   \mathtt{PushoutFunctorialWithGivenPushouts}(P,   morphisms,  L,  morphismsp,
   Pp)[123X.[133X
   
-  [1X7.6-219 AddRandomMorphismByInteger[101X
+  [1X7.6-221 AddRandomMorphismByInteger[101X
   
   [33X[1;0Y[29X[2XAddRandomMorphismByInteger[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddRandomMorphismByInteger[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3309,7 +3335,7 @@
   the  function  (lower  weight  =  less complex = faster execution). [23XF: ( n )
   \mapsto \mathtt{RandomMorphismByInteger}(n)[123X.[133X
   
-  [1X7.6-220 AddRandomMorphismByList[101X
+  [1X7.6-222 AddRandomMorphismByList[101X
   
   [33X[1;0Y[29X[2XAddRandomMorphismByList[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddRandomMorphismByList[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3322,7 +3348,7 @@
   function  (lower weight = less complex = faster execution). [23XF: ( L ) \mapsto
   \mathtt{RandomMorphismByList}(L)[123X.[133X
   
-  [1X7.6-221 AddRandomMorphismWithFixedRangeByInteger[101X
+  [1X7.6-223 AddRandomMorphismWithFixedRangeByInteger[101X
   
   [33X[1;0Y[29X[2XAddRandomMorphismWithFixedRangeByInteger[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddRandomMorphismWithFixedRangeByInteger[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3335,7 +3361,7 @@
   complexity of the function (lower weight = less complex = faster execution).
   [23XF: ( B, n ) \mapsto \mathtt{RandomMorphismWithFixedRangeByInteger}(B, n)[123X.[133X
   
-  [1X7.6-222 AddRandomMorphismWithFixedRangeByList[101X
+  [1X7.6-224 AddRandomMorphismWithFixedRangeByList[101X
   
   [33X[1;0Y[29X[2XAddRandomMorphismWithFixedRangeByList[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddRandomMorphismWithFixedRangeByList[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3348,7 +3374,7 @@
   of  the function (lower weight = less complex = faster execution). [23XF: ( B, L
   ) \mapsto \mathtt{RandomMorphismWithFixedRangeByList}(B, L)[123X.[133X
   
-  [1X7.6-223 AddRandomMorphismWithFixedSourceAndRangeByInteger[101X
+  [1X7.6-225 AddRandomMorphismWithFixedSourceAndRangeByInteger[101X
   
   [33X[1;0Y[29X[2XAddRandomMorphismWithFixedSourceAndRangeByInteger[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddRandomMorphismWithFixedSourceAndRangeByInteger[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3362,7 +3388,7 @@
   faster      execution).      [23XF:      (     A,     B,     n     )     \mapsto
   \mathtt{RandomMorphismWithFixedSourceAndRangeByInteger}(A, B, n)[123X.[133X
   
-  [1X7.6-224 AddRandomMorphismWithFixedSourceAndRangeByList[101X
+  [1X7.6-226 AddRandomMorphismWithFixedSourceAndRangeByList[101X
   
   [33X[1;0Y[29X[2XAddRandomMorphismWithFixedSourceAndRangeByList[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddRandomMorphismWithFixedSourceAndRangeByList[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3376,7 +3402,7 @@
   [23XF:          (          A,          B,          L          )          \mapsto
   \mathtt{RandomMorphismWithFixedSourceAndRangeByList}(A, B, L)[123X.[133X
   
-  [1X7.6-225 AddRandomMorphismWithFixedSourceByInteger[101X
+  [1X7.6-227 AddRandomMorphismWithFixedSourceByInteger[101X
   
   [33X[1;0Y[29X[2XAddRandomMorphismWithFixedSourceByInteger[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddRandomMorphismWithFixedSourceByInteger[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3389,7 +3415,7 @@
   complexity of the function (lower weight = less complex = faster execution).
   [23XF: ( A, n ) \mapsto \mathtt{RandomMorphismWithFixedSourceByInteger}(A, n)[123X.[133X
   
-  [1X7.6-226 AddRandomMorphismWithFixedSourceByList[101X
+  [1X7.6-228 AddRandomMorphismWithFixedSourceByList[101X
   
   [33X[1;0Y[29X[2XAddRandomMorphismWithFixedSourceByList[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddRandomMorphismWithFixedSourceByList[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3402,7 +3428,7 @@
   of  the function (lower weight = less complex = faster execution). [23XF: ( A, L
   ) \mapsto \mathtt{RandomMorphismWithFixedSourceByList}(A, L)[123X.[133X
   
-  [1X7.6-227 AddRandomObjectByInteger[101X
+  [1X7.6-229 AddRandomObjectByInteger[101X
   
   [33X[1;0Y[29X[2XAddRandomObjectByInteger[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddRandomObjectByInteger[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3415,7 +3441,7 @@
   function  (lower weight = less complex = faster execution). [23XF: ( n ) \mapsto
   \mathtt{RandomObjectByInteger}(n)[123X.[133X
   
-  [1X7.6-228 AddRandomObjectByList[101X
+  [1X7.6-230 AddRandomObjectByList[101X
   
   [33X[1;0Y[29X[2XAddRandomObjectByList[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddRandomObjectByList[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3428,7 +3454,7 @@
   less    complex    =    faster    execution).    [23XF:    (    L    )   \mapsto
   \mathtt{RandomObjectByList}(L)[123X.[133X
   
-  [1X7.6-229 AddSetOfDefiningLinearRelationsOfLinearCategory[101X
+  [1X7.6-231 AddSetOfDefiningLinearRelationsOfLinearCategory[101X
   
   [33X[1;0Y[29X[2XAddSetOfDefiningLinearRelationsOfLinearCategory[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddSetOfDefiningLinearRelationsOfLinearCategory[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3441,7 +3467,7 @@
   complexity of the function (lower weight = less complex = faster execution).
   [23XF: ( ) \mapsto \mathtt{SetOfDefiningLinearRelationsOfLinearCategory}()[123X.[133X
   
-  [1X7.6-230 AddSetOfDefiningRelationsOfCategory[101X
+  [1X7.6-232 AddSetOfDefiningRelationsOfCategory[101X
   
   [33X[1;0Y[29X[2XAddSetOfDefiningRelationsOfCategory[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddSetOfDefiningRelationsOfCategory[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3454,7 +3480,7 @@
   the  function  (lower  weight  =  less  complex  = faster execution). [23XF: ( )
   \mapsto \mathtt{SetOfDefiningRelationsOfCategory}()[123X.[133X
   
-  [1X7.6-231 AddSetOfGeneratingMorphismsOfCategory[101X
+  [1X7.6-233 AddSetOfGeneratingMorphismsOfCategory[101X
   
   [33X[1;0Y[29X[2XAddSetOfGeneratingMorphismsOfCategory[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddSetOfGeneratingMorphismsOfCategory[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3467,7 +3493,7 @@
   of  the  function  (lower  weight = less complex = faster execution). [23XF: ( )
   \mapsto \mathtt{SetOfGeneratingMorphismsOfCategory}()[123X.[133X
   
-  [1X7.6-232 AddSetOfMorphismsOfFiniteCategory[101X
+  [1X7.6-234 AddSetOfMorphismsOfFiniteCategory[101X
   
   [33X[1;0Y[29X[2XAddSetOfMorphismsOfFiniteCategory[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddSetOfMorphismsOfFiniteCategory[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3480,7 +3506,7 @@
   the  function  (lower  weight  =  less  complex  = faster execution). [23XF: ( )
   \mapsto \mathtt{SetOfMorphismsOfFiniteCategory}()[123X.[133X
   
-  [1X7.6-233 AddSetOfObjectsOfCategory[101X
+  [1X7.6-235 AddSetOfObjectsOfCategory[101X
   
   [33X[1;0Y[29X[2XAddSetOfObjectsOfCategory[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddSetOfObjectsOfCategory[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3493,7 +3519,7 @@
   function  (lower  weight  = less complex = faster execution). [23XF: ( ) \mapsto
   \mathtt{SetOfObjectsOfCategory}()[123X.[133X
   
-  [1X7.6-234 AddSimplifyEndo[101X
+  [1X7.6-236 AddSimplifyEndo[101X
   
   [33X[1;0Y[29X[2XAddSimplifyEndo[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddSimplifyEndo[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3506,7 +3532,7 @@
   less    complex   =   faster   execution).   [23XF:   (   mor,   n   )   \mapsto
   \mathtt{SimplifyEndo}(mor, n)[123X.[133X
   
-  [1X7.6-235 AddSimplifyEndo_IsoFromInputObject[101X
+  [1X7.6-237 AddSimplifyEndo_IsoFromInputObject[101X
   
   [33X[1;0Y[29X[2XAddSimplifyEndo_IsoFromInputObject[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddSimplifyEndo_IsoFromInputObject[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3519,7 +3545,7 @@
   the function (lower weight = less complex = faster execution). [23XF: ( mor, n )
   \mapsto \mathtt{SimplifyEndo_IsoFromInputObject}(mor, n)[123X.[133X
   
-  [1X7.6-236 AddSimplifyEndo_IsoToInputObject[101X
+  [1X7.6-238 AddSimplifyEndo_IsoToInputObject[101X
   
   [33X[1;0Y[29X[2XAddSimplifyEndo_IsoToInputObject[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddSimplifyEndo_IsoToInputObject[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3532,7 +3558,7 @@
   the function (lower weight = less complex = faster execution). [23XF: ( mor, n )
   \mapsto \mathtt{SimplifyEndo_IsoToInputObject}(mor, n)[123X.[133X
   
-  [1X7.6-237 AddSimplifyMorphism[101X
+  [1X7.6-239 AddSimplifyMorphism[101X
   
   [33X[1;0Y[29X[2XAddSimplifyMorphism[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddSimplifyMorphism[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3545,7 +3571,7 @@
   less    complex   =   faster   execution).   [23XF:   (   mor,   n   )   \mapsto
   \mathtt{SimplifyMorphism}(mor, n)[123X.[133X
   
-  [1X7.6-238 AddSimplifyObject[101X
+  [1X7.6-240 AddSimplifyObject[101X
   
   [33X[1;0Y[29X[2XAddSimplifyObject[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddSimplifyObject[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3558,7 +3584,7 @@
   less    complex    =    faster   execution).   [23XF:   (   A,   n   )   \mapsto
   \mathtt{SimplifyObject}(A, n)[123X.[133X
   
-  [1X7.6-239 AddSimplifyObject_IsoFromInputObject[101X
+  [1X7.6-241 AddSimplifyObject_IsoFromInputObject[101X
   
   [33X[1;0Y[29X[2XAddSimplifyObject_IsoFromInputObject[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddSimplifyObject_IsoFromInputObject[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3571,7 +3597,7 @@
   of  the function (lower weight = less complex = faster execution). [23XF: ( A, n
   ) \mapsto \mathtt{SimplifyObject_IsoFromInputObject}(A, n)[123X.[133X
   
-  [1X7.6-240 AddSimplifyObject_IsoToInputObject[101X
+  [1X7.6-242 AddSimplifyObject_IsoToInputObject[101X
   
   [33X[1;0Y[29X[2XAddSimplifyObject_IsoToInputObject[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddSimplifyObject_IsoToInputObject[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3584,7 +3610,7 @@
   the  function  (lower weight = less complex = faster execution). [23XF: ( A, n )
   \mapsto \mathtt{SimplifyObject_IsoToInputObject}(A, n)[123X.[133X
   
-  [1X7.6-241 AddSimplifyRange[101X
+  [1X7.6-243 AddSimplifyRange[101X
   
   [33X[1;0Y[29X[2XAddSimplifyRange[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddSimplifyRange[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3597,7 +3623,7 @@
   less    complex   =   faster   execution).   [23XF:   (   mor,   n   )   \mapsto
   \mathtt{SimplifyRange}(mor, n)[123X.[133X
   
-  [1X7.6-242 AddSimplifyRange_IsoFromInputObject[101X
+  [1X7.6-244 AddSimplifyRange_IsoFromInputObject[101X
   
   [33X[1;0Y[29X[2XAddSimplifyRange_IsoFromInputObject[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddSimplifyRange_IsoFromInputObject[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3610,7 +3636,7 @@
   the function (lower weight = less complex = faster execution). [23XF: ( mor, n )
   \mapsto \mathtt{SimplifyRange_IsoFromInputObject}(mor, n)[123X.[133X
   
-  [1X7.6-243 AddSimplifyRange_IsoToInputObject[101X
+  [1X7.6-245 AddSimplifyRange_IsoToInputObject[101X
   
   [33X[1;0Y[29X[2XAddSimplifyRange_IsoToInputObject[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddSimplifyRange_IsoToInputObject[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3623,7 +3649,7 @@
   the function (lower weight = less complex = faster execution). [23XF: ( mor, n )
   \mapsto \mathtt{SimplifyRange_IsoToInputObject}(mor, n)[123X.[133X
   
-  [1X7.6-244 AddSimplifySource[101X
+  [1X7.6-246 AddSimplifySource[101X
   
   [33X[1;0Y[29X[2XAddSimplifySource[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddSimplifySource[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3636,7 +3662,7 @@
   less    complex   =   faster   execution).   [23XF:   (   mor,   n   )   \mapsto
   \mathtt{SimplifySource}(mor, n)[123X.[133X
   
-  [1X7.6-245 AddSimplifySourceAndRange[101X
+  [1X7.6-247 AddSimplifySourceAndRange[101X
   
   [33X[1;0Y[29X[2XAddSimplifySourceAndRange[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddSimplifySourceAndRange[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3649,7 +3675,7 @@
   function  (lower  weight  =  less complex = faster execution). [23XF: ( mor, n )
   \mapsto \mathtt{SimplifySourceAndRange}(mor, n)[123X.[133X
   
-  [1X7.6-246 AddSimplifySourceAndRange_IsoFromInputRange[101X
+  [1X7.6-248 AddSimplifySourceAndRange_IsoFromInputRange[101X
   
   [33X[1;0Y[29X[2XAddSimplifySourceAndRange_IsoFromInputRange[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddSimplifySourceAndRange_IsoFromInputRange[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3663,7 +3689,7 @@
   [23XF: ( mor, n ) \mapsto \mathtt{SimplifySourceAndRange_IsoFromInputRange}(mor,
   n)[123X.[133X
   
-  [1X7.6-247 AddSimplifySourceAndRange_IsoFromInputSource[101X
+  [1X7.6-249 AddSimplifySourceAndRange_IsoFromInputSource[101X
   
   [33X[1;0Y[29X[2XAddSimplifySourceAndRange_IsoFromInputSource[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddSimplifySourceAndRange_IsoFromInputSource[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3677,7 +3703,7 @@
   [23XF:            (            mor,            n            )            \mapsto
   \mathtt{SimplifySourceAndRange_IsoFromInputSource}(mor, n)[123X.[133X
   
-  [1X7.6-248 AddSimplifySourceAndRange_IsoToInputRange[101X
+  [1X7.6-250 AddSimplifySourceAndRange_IsoToInputRange[101X
   
   [33X[1;0Y[29X[2XAddSimplifySourceAndRange_IsoToInputRange[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddSimplifySourceAndRange_IsoToInputRange[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3691,7 +3717,7 @@
   [23XF:  (  mor, n ) \mapsto \mathtt{SimplifySourceAndRange_IsoToInputRange}(mor,
   n)[123X.[133X
   
-  [1X7.6-249 AddSimplifySourceAndRange_IsoToInputSource[101X
+  [1X7.6-251 AddSimplifySourceAndRange_IsoToInputSource[101X
   
   [33X[1;0Y[29X[2XAddSimplifySourceAndRange_IsoToInputSource[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddSimplifySourceAndRange_IsoToInputSource[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3705,7 +3731,7 @@
   [23XF:  ( mor, n ) \mapsto \mathtt{SimplifySourceAndRange_IsoToInputSource}(mor,
   n)[123X.[133X
   
-  [1X7.6-250 AddSimplifySource_IsoFromInputObject[101X
+  [1X7.6-252 AddSimplifySource_IsoFromInputObject[101X
   
   [33X[1;0Y[29X[2XAddSimplifySource_IsoFromInputObject[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddSimplifySource_IsoFromInputObject[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3718,7 +3744,7 @@
   of  the function (lower weight = less complex = faster execution). [23XF: ( mor,
   n ) \mapsto \mathtt{SimplifySource_IsoFromInputObject}(mor, n)[123X.[133X
   
-  [1X7.6-251 AddSimplifySource_IsoToInputObject[101X
+  [1X7.6-253 AddSimplifySource_IsoToInputObject[101X
   
   [33X[1;0Y[29X[2XAddSimplifySource_IsoToInputObject[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddSimplifySource_IsoToInputObject[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3731,7 +3757,7 @@
   the function (lower weight = less complex = faster execution). [23XF: ( mor, n )
   \mapsto \mathtt{SimplifySource_IsoToInputObject}(mor, n)[123X.[133X
   
-  [1X7.6-252 AddSolveLinearSystemInAbCategory[101X
+  [1X7.6-254 AddSolveLinearSystemInAbCategory[101X
   
   [33X[1;0Y[29X[2XAddSolveLinearSystemInAbCategory[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddSolveLinearSystemInAbCategory[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3745,7 +3771,7 @@
   arg3,  arg4  )  \mapsto  \mathtt{SolveLinearSystemInAbCategory}(arg2,  arg3,
   arg4)[123X.[133X
   
-  [1X7.6-253 AddSomeInjectiveObject[101X
+  [1X7.6-255 AddSomeInjectiveObject[101X
   
   [33X[1;0Y[29X[2XAddSomeInjectiveObject[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddSomeInjectiveObject[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3758,7 +3784,7 @@
   function  (lower  weight  =  less  complex  = faster execution). [23XF: ( arg2 )
   \mapsto \mathtt{SomeInjectiveObject}(arg2)[123X.[133X
   
-  [1X7.6-254 AddSomeIsomorphismBetweenObjects[101X
+  [1X7.6-256 AddSomeIsomorphismBetweenObjects[101X
   
   [33X[1;0Y[29X[2XAddSomeIsomorphismBetweenObjects[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddSomeIsomorphismBetweenObjects[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3772,7 +3798,7 @@
   object_1,                 object_2                 )                 \mapsto
   \mathtt{SomeIsomorphismBetweenObjects}(object_1, object_2)[123X.[133X
   
-  [1X7.6-255 AddSomeProjectiveObject[101X
+  [1X7.6-257 AddSomeProjectiveObject[101X
   
   [33X[1;0Y[29X[2XAddSomeProjectiveObject[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddSomeProjectiveObject[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3785,7 +3811,7 @@
   function  (lower  weight  =  less  complex  = faster execution). [23XF: ( arg2 )
   \mapsto \mathtt{SomeProjectiveObject}(arg2)[123X.[133X
   
-  [1X7.6-256 AddSomeReductionBySplitEpiSummand[101X
+  [1X7.6-258 AddSomeReductionBySplitEpiSummand[101X
   
   [33X[1;0Y[29X[2XAddSomeReductionBySplitEpiSummand[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddSomeReductionBySplitEpiSummand[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3798,7 +3824,7 @@
   the  function (lower weight = less complex = faster execution). [23XF: ( alpha )
   \mapsto \mathtt{SomeReductionBySplitEpiSummand}(alpha)[123X.[133X
   
-  [1X7.6-257 AddSomeReductionBySplitEpiSummand_MorphismFromInputRange[101X
+  [1X7.6-259 AddSomeReductionBySplitEpiSummand_MorphismFromInputRange[101X
   
   [33X[1;0Y[29X[2XAddSomeReductionBySplitEpiSummand_MorphismFromInputRange[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddSomeReductionBySplitEpiSummand_MorphismFromInputRange[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3812,7 +3838,7 @@
   faster        execution).       [23XF:       (       alpha       )       \mapsto
   \mathtt{SomeReductionBySplitEpiSummand_MorphismFromInputRange}(alpha)[123X.[133X
   
-  [1X7.6-258 AddSomeReductionBySplitEpiSummand_MorphismToInputRange[101X
+  [1X7.6-260 AddSomeReductionBySplitEpiSummand_MorphismToInputRange[101X
   
   [33X[1;0Y[29X[2XAddSomeReductionBySplitEpiSummand_MorphismToInputRange[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddSomeReductionBySplitEpiSummand_MorphismToInputRange[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3826,7 +3852,7 @@
   faster        execution).       [23XF:       (       alpha       )       \mapsto
   \mathtt{SomeReductionBySplitEpiSummand_MorphismToInputRange}(alpha)[123X.[133X
   
-  [1X7.6-259 AddSubtractionForMorphisms[101X
+  [1X7.6-261 AddSubtractionForMorphisms[101X
   
   [33X[1;0Y[29X[2XAddSubtractionForMorphisms[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddSubtractionForMorphisms[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3839,7 +3865,7 @@
   the  function  (lower weight = less complex = faster execution). [23XF: ( alpha,
   beta ) \mapsto \mathtt{SubtractionForMorphisms}(alpha, beta)[123X.[133X
   
-  [1X7.6-260 AddSumOfMorphisms[101X
+  [1X7.6-262 AddSumOfMorphisms[101X
   
   [33X[1;0Y[29X[2XAddSumOfMorphisms[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddSumOfMorphisms[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3852,7 +3878,7 @@
   less  complex  =  faster execution). [23XF: ( source, list_of_morphisms, range )
   \mapsto \mathtt{SumOfMorphisms}(source, list_of_morphisms, range)[123X.[133X
   
-  [1X7.6-261 AddTerminalObject[101X
+  [1X7.6-263 AddTerminalObject[101X
   
   [33X[1;0Y[29X[2XAddTerminalObject[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddTerminalObject[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3864,7 +3890,7 @@
   correspond  to  the computational complexity of the function (lower weight =
   less complex = faster execution). [23XF: ( ) \mapsto \mathtt{TerminalObject}()[123X.[133X
   
-  [1X7.6-262 AddTerminalObjectFunctorial[101X
+  [1X7.6-264 AddTerminalObjectFunctorial[101X
   
   [33X[1;0Y[29X[2XAddTerminalObjectFunctorial[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddTerminalObjectFunctorial[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3877,7 +3903,7 @@
   the  function  (lower  weight  =  less  complex  = faster execution). [23XF: ( )
   \mapsto \mathtt{TerminalObjectFunctorial}()[123X.[133X
   
-  [1X7.6-263 AddTerminalObjectFunctorialWithGivenTerminalObjects[101X
+  [1X7.6-265 AddTerminalObjectFunctorialWithGivenTerminalObjects[101X
   
   [33X[1;0Y[29X[2XAddTerminalObjectFunctorialWithGivenTerminalObjects[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddTerminalObjectFunctorialWithGivenTerminalObjects[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3891,7 +3917,7 @@
   faster       execution).       [23XF:      (      P,      Pp      )      \mapsto
   \mathtt{TerminalObjectFunctorialWithGivenTerminalObjects}(P, Pp)[123X.[133X
   
-  [1X7.6-264 AddUniversalMorphismFromCoequalizer[101X
+  [1X7.6-266 AddUniversalMorphismFromCoequalizer[101X
   
   [33X[1;0Y[29X[2XAddUniversalMorphismFromCoequalizer[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddUniversalMorphismFromCoequalizer[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3905,7 +3931,7 @@
   morphisms,  T,  tau  )  \mapsto \mathtt{UniversalMorphismFromCoequalizer}(Y,
   morphisms, T, tau)[123X.[133X
   
-  [1X7.6-265 AddUniversalMorphismFromCoequalizerOfIdentityAndAutomorphisms[101X
+  [1X7.6-267 AddUniversalMorphismFromCoequalizerOfIdentityAndAutomorphisms[101X
   
   [33X[1;0Y[29X[2XAddUniversalMorphismFromCoequalizerOfIdentityAndAutomorphisms[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddUniversalMorphismFromCoequalizerOfIdentityAndAutomorphisms[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3920,7 +3946,7 @@
   \mathtt{UniversalMorphismFromCoequalizerOfIdentityAndAutomorphisms}(Y,
   automorphisms, T, tau)[123X.[133X
   
-  [1X7.6-266 AddUniversalMorphismFromCoequalizerOfIdentityAndAutomorphismsWithGivenCoequalizer[101X
+  [1X7.6-268 AddUniversalMorphismFromCoequalizerOfIdentityAndAutomorphismsWithGivenCoequalizer[101X
   
   [33X[1;0Y[29X[2XAddUniversalMorphismFromCoequalizerOfIdentityAndAutomorphismsWithGivenCoequalizer[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddUniversalMorphismFromCoequalizerOfIdentityAndAutomorphismsWithGivenCoequalizer[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3935,7 +3961,7 @@
   \mathtt{UniversalMorphismFromCoequalizerOfIdentityAndAutomorphismsWithGivenCoequalizer}(Y,
   automorphisms, T, tau, P)[123X.[133X
   
-  [1X7.6-267 AddUniversalMorphismFromCoequalizerWithGivenCoequalizer[101X
+  [1X7.6-269 AddUniversalMorphismFromCoequalizerWithGivenCoequalizer[101X
   
   [33X[1;0Y[29X[2XAddUniversalMorphismFromCoequalizerWithGivenCoequalizer[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddUniversalMorphismFromCoequalizerWithGivenCoequalizer[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3950,7 +3976,7 @@
   \mathtt{UniversalMorphismFromCoequalizerWithGivenCoequalizer}(Y,  morphisms,
   T, tau, P)[123X.[133X
   
-  [1X7.6-268 AddUniversalMorphismFromCoproduct[101X
+  [1X7.6-270 AddUniversalMorphismFromCoproduct[101X
   
   [33X[1;0Y[29X[2XAddUniversalMorphismFromCoproduct[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddUniversalMorphismFromCoproduct[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3963,7 +3989,7 @@
   the function (lower weight = less complex = faster execution). [23XF: ( objects,
   T, tau ) \mapsto \mathtt{UniversalMorphismFromCoproduct}(objects, T, tau)[123X.[133X
   
-  [1X7.6-269 AddUniversalMorphismFromCoproductWithGivenCoproduct[101X
+  [1X7.6-271 AddUniversalMorphismFromCoproductWithGivenCoproduct[101X
   
   [33X[1;0Y[29X[2XAddUniversalMorphismFromCoproductWithGivenCoproduct[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddUniversalMorphismFromCoproductWithGivenCoproduct[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3978,7 +4004,7 @@
   \mathtt{UniversalMorphismFromCoproductWithGivenCoproduct}(objects,  T,  tau,
   P)[123X.[133X
   
-  [1X7.6-270 AddUniversalMorphismFromDirectSum[101X
+  [1X7.6-272 AddUniversalMorphismFromDirectSum[101X
   
   [33X[1;0Y[29X[2XAddUniversalMorphismFromDirectSum[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddUniversalMorphismFromDirectSum[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -3991,7 +4017,7 @@
   the function (lower weight = less complex = faster execution). [23XF: ( objects,
   T, tau ) \mapsto \mathtt{UniversalMorphismFromDirectSum}(objects, T, tau)[123X.[133X
   
-  [1X7.6-271 AddUniversalMorphismFromDirectSumWithGivenDirectSum[101X
+  [1X7.6-273 AddUniversalMorphismFromDirectSumWithGivenDirectSum[101X
   
   [33X[1;0Y[29X[2XAddUniversalMorphismFromDirectSumWithGivenDirectSum[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddUniversalMorphismFromDirectSumWithGivenDirectSum[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -4006,7 +4032,7 @@
   \mathtt{UniversalMorphismFromDirectSumWithGivenDirectSum}(objects,  T,  tau,
   P)[123X.[133X
   
-  [1X7.6-272 AddUniversalMorphismFromImage[101X
+  [1X7.6-274 AddUniversalMorphismFromImage[101X
   
   [33X[1;0Y[29X[2XAddUniversalMorphismFromImage[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddUniversalMorphismFromImage[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -4019,7 +4045,7 @@
   the  function  (lower weight = less complex = faster execution). [23XF: ( alpha,
   tau ) \mapsto \mathtt{UniversalMorphismFromImage}(alpha, tau)[123X.[133X
   
-  [1X7.6-273 AddUniversalMorphismFromImageWithGivenImageObject[101X
+  [1X7.6-275 AddUniversalMorphismFromImageWithGivenImageObject[101X
   
   [33X[1;0Y[29X[2XAddUniversalMorphismFromImageWithGivenImageObject[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddUniversalMorphismFromImageWithGivenImageObject[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -4033,7 +4059,7 @@
   faster     execution).     [23XF:     (     alpha,     tau,    I    )    \mapsto
   \mathtt{UniversalMorphismFromImageWithGivenImageObject}(alpha, tau, I)[123X.[133X
   
-  [1X7.6-274 AddUniversalMorphismFromInitialObject[101X
+  [1X7.6-276 AddUniversalMorphismFromInitialObject[101X
   
   [33X[1;0Y[29X[2XAddUniversalMorphismFromInitialObject[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddUniversalMorphismFromInitialObject[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -4046,7 +4072,7 @@
   of  the  function (lower weight = less complex = faster execution). [23XF: ( T )
   \mapsto \mathtt{UniversalMorphismFromInitialObject}(T)[123X.[133X
   
-  [1X7.6-275 AddUniversalMorphismFromInitialObjectWithGivenInitialObject[101X
+  [1X7.6-277 AddUniversalMorphismFromInitialObjectWithGivenInitialObject[101X
   
   [33X[1;0Y[29X[2XAddUniversalMorphismFromInitialObjectWithGivenInitialObject[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddUniversalMorphismFromInitialObjectWithGivenInitialObject[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -4060,7 +4086,7 @@
   faster       execution).       [23XF:       (      T,      P      )      \mapsto
   \mathtt{UniversalMorphismFromInitialObjectWithGivenInitialObject}(T, P)[123X.[133X
   
-  [1X7.6-276 AddUniversalMorphismFromPushout[101X
+  [1X7.6-278 AddUniversalMorphismFromPushout[101X
   
   [33X[1;0Y[29X[2XAddUniversalMorphismFromPushout[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddUniversalMorphismFromPushout[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -4074,7 +4100,7 @@
   morphisms, T, tau ) \mapsto \mathtt{UniversalMorphismFromPushout}(morphisms,
   T, tau)[123X.[133X
   
-  [1X7.6-277 AddUniversalMorphismFromPushoutWithGivenPushout[101X
+  [1X7.6-279 AddUniversalMorphismFromPushoutWithGivenPushout[101X
   
   [33X[1;0Y[29X[2XAddUniversalMorphismFromPushoutWithGivenPushout[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddUniversalMorphismFromPushoutWithGivenPushout[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -4088,7 +4114,7 @@
   [23XF:       (       morphisms,       T,       tau,       P       )      \mapsto
   \mathtt{UniversalMorphismFromPushoutWithGivenPushout}(morphisms, T, tau, P)[123X.[133X
   
-  [1X7.6-278 AddUniversalMorphismFromZeroObject[101X
+  [1X7.6-280 AddUniversalMorphismFromZeroObject[101X
   
   [33X[1;0Y[29X[2XAddUniversalMorphismFromZeroObject[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddUniversalMorphismFromZeroObject[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -4101,7 +4127,7 @@
   the  function  (lower  weight  =  less complex = faster execution). [23XF: ( T )
   \mapsto \mathtt{UniversalMorphismFromZeroObject}(T)[123X.[133X
   
-  [1X7.6-279 AddUniversalMorphismFromZeroObjectWithGivenZeroObject[101X
+  [1X7.6-281 AddUniversalMorphismFromZeroObjectWithGivenZeroObject[101X
   
   [33X[1;0Y[29X[2XAddUniversalMorphismFromZeroObjectWithGivenZeroObject[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddUniversalMorphismFromZeroObjectWithGivenZeroObject[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -4115,7 +4141,7 @@
   faster       execution).       [23XF:       (      T,      P      )      \mapsto
   \mathtt{UniversalMorphismFromZeroObjectWithGivenZeroObject}(T, P)[123X.[133X
   
-  [1X7.6-280 AddUniversalMorphismIntoCoimage[101X
+  [1X7.6-282 AddUniversalMorphismIntoCoimage[101X
   
   [33X[1;0Y[29X[2XAddUniversalMorphismIntoCoimage[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddUniversalMorphismIntoCoimage[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -4128,7 +4154,7 @@
   the  function  (lower weight = less complex = faster execution). [23XF: ( alpha,
   tau ) \mapsto \mathtt{UniversalMorphismIntoCoimage}(alpha, tau)[123X.[133X
   
-  [1X7.6-281 AddUniversalMorphismIntoCoimageWithGivenCoimageObject[101X
+  [1X7.6-283 AddUniversalMorphismIntoCoimageWithGivenCoimageObject[101X
   
   [33X[1;0Y[29X[2XAddUniversalMorphismIntoCoimageWithGivenCoimageObject[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddUniversalMorphismIntoCoimageWithGivenCoimageObject[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -4142,7 +4168,7 @@
   faster     execution).     [23XF:     (     alpha,     tau,    C    )    \mapsto
   \mathtt{UniversalMorphismIntoCoimageWithGivenCoimageObject}(alpha, tau, C)[123X.[133X
   
-  [1X7.6-282 AddUniversalMorphismIntoDirectProduct[101X
+  [1X7.6-284 AddUniversalMorphismIntoDirectProduct[101X
   
   [33X[1;0Y[29X[2XAddUniversalMorphismIntoDirectProduct[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddUniversalMorphismIntoDirectProduct[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -4156,7 +4182,7 @@
   objects,              T,              tau              )             \mapsto
   \mathtt{UniversalMorphismIntoDirectProduct}(objects, T, tau)[123X.[133X
   
-  [1X7.6-283 AddUniversalMorphismIntoDirectProductWithGivenDirectProduct[101X
+  [1X7.6-285 AddUniversalMorphismIntoDirectProductWithGivenDirectProduct[101X
   
   [33X[1;0Y[29X[2XAddUniversalMorphismIntoDirectProductWithGivenDirectProduct[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddUniversalMorphismIntoDirectProductWithGivenDirectProduct[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -4171,7 +4197,7 @@
   \mathtt{UniversalMorphismIntoDirectProductWithGivenDirectProduct}(objects,
   T, tau, P)[123X.[133X
   
-  [1X7.6-284 AddUniversalMorphismIntoDirectSum[101X
+  [1X7.6-286 AddUniversalMorphismIntoDirectSum[101X
   
   [33X[1;0Y[29X[2XAddUniversalMorphismIntoDirectSum[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddUniversalMorphismIntoDirectSum[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -4184,7 +4210,7 @@
   the function (lower weight = less complex = faster execution). [23XF: ( objects,
   T, tau ) \mapsto \mathtt{UniversalMorphismIntoDirectSum}(objects, T, tau)[123X.[133X
   
-  [1X7.6-285 AddUniversalMorphismIntoDirectSumWithGivenDirectSum[101X
+  [1X7.6-287 AddUniversalMorphismIntoDirectSumWithGivenDirectSum[101X
   
   [33X[1;0Y[29X[2XAddUniversalMorphismIntoDirectSumWithGivenDirectSum[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddUniversalMorphismIntoDirectSumWithGivenDirectSum[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -4199,7 +4225,7 @@
   \mathtt{UniversalMorphismIntoDirectSumWithGivenDirectSum}(objects,  T,  tau,
   P)[123X.[133X
   
-  [1X7.6-286 AddUniversalMorphismIntoEqualizer[101X
+  [1X7.6-288 AddUniversalMorphismIntoEqualizer[101X
   
   [33X[1;0Y[29X[2XAddUniversalMorphismIntoEqualizer[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddUniversalMorphismIntoEqualizer[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -4213,7 +4239,7 @@
   morphisms,   T,  tau  )  \mapsto  \mathtt{UniversalMorphismIntoEqualizer}(Y,
   morphisms, T, tau)[123X.[133X
   
-  [1X7.6-287 AddUniversalMorphismIntoEqualizerWithGivenEqualizer[101X
+  [1X7.6-289 AddUniversalMorphismIntoEqualizerWithGivenEqualizer[101X
   
   [33X[1;0Y[29X[2XAddUniversalMorphismIntoEqualizerWithGivenEqualizer[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddUniversalMorphismIntoEqualizerWithGivenEqualizer[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -4228,7 +4254,7 @@
   \mathtt{UniversalMorphismIntoEqualizerWithGivenEqualizer}(Y,  morphisms,  T,
   tau, P)[123X.[133X
   
-  [1X7.6-288 AddUniversalMorphismIntoFiberProduct[101X
+  [1X7.6-290 AddUniversalMorphismIntoFiberProduct[101X
   
   [33X[1;0Y[29X[2XAddUniversalMorphismIntoFiberProduct[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddUniversalMorphismIntoFiberProduct[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -4242,7 +4268,7 @@
   morphisms,              T,             tau             )             \mapsto
   \mathtt{UniversalMorphismIntoFiberProduct}(morphisms, T, tau)[123X.[133X
   
-  [1X7.6-289 AddUniversalMorphismIntoFiberProductWithGivenFiberProduct[101X
+  [1X7.6-291 AddUniversalMorphismIntoFiberProductWithGivenFiberProduct[101X
   
   [33X[1;0Y[29X[2XAddUniversalMorphismIntoFiberProductWithGivenFiberProduct[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddUniversalMorphismIntoFiberProductWithGivenFiberProduct[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -4257,7 +4283,7 @@
   \mathtt{UniversalMorphismIntoFiberProductWithGivenFiberProduct}(morphisms,
   T, tau, P)[123X.[133X
   
-  [1X7.6-290 AddUniversalMorphismIntoTerminalObject[101X
+  [1X7.6-292 AddUniversalMorphismIntoTerminalObject[101X
   
   [33X[1;0Y[29X[2XAddUniversalMorphismIntoTerminalObject[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddUniversalMorphismIntoTerminalObject[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -4270,7 +4296,7 @@
   of  the  function (lower weight = less complex = faster execution). [23XF: ( T )
   \mapsto \mathtt{UniversalMorphismIntoTerminalObject}(T)[123X.[133X
   
-  [1X7.6-291 AddUniversalMorphismIntoTerminalObjectWithGivenTerminalObject[101X
+  [1X7.6-293 AddUniversalMorphismIntoTerminalObjectWithGivenTerminalObject[101X
   
   [33X[1;0Y[29X[2XAddUniversalMorphismIntoTerminalObjectWithGivenTerminalObject[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddUniversalMorphismIntoTerminalObjectWithGivenTerminalObject[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -4284,7 +4310,7 @@
   faster       execution).       [23XF:       (      T,      P      )      \mapsto
   \mathtt{UniversalMorphismIntoTerminalObjectWithGivenTerminalObject}(T, P)[123X.[133X
   
-  [1X7.6-292 AddUniversalMorphismIntoZeroObject[101X
+  [1X7.6-294 AddUniversalMorphismIntoZeroObject[101X
   
   [33X[1;0Y[29X[2XAddUniversalMorphismIntoZeroObject[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddUniversalMorphismIntoZeroObject[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -4297,7 +4323,7 @@
   the  function  (lower  weight  =  less complex = faster execution). [23XF: ( T )
   \mapsto \mathtt{UniversalMorphismIntoZeroObject}(T)[123X.[133X
   
-  [1X7.6-293 AddUniversalMorphismIntoZeroObjectWithGivenZeroObject[101X
+  [1X7.6-295 AddUniversalMorphismIntoZeroObjectWithGivenZeroObject[101X
   
   [33X[1;0Y[29X[2XAddUniversalMorphismIntoZeroObjectWithGivenZeroObject[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddUniversalMorphismIntoZeroObjectWithGivenZeroObject[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -4311,7 +4337,7 @@
   faster       execution).       [23XF:       (      T,      P      )      \mapsto
   \mathtt{UniversalMorphismIntoZeroObjectWithGivenZeroObject}(T, P)[123X.[133X
   
-  [1X7.6-294 AddVerticalPostCompose[101X
+  [1X7.6-296 AddVerticalPostCompose[101X
   
   [33X[1;0Y[29X[2XAddVerticalPostCompose[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddVerticalPostCompose[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -4324,7 +4350,7 @@
   function (lower weight = less complex = faster execution). [23XF: ( arg2, arg3 )
   \mapsto \mathtt{VerticalPostCompose}(arg2, arg3)[123X.[133X
   
-  [1X7.6-295 AddVerticalPreCompose[101X
+  [1X7.6-297 AddVerticalPreCompose[101X
   
   [33X[1;0Y[29X[2XAddVerticalPreCompose[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddVerticalPreCompose[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -4337,7 +4363,7 @@
   less   complex   =   faster   execution).   [23XF:   (   arg2,  arg3  )  \mapsto
   \mathtt{VerticalPreCompose}(arg2, arg3)[123X.[133X
   
-  [1X7.6-296 AddZeroMorphism[101X
+  [1X7.6-298 AddZeroMorphism[101X
   
   [33X[1;0Y[29X[2XAddZeroMorphism[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddZeroMorphism[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -4350,7 +4376,7 @@
   less    complex    =    faster   execution).   [23XF:   (   a,   b   )   \mapsto
   \mathtt{ZeroMorphism}(a, b)[123X.[133X
   
-  [1X7.6-297 AddZeroObject[101X
+  [1X7.6-299 AddZeroObject[101X
   
   [33X[1;0Y[29X[2XAddZeroObject[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddZeroObject[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -4362,7 +4388,7 @@
   correspond  to  the computational complexity of the function (lower weight =
   less complex = faster execution). [23XF: ( ) \mapsto \mathtt{ZeroObject}()[123X.[133X
   
-  [1X7.6-298 AddZeroObjectFunctorial[101X
+  [1X7.6-300 AddZeroObjectFunctorial[101X
   
   [33X[1;0Y[29X[2XAddZeroObjectFunctorial[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddZeroObjectFunctorial[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
@@ -4375,7 +4401,7 @@
   function  (lower  weight  = less complex = faster execution). [23XF: ( ) \mapsto
   \mathtt{ZeroObjectFunctorial}()[123X.[133X
   
-  [1X7.6-299 AddZeroObjectFunctorialWithGivenZeroObjects[101X
+  [1X7.6-301 AddZeroObjectFunctorialWithGivenZeroObjects[101X
   
   [33X[1;0Y[29X[2XAddZeroObjectFunctorialWithGivenZeroObjects[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
   [33X[1;0Y[29X[2XAddZeroObjectFunctorialWithGivenZeroObjects[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X

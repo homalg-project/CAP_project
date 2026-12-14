@@ -212,6 +212,7 @@
 <span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap3_mj.html#X8510A7E08672FD73">3.20-25 MorphismsOfExternalHom</a></span>
 <span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap3_mj.html#X7CC9C1A487AE6086">3.20-26 BasisOfExternalHom</a></span>
 <span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap3_mj.html#X8636593C845B23D2">3.20-27 CoefficientsOfMorphism</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap3_mj.html#X8494A3737D0883C4">3.20-28 SET_RANGE_CATEGORY_Of_HOMOMORPHISM_STRUCTURE</a></span>
 </div></div>
 <div class="ContSect"><span class="tocline"><span class="nocss">&nbsp;</span><a href="chap3_mj.html#X7B39E2927B533D10">3.21 <span class="Heading">Simplified Morphisms</span></a>
 </span>
@@ -1411,6 +1412,35 @@
 <p>Returns: a list of elements in <span class="SimpleMath">\(k\)</span></p>
 
 <p>This is a convenience method. The argument is a morphism <span class="SimpleMath">\(\alpha: a \to b\)</span> in a <span class="SimpleMath">\(k\)</span>-linear category <span class="SimpleMath">\(C\)</span>. The output is a list of coefficients of <span class="SimpleMath">\(\alpha\)</span> with respect to the list <code class="code">BasisOfExternalHom</code>(<var class="Arg">a</var>,<var class="Arg">b</var>).</p>
+
+<p><a id="X8494A3737D0883C4" name="X8494A3737D0883C4"></a></p>
+
+<h5>3.20-28 SET_RANGE_CATEGORY_Of_HOMOMORPHISM_STRUCTURE</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; SET_RANGE_CATEGORY_Of_HOMOMORPHISM_STRUCTURE</code>( <var class="Arg">C</var>, <var class="Arg">H</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>The input are two categories <var class="Arg">C</var> and <var class="Arg">H</var>. There is not output but the following side effects are applied to <var class="Arg">C</var>:</p>
+
+
+<ul>
+<li><p><code class="code">SetRangeCategoryOfHomomorphismStructure</code>( <var class="Arg">C</var>, <var class="Arg">H</var> )</p>
+
+</li>
+<li><p><code class="code">SetIsEquippedWithHomomorphismStructure</code>( <var class="Arg">C</var>, <code class="code">true</code> )</p>
+
+</li>
+</ul>
+<p>Furthermore, if <code class="code">IsCategoryWithDecidableLifts</code>( <var class="Arg">H</var> ) then</p>
+
+
+<ul>
+<li><p><code class="code">SetIsCategoryWithDecidableLifts</code>( <var class="Arg">C</var>, <code class="code">true</code> )</p>
+
+</li>
+<li><p><code class="code">SetIsCategoryWithDecidableColifts</code>( <var class="Arg">C</var>, <code class="code">true</code> )</p>
+
+</li>
+</ul>
+<p>An error is raised if <code class="code">RangeCategoryOfHomomorphismStructure</code>( <var class="Arg">C</var> ) is already set.</p>
 
 <p><a id="X7B39E2927B533D10" name="X7B39E2927B533D10"></a></p>
 

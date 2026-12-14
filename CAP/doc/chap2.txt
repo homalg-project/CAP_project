@@ -126,7 +126,23 @@
   [33X[0;0YThe argument is an object [23Xa[123X. The output is [10Xtrue[110X if [23Xa[123X is an injective object,
   otherwise the output is [10Xfalse[110X.[133X
   
-  [1X2.4-4 IsTerminal[101X
+  [1X2.4-4 IsWeakTerminal[101X
+  
+  [33X[1;0Y[29X[2XIsWeakTerminal[102X( [3Xa[103X ) [32X property[133X
+  [6XReturns:[106X  [33X[0;10Ya boolean[133X
+  
+  [33X[0;0YThe  argument is an object [23Xa[123X of a category [23X\mathbf{C}[123X. The output is [10Xtrue[110X if
+  [23Xa[123X is weak terminal [23X\mathbf{C}[123X, otherwise the output is [10Xfalse[110X.[133X
+  
+  [1X2.4-5 IsWeakInitial[101X
+  
+  [33X[1;0Y[29X[2XIsWeakInitial[102X( [3Xa[103X ) [32X property[133X
+  [6XReturns:[106X  [33X[0;10Ya boolean[133X
+  
+  [33X[0;0YThe  argument is an object [23Xa[123X of a category [23X\mathbf{C}[123X. The output is [10Xtrue[110X if
+  [23Xa[123X is weak initial in [23X\mathbf{C}[123X, otherwise the output is [10Xfalse[110X.[133X
+  
+  [1X2.4-6 IsTerminal[101X
   
   [33X[1;0Y[29X[2XIsTerminal[102X( [3Xa[103X ) [32X property[133X
   [6XReturns:[106X  [33X[0;10Ya boolean[133X
@@ -135,7 +151,7 @@
   [23Xa[123X  is  isomorphic to the terminal object of [23X\mathbf{C}[123X, otherwise the output
   is [10Xfalse[110X.[133X
   
-  [1X2.4-5 IsInitial[101X
+  [1X2.4-7 IsInitial[101X
   
   [33X[1;0Y[29X[2XIsInitial[102X( [3Xa[103X ) [32X property[133X
   [6XReturns:[106X  [33X[0;10Ya boolean[133X
@@ -144,7 +160,7 @@
   [23Xa[123X is isomorphic to the initial object of [23X\mathbf{C}[123X, otherwise the output is
   [10Xfalse[110X.[133X
   
-  [1X2.4-6 IsZeroForObjects[101X
+  [1X2.4-8 IsZeroForObjects[101X
   
   [33X[1;0Y[29X[2XIsZeroForObjects[102X( [3Xa[103X ) [32X property[133X
   [6XReturns:[106X  [33X[0;10Ya boolean[133X
@@ -153,7 +169,7 @@
   [23Xa[123X  is  isomorphic  to the zero object of [23X\mathbf{C}[123X, otherwise the output is
   [10Xfalse[110X.[133X
   
-  [1X2.4-7 IsZero[101X
+  [1X2.4-9 IsZero[101X
   
   [33X[1;0Y[29X[2XIsZero[102X( [3Xa[103X ) [32X property[133X
   [6XReturns:[106X  [33X[0;10Ya boolean[133X

@@ -60,6 +60,7 @@
 <span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap5.html#X7AA6B22B7BF73AAE">5.4-15 FunctorCanonicalizeZeroMorphisms</a></span>
 <span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap5.html#X8223CAD483193F52">5.4-16 NaturalIsomorphismFromIdentityToCanonicalizeZeroMorphisms</a></span>
 <span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap5.html#X7B1F47537A0EEB93">5.4-17 AdditiveFunctorDataFromValuesOnBasisMorphisms</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap5.html#X79CFE1067962567D">5.4-18 CreateFunctor</a></span>
 </div></div>
 <div class="ContSect"><span class="tocline"><span class="nocss">&nbsp;</span><a href="chap5.html#X836749D8814FEEE6">5.5 <span class="Heading">Natural transformations</span></a>
 </span>
@@ -303,6 +304,15 @@
 <p>Two options can be passed. The option <code class="code">known_values_on_objects</code> initializes the object cache with a pair of parallel lists. The option <code class="code">is_full</code> controls whether two additional entries are returned, namely preimage functions on objects and morphisms.</p>
 
 <p>The last entry is always a record containing the internal cache data. If <code class="code">is_full := true</code>, this record also contains the cached data for the preimage functions.</p>
+
+<p><a id="X79CFE1067962567D" name="X79CFE1067962567D"></a></p>
+
+<h5>5.4-18 CreateFunctor</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; CreateFunctor</code>( <var class="Arg">A</var>, <var class="Arg">imgs_of_objs</var>, <var class="Arg">imgs_of_gmors</var>, <var class="Arg">C</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Returns: a CAP functor</p>
+
+<p>The arguments are a CAP category <var class="Arg">A</var>, a list <var class="Arg">imgs_of_objs</var> of the images of the objects of <var class="Arg">A</var> in <var class="Arg">C</var>, a list <var class="Arg">imgs_of_gmors</var> of the images of the generating morphisms of <var class="Arg">A</var> in <var class="Arg">C</var>, and a CAP category <var class="Arg">C</var>. The output is the functor <var class="Arg">A</var> <span class="Math">\to</span> <var class="Arg">C</var> determined by these images.</p>
 
 <p><a id="X836749D8814FEEE6" name="X836749D8814FEEE6"></a></p>
 

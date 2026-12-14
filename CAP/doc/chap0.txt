@@ -6,10 +6,10 @@
                      [1X Categories, Algorithms, Programming [101X
   
   
-                                   2026.12-18
+                                   2026.12-22
   
   
-                                14 December 2026
+                                15 December 2026
   
   
                                Sebastian Gutsche
@@ -180,10 +180,12 @@
       2.4-1 IsBijectiveObject
       2.4-2 IsProjective
       2.4-3 IsInjective
-      2.4-4 IsTerminal
-      2.4-5 IsInitial
-      2.4-6 IsZeroForObjects
-      2.4-7 IsZero
+      2.4-4 IsWeakTerminal
+      2.4-5 IsWeakInitial
+      2.4-6 IsTerminal
+      2.4-7 IsInitial
+      2.4-8 IsZeroForObjects
+      2.4-9 IsZero
     2.5 [33X[0;0YRandom Objects[133X
       2.5-1 RandomObjectByInteger
       2.5-2 RandomObjectByList
@@ -347,6 +349,7 @@
       3.20-25 MorphismsOfExternalHom
       3.20-26 BasisOfExternalHom
       3.20-27 CoefficientsOfMorphism
+      3.20-28 SET_RANGE_CATEGORY_Of_HOMOMORPHISM_STRUCTURE
     3.21 [33X[0;0YSimplified Morphisms[133X
       3.21-1 SimplifyMorphism
       3.21-2 SimplifySource
@@ -413,6 +416,7 @@
       5.4-15 FunctorCanonicalizeZeroMorphisms
       5.4-16 NaturalIsomorphismFromIdentityToCanonicalizeZeroMorphisms
       5.4-17 AdditiveFunctorDataFromValuesOnBasisMorphisms
+      5.4-18 CreateFunctor
     5.5 [33X[0;0YNatural transformations[133X
       5.5-1 Name
       5.5-2 NaturalTransformation
@@ -764,180 +768,182 @@
       7.6-123 AddIsSplitEpimorphism
       7.6-124 AddIsSplitMonomorphism
       7.6-125 AddIsTerminal
-      7.6-126 AddIsWellDefinedForMorphisms
-      7.6-127 AddIsWellDefinedForMorphismsWithGivenSourceAndRange
-      7.6-128 AddIsWellDefinedForObjects
-      7.6-129 AddIsWellDefinedForTwoCells
-      7.6-130 AddIsZeroForMorphisms
-      7.6-131 AddIsZeroForObjects
-      7.6-132 AddIsomorphismFromCoequalizerOfCoproductDiagramToPushout
-      7.6-133 AddIsomorphismFromCoequalizerOfIdentityAndAutomorphismsToCoequalizer
-      7.6-134 AddIsomorphismFromCoequalizerToCoequalizerOfIdentityAndAutomorphisms
-      7.6-135 AddIsomorphismFromCoequalizerToCokernelOfJointPairwiseDifferencesOfMorphismsFromCoproduct
-      7.6-136 AddIsomorphismFromCoimageToCokernelOfKernel
-      7.6-137 AddIsomorphismFromCokernelOfJointPairwiseDifferencesOfMorphismsFromCoproductToCoequalizer
-      7.6-138 AddIsomorphismFromCokernelOfKernelToCoimage
-      7.6-139 AddIsomorphismFromCoproductToDirectSum
-      7.6-140 AddIsomorphismFromDirectProductToDirectSum
-      7.6-141 AddIsomorphismFromDirectSumToCoproduct
-      7.6-142 AddIsomorphismFromDirectSumToDirectProduct
-      7.6-143 AddIsomorphismFromEqualizerOfDirectProductDiagramToFiberProduct
-      7.6-144 AddIsomorphismFromEqualizerToKernelOfJointPairwiseDifferencesOfMorphismsIntoDirectProduct
-      7.6-145 AddIsomorphismFromFiberProductToEqualizerOfDirectProductDiagram
-      7.6-146 AddIsomorphismFromHomologyObjectToItsConstructionAsAnImageObject
-      7.6-147 AddIsomorphismFromImageObjectToKernelOfCokernel
-      7.6-148 AddIsomorphismFromInitialObjectToZeroObject
-      7.6-149 AddIsomorphismFromItsConstructionAsAnImageObjectToHomologyObject
-      7.6-150 AddIsomorphismFromKernelOfCokernelToImageObject
-      7.6-151 AddIsomorphismFromKernelOfJointPairwiseDifferencesOfMorphismsIntoDirectProductToEqualizer
-      7.6-152 AddIsomorphismFromPushoutToCoequalizerOfCoproductDiagram
-      7.6-153 AddIsomorphismFromTerminalObjectToZeroObject
-      7.6-154 AddIsomorphismFromZeroObjectToInitialObject
-      7.6-155 AddIsomorphismFromZeroObjectToTerminalObject
-      7.6-156 AddJointPairwiseDifferencesOfMorphismsFromCoproduct
-      7.6-157 AddJointPairwiseDifferencesOfMorphismsIntoDirectProduct
-      7.6-158 AddKernelEmbedding
-      7.6-159 AddKernelEmbeddingWithGivenKernelObject
-      7.6-160 AddKernelLift
-      7.6-161 AddKernelLiftWithGivenKernelObject
-      7.6-162 AddKernelObject
-      7.6-163 AddKernelObjectFunctorial
-      7.6-164 AddKernelObjectFunctorialWithGivenKernelObjects
-      7.6-165 AddLift
-      7.6-166 AddLiftAlongMonomorphism
-      7.6-167 AddLinearCombinationOfMorphisms
-      7.6-168 AddMereExistenceOfSolutionOfLinearSystemInAbCategory
-      7.6-169 AddMereExistenceOfUniqueSolutionOfHomogeneousLinearSystemInAbCategory
-      7.6-170 AddMereExistenceOfUniqueSolutionOfLinearSystemInAbCategory
-      7.6-171 AddMonomorphismIntoInjectiveEnvelopeObject
-      7.6-172 AddMonomorphismIntoInjectiveEnvelopeObjectWithGivenInjectiveEnvelopeObject
-      7.6-173 AddMonomorphismIntoSomeInjectiveObject
-      7.6-174 AddMonomorphismIntoSomeInjectiveObjectWithGivenSomeInjectiveObject
-      7.6-175 AddMorphismBetweenDirectSums
-      7.6-176 AddMorphismBetweenDirectSumsWithGivenDirectSums
-      7.6-177 AddMorphismConstructor
-      7.6-178 AddMorphismDatum
-      7.6-179 AddMorphismFromCoimageToImage
-      7.6-180 AddMorphismFromCoimageToImageWithGivenObjects
-      7.6-181 AddMorphismFromEqualizerToSink
-      7.6-182 AddMorphismFromEqualizerToSinkWithGivenEqualizer
-      7.6-183 AddMorphismFromFiberProductToSink
-      7.6-184 AddMorphismFromFiberProductToSinkWithGivenFiberProduct
-      7.6-185 AddMorphismFromKernelObjectToSink
-      7.6-186 AddMorphismFromKernelObjectToSinkWithGivenKernelObject
-      7.6-187 AddMorphismFromSourceToCoequalizer
-      7.6-188 AddMorphismFromSourceToCoequalizerWithGivenCoequalizer
-      7.6-189 AddMorphismFromSourceToCokernelObject
-      7.6-190 AddMorphismFromSourceToCokernelObjectWithGivenCokernelObject
-      7.6-191 AddMorphismFromSourceToPushout
-      7.6-192 AddMorphismFromSourceToPushoutWithGivenPushout
-      7.6-193 AddMorphismsOfExternalHom
-      7.6-194 AddMultiplyWithElementOfCommutativeSemiringForMorphisms
-      7.6-195 AddObjectConstructor
-      7.6-196 AddObjectDatum
-      7.6-197 AddPostCompose
-      7.6-198 AddPostComposeList
-      7.6-199 AddPostInverseForMorphisms
-      7.6-200 AddPreCompose
-      7.6-201 AddPreComposeList
-      7.6-202 AddPreInverseForMorphisms
-      7.6-203 AddProjectionInFactorOfDirectProduct
-      7.6-204 AddProjectionInFactorOfDirectProductWithGivenDirectProduct
-      7.6-205 AddProjectionInFactorOfDirectSum
-      7.6-206 AddProjectionInFactorOfDirectSumWithGivenDirectSum
-      7.6-207 AddProjectionInFactorOfFiberProduct
-      7.6-208 AddProjectionInFactorOfFiberProductWithGivenFiberProduct
-      7.6-209 AddProjectionOntoCoequalizer
-      7.6-210 AddProjectionOntoCoequalizerOfIdentityAndAutomorphisms
-      7.6-211 AddProjectionOntoCoequalizerOfIdentityAndAutomorphismsWithGivenCoequalizer
-      7.6-212 AddProjectionOntoCoequalizerWithGivenCoequalizer
-      7.6-213 AddProjectiveCoverObject
-      7.6-214 AddProjectiveDimension
-      7.6-215 AddProjectiveLift
-      7.6-216 AddPushout
-      7.6-217 AddPushoutFunctorial
-      7.6-218 AddPushoutFunctorialWithGivenPushouts
-      7.6-219 AddRandomMorphismByInteger
-      7.6-220 AddRandomMorphismByList
-      7.6-221 AddRandomMorphismWithFixedRangeByInteger
-      7.6-222 AddRandomMorphismWithFixedRangeByList
-      7.6-223 AddRandomMorphismWithFixedSourceAndRangeByInteger
-      7.6-224 AddRandomMorphismWithFixedSourceAndRangeByList
-      7.6-225 AddRandomMorphismWithFixedSourceByInteger
-      7.6-226 AddRandomMorphismWithFixedSourceByList
-      7.6-227 AddRandomObjectByInteger
-      7.6-228 AddRandomObjectByList
-      7.6-229 AddSetOfDefiningLinearRelationsOfLinearCategory
-      7.6-230 AddSetOfDefiningRelationsOfCategory
-      7.6-231 AddSetOfGeneratingMorphismsOfCategory
-      7.6-232 AddSetOfMorphismsOfFiniteCategory
-      7.6-233 AddSetOfObjectsOfCategory
-      7.6-234 AddSimplifyEndo
-      7.6-235 AddSimplifyEndo_IsoFromInputObject
-      7.6-236 AddSimplifyEndo_IsoToInputObject
-      7.6-237 AddSimplifyMorphism
-      7.6-238 AddSimplifyObject
-      7.6-239 AddSimplifyObject_IsoFromInputObject
-      7.6-240 AddSimplifyObject_IsoToInputObject
-      7.6-241 AddSimplifyRange
-      7.6-242 AddSimplifyRange_IsoFromInputObject
-      7.6-243 AddSimplifyRange_IsoToInputObject
-      7.6-244 AddSimplifySource
-      7.6-245 AddSimplifySourceAndRange
-      7.6-246 AddSimplifySourceAndRange_IsoFromInputRange
-      7.6-247 AddSimplifySourceAndRange_IsoFromInputSource
-      7.6-248 AddSimplifySourceAndRange_IsoToInputRange
-      7.6-249 AddSimplifySourceAndRange_IsoToInputSource
-      7.6-250 AddSimplifySource_IsoFromInputObject
-      7.6-251 AddSimplifySource_IsoToInputObject
-      7.6-252 AddSolveLinearSystemInAbCategory
-      7.6-253 AddSomeInjectiveObject
-      7.6-254 AddSomeIsomorphismBetweenObjects
-      7.6-255 AddSomeProjectiveObject
-      7.6-256 AddSomeReductionBySplitEpiSummand
-      7.6-257 AddSomeReductionBySplitEpiSummand_MorphismFromInputRange
-      7.6-258 AddSomeReductionBySplitEpiSummand_MorphismToInputRange
-      7.6-259 AddSubtractionForMorphisms
-      7.6-260 AddSumOfMorphisms
-      7.6-261 AddTerminalObject
-      7.6-262 AddTerminalObjectFunctorial
-      7.6-263 AddTerminalObjectFunctorialWithGivenTerminalObjects
-      7.6-264 AddUniversalMorphismFromCoequalizer
-      7.6-265 AddUniversalMorphismFromCoequalizerOfIdentityAndAutomorphisms
-      7.6-266 AddUniversalMorphismFromCoequalizerOfIdentityAndAutomorphismsWithGivenCoequalizer
-      7.6-267 AddUniversalMorphismFromCoequalizerWithGivenCoequalizer
-      7.6-268 AddUniversalMorphismFromCoproduct
-      7.6-269 AddUniversalMorphismFromCoproductWithGivenCoproduct
-      7.6-270 AddUniversalMorphismFromDirectSum
-      7.6-271 AddUniversalMorphismFromDirectSumWithGivenDirectSum
-      7.6-272 AddUniversalMorphismFromImage
-      7.6-273 AddUniversalMorphismFromImageWithGivenImageObject
-      7.6-274 AddUniversalMorphismFromInitialObject
-      7.6-275 AddUniversalMorphismFromInitialObjectWithGivenInitialObject
-      7.6-276 AddUniversalMorphismFromPushout
-      7.6-277 AddUniversalMorphismFromPushoutWithGivenPushout
-      7.6-278 AddUniversalMorphismFromZeroObject
-      7.6-279 AddUniversalMorphismFromZeroObjectWithGivenZeroObject
-      7.6-280 AddUniversalMorphismIntoCoimage
-      7.6-281 AddUniversalMorphismIntoCoimageWithGivenCoimageObject
-      7.6-282 AddUniversalMorphismIntoDirectProduct
-      7.6-283 AddUniversalMorphismIntoDirectProductWithGivenDirectProduct
-      7.6-284 AddUniversalMorphismIntoDirectSum
-      7.6-285 AddUniversalMorphismIntoDirectSumWithGivenDirectSum
-      7.6-286 AddUniversalMorphismIntoEqualizer
-      7.6-287 AddUniversalMorphismIntoEqualizerWithGivenEqualizer
-      7.6-288 AddUniversalMorphismIntoFiberProduct
-      7.6-289 AddUniversalMorphismIntoFiberProductWithGivenFiberProduct
-      7.6-290 AddUniversalMorphismIntoTerminalObject
-      7.6-291 AddUniversalMorphismIntoTerminalObjectWithGivenTerminalObject
-      7.6-292 AddUniversalMorphismIntoZeroObject
-      7.6-293 AddUniversalMorphismIntoZeroObjectWithGivenZeroObject
-      7.6-294 AddVerticalPostCompose
-      7.6-295 AddVerticalPreCompose
-      7.6-296 AddZeroMorphism
-      7.6-297 AddZeroObject
-      7.6-298 AddZeroObjectFunctorial
-      7.6-299 AddZeroObjectFunctorialWithGivenZeroObjects
+      7.6-126 AddIsWeakInitial
+      7.6-127 AddIsWeakTerminal
+      7.6-128 AddIsWellDefinedForMorphisms
+      7.6-129 AddIsWellDefinedForMorphismsWithGivenSourceAndRange
+      7.6-130 AddIsWellDefinedForObjects
+      7.6-131 AddIsWellDefinedForTwoCells
+      7.6-132 AddIsZeroForMorphisms
+      7.6-133 AddIsZeroForObjects
+      7.6-134 AddIsomorphismFromCoequalizerOfCoproductDiagramToPushout
+      7.6-135 AddIsomorphismFromCoequalizerOfIdentityAndAutomorphismsToCoequalizer
+      7.6-136 AddIsomorphismFromCoequalizerToCoequalizerOfIdentityAndAutomorphisms
+      7.6-137 AddIsomorphismFromCoequalizerToCokernelOfJointPairwiseDifferencesOfMorphismsFromCoproduct
+      7.6-138 AddIsomorphismFromCoimageToCokernelOfKernel
+      7.6-139 AddIsomorphismFromCokernelOfJointPairwiseDifferencesOfMorphismsFromCoproductToCoequalizer
+      7.6-140 AddIsomorphismFromCokernelOfKernelToCoimage
+      7.6-141 AddIsomorphismFromCoproductToDirectSum
+      7.6-142 AddIsomorphismFromDirectProductToDirectSum
+      7.6-143 AddIsomorphismFromDirectSumToCoproduct
+      7.6-144 AddIsomorphismFromDirectSumToDirectProduct
+      7.6-145 AddIsomorphismFromEqualizerOfDirectProductDiagramToFiberProduct
+      7.6-146 AddIsomorphismFromEqualizerToKernelOfJointPairwiseDifferencesOfMorphismsIntoDirectProduct
+      7.6-147 AddIsomorphismFromFiberProductToEqualizerOfDirectProductDiagram
+      7.6-148 AddIsomorphismFromHomologyObjectToItsConstructionAsAnImageObject
+      7.6-149 AddIsomorphismFromImageObjectToKernelOfCokernel
+      7.6-150 AddIsomorphismFromInitialObjectToZeroObject
+      7.6-151 AddIsomorphismFromItsConstructionAsAnImageObjectToHomologyObject
+      7.6-152 AddIsomorphismFromKernelOfCokernelToImageObject
+      7.6-153 AddIsomorphismFromKernelOfJointPairwiseDifferencesOfMorphismsIntoDirectProductToEqualizer
+      7.6-154 AddIsomorphismFromPushoutToCoequalizerOfCoproductDiagram
+      7.6-155 AddIsomorphismFromTerminalObjectToZeroObject
+      7.6-156 AddIsomorphismFromZeroObjectToInitialObject
+      7.6-157 AddIsomorphismFromZeroObjectToTerminalObject
+      7.6-158 AddJointPairwiseDifferencesOfMorphismsFromCoproduct
+      7.6-159 AddJointPairwiseDifferencesOfMorphismsIntoDirectProduct
+      7.6-160 AddKernelEmbedding
+      7.6-161 AddKernelEmbeddingWithGivenKernelObject
+      7.6-162 AddKernelLift
+      7.6-163 AddKernelLiftWithGivenKernelObject
+      7.6-164 AddKernelObject
+      7.6-165 AddKernelObjectFunctorial
+      7.6-166 AddKernelObjectFunctorialWithGivenKernelObjects
+      7.6-167 AddLift
+      7.6-168 AddLiftAlongMonomorphism
+      7.6-169 AddLinearCombinationOfMorphisms
+      7.6-170 AddMereExistenceOfSolutionOfLinearSystemInAbCategory
+      7.6-171 AddMereExistenceOfUniqueSolutionOfHomogeneousLinearSystemInAbCategory
+      7.6-172 AddMereExistenceOfUniqueSolutionOfLinearSystemInAbCategory
+      7.6-173 AddMonomorphismIntoInjectiveEnvelopeObject
+      7.6-174 AddMonomorphismIntoInjectiveEnvelopeObjectWithGivenInjectiveEnvelopeObject
+      7.6-175 AddMonomorphismIntoSomeInjectiveObject
+      7.6-176 AddMonomorphismIntoSomeInjectiveObjectWithGivenSomeInjectiveObject
+      7.6-177 AddMorphismBetweenDirectSums
+      7.6-178 AddMorphismBetweenDirectSumsWithGivenDirectSums
+      7.6-179 AddMorphismConstructor
+      7.6-180 AddMorphismDatum
+      7.6-181 AddMorphismFromCoimageToImage
+      7.6-182 AddMorphismFromCoimageToImageWithGivenObjects
+      7.6-183 AddMorphismFromEqualizerToSink
+      7.6-184 AddMorphismFromEqualizerToSinkWithGivenEqualizer
+      7.6-185 AddMorphismFromFiberProductToSink
+      7.6-186 AddMorphismFromFiberProductToSinkWithGivenFiberProduct
+      7.6-187 AddMorphismFromKernelObjectToSink
+      7.6-188 AddMorphismFromKernelObjectToSinkWithGivenKernelObject
+      7.6-189 AddMorphismFromSourceToCoequalizer
+      7.6-190 AddMorphismFromSourceToCoequalizerWithGivenCoequalizer
+      7.6-191 AddMorphismFromSourceToCokernelObject
+      7.6-192 AddMorphismFromSourceToCokernelObjectWithGivenCokernelObject
+      7.6-193 AddMorphismFromSourceToPushout
+      7.6-194 AddMorphismFromSourceToPushoutWithGivenPushout
+      7.6-195 AddMorphismsOfExternalHom
+      7.6-196 AddMultiplyWithElementOfCommutativeSemiringForMorphisms
+      7.6-197 AddObjectConstructor
+      7.6-198 AddObjectDatum
+      7.6-199 AddPostCompose
+      7.6-200 AddPostComposeList
+      7.6-201 AddPostInverseForMorphisms
+      7.6-202 AddPreCompose
+      7.6-203 AddPreComposeList
+      7.6-204 AddPreInverseForMorphisms
+      7.6-205 AddProjectionInFactorOfDirectProduct
+      7.6-206 AddProjectionInFactorOfDirectProductWithGivenDirectProduct
+      7.6-207 AddProjectionInFactorOfDirectSum
+      7.6-208 AddProjectionInFactorOfDirectSumWithGivenDirectSum
+      7.6-209 AddProjectionInFactorOfFiberProduct
+      7.6-210 AddProjectionInFactorOfFiberProductWithGivenFiberProduct
+      7.6-211 AddProjectionOntoCoequalizer
+      7.6-212 AddProjectionOntoCoequalizerOfIdentityAndAutomorphisms
+      7.6-213 AddProjectionOntoCoequalizerOfIdentityAndAutomorphismsWithGivenCoequalizer
+      7.6-214 AddProjectionOntoCoequalizerWithGivenCoequalizer
+      7.6-215 AddProjectiveCoverObject
+      7.6-216 AddProjectiveDimension
+      7.6-217 AddProjectiveLift
+      7.6-218 AddPushout
+      7.6-219 AddPushoutFunctorial
+      7.6-220 AddPushoutFunctorialWithGivenPushouts
+      7.6-221 AddRandomMorphismByInteger
+      7.6-222 AddRandomMorphismByList
+      7.6-223 AddRandomMorphismWithFixedRangeByInteger
+      7.6-224 AddRandomMorphismWithFixedRangeByList
+      7.6-225 AddRandomMorphismWithFixedSourceAndRangeByInteger
+      7.6-226 AddRandomMorphismWithFixedSourceAndRangeByList
+      7.6-227 AddRandomMorphismWithFixedSourceByInteger
+      7.6-228 AddRandomMorphismWithFixedSourceByList
+      7.6-229 AddRandomObjectByInteger
+      7.6-230 AddRandomObjectByList
+      7.6-231 AddSetOfDefiningLinearRelationsOfLinearCategory
+      7.6-232 AddSetOfDefiningRelationsOfCategory
+      7.6-233 AddSetOfGeneratingMorphismsOfCategory
+      7.6-234 AddSetOfMorphismsOfFiniteCategory
+      7.6-235 AddSetOfObjectsOfCategory
+      7.6-236 AddSimplifyEndo
+      7.6-237 AddSimplifyEndo_IsoFromInputObject
+      7.6-238 AddSimplifyEndo_IsoToInputObject
+      7.6-239 AddSimplifyMorphism
+      7.6-240 AddSimplifyObject
+      7.6-241 AddSimplifyObject_IsoFromInputObject
+      7.6-242 AddSimplifyObject_IsoToInputObject
+      7.6-243 AddSimplifyRange
+      7.6-244 AddSimplifyRange_IsoFromInputObject
+      7.6-245 AddSimplifyRange_IsoToInputObject
+      7.6-246 AddSimplifySource
+      7.6-247 AddSimplifySourceAndRange
+      7.6-248 AddSimplifySourceAndRange_IsoFromInputRange
+      7.6-249 AddSimplifySourceAndRange_IsoFromInputSource
+      7.6-250 AddSimplifySourceAndRange_IsoToInputRange
+      7.6-251 AddSimplifySourceAndRange_IsoToInputSource
+      7.6-252 AddSimplifySource_IsoFromInputObject
+      7.6-253 AddSimplifySource_IsoToInputObject
+      7.6-254 AddSolveLinearSystemInAbCategory
+      7.6-255 AddSomeInjectiveObject
+      7.6-256 AddSomeIsomorphismBetweenObjects
+      7.6-257 AddSomeProjectiveObject
+      7.6-258 AddSomeReductionBySplitEpiSummand
+      7.6-259 AddSomeReductionBySplitEpiSummand_MorphismFromInputRange
+      7.6-260 AddSomeReductionBySplitEpiSummand_MorphismToInputRange
+      7.6-261 AddSubtractionForMorphisms
+      7.6-262 AddSumOfMorphisms
+      7.6-263 AddTerminalObject
+      7.6-264 AddTerminalObjectFunctorial
+      7.6-265 AddTerminalObjectFunctorialWithGivenTerminalObjects
+      7.6-266 AddUniversalMorphismFromCoequalizer
+      7.6-267 AddUniversalMorphismFromCoequalizerOfIdentityAndAutomorphisms
+      7.6-268 AddUniversalMorphismFromCoequalizerOfIdentityAndAutomorphismsWithGivenCoequalizer
+      7.6-269 AddUniversalMorphismFromCoequalizerWithGivenCoequalizer
+      7.6-270 AddUniversalMorphismFromCoproduct
+      7.6-271 AddUniversalMorphismFromCoproductWithGivenCoproduct
+      7.6-272 AddUniversalMorphismFromDirectSum
+      7.6-273 AddUniversalMorphismFromDirectSumWithGivenDirectSum
+      7.6-274 AddUniversalMorphismFromImage
+      7.6-275 AddUniversalMorphismFromImageWithGivenImageObject
+      7.6-276 AddUniversalMorphismFromInitialObject
+      7.6-277 AddUniversalMorphismFromInitialObjectWithGivenInitialObject
+      7.6-278 AddUniversalMorphismFromPushout
+      7.6-279 AddUniversalMorphismFromPushoutWithGivenPushout
+      7.6-280 AddUniversalMorphismFromZeroObject
+      7.6-281 AddUniversalMorphismFromZeroObjectWithGivenZeroObject
+      7.6-282 AddUniversalMorphismIntoCoimage
+      7.6-283 AddUniversalMorphismIntoCoimageWithGivenCoimageObject
+      7.6-284 AddUniversalMorphismIntoDirectProduct
+      7.6-285 AddUniversalMorphismIntoDirectProductWithGivenDirectProduct
+      7.6-286 AddUniversalMorphismIntoDirectSum
+      7.6-287 AddUniversalMorphismIntoDirectSumWithGivenDirectSum
+      7.6-288 AddUniversalMorphismIntoEqualizer
+      7.6-289 AddUniversalMorphismIntoEqualizerWithGivenEqualizer
+      7.6-290 AddUniversalMorphismIntoFiberProduct
+      7.6-291 AddUniversalMorphismIntoFiberProductWithGivenFiberProduct
+      7.6-292 AddUniversalMorphismIntoTerminalObject
+      7.6-293 AddUniversalMorphismIntoTerminalObjectWithGivenTerminalObject
+      7.6-294 AddUniversalMorphismIntoZeroObject
+      7.6-295 AddUniversalMorphismIntoZeroObjectWithGivenZeroObject
+      7.6-296 AddVerticalPostCompose
+      7.6-297 AddVerticalPreCompose
+      7.6-298 AddZeroMorphism
+      7.6-299 AddZeroObject
+      7.6-300 AddZeroObjectFunctorial
+      7.6-301 AddZeroObjectFunctorialWithGivenZeroObjects
   8 [33X[0;0YManaging Derived Methods[133X
     8.1 [33X[0;0YInfo Class[133X
       8.1-1 DerivationInfo
@@ -1040,6 +1046,7 @@
       9.2-55 FirstWithKeys
       9.2-56 LastWithKeys
       9.2-57 CreateGapObjectWithAttributes
+      9.2-58 INSTALL_DOT_METHOD
   10 [33X[0;0YLimits and Colimits[133X
     10.1 [33X[0;0YSpecification of Limits and Colimits[133X
     10.2 [33X[0;0YEnhancing Limit Specifications[133X

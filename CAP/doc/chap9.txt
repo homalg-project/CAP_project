@@ -583,3 +583,10 @@
   [33X[0;0YShorthand  for  [10XObjectifyWithAttributes(  rec( ), type, [attribute1, value1,
   ...] )[110X.[133X
   
+  [1X9.2-58 INSTALL_DOT_METHOD[101X
+  
+  [33X[1;0Y[29X[2XINSTALL_DOT_METHOD[102X( [3Xgap_filter[103X ) [32X function[133X
+  
+  [33X[0;0YWhen  applied  on a filter [3Xgap_filter[103X, then for any instance [10XC[110X of [3Xgap_filter[103X
+  [10XC.string[110X falls back to [10X"string" / C[110X.[133X
+  

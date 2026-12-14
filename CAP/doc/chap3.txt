@@ -1286,6 +1286,26 @@
   a  [23Xk[123X-linear  category [23XC[123X. The output is a list of coefficients of [23X\alpha[123X with
   respect to the list [10XBasisOfExternalHom[110X([3Xa[103X,[3Xb[103X).[133X
   
+  [1X3.20-28 SET_RANGE_CATEGORY_Of_HOMOMORPHISM_STRUCTURE[101X
+  
+  [33X[1;0Y[29X[2XSET_RANGE_CATEGORY_Of_HOMOMORPHISM_STRUCTURE[102X( [3XC[103X, [3XH[103X ) [32X operation[133X
+  
+  [33X[0;0YThe  input are two categories [3XC[103X and [3XH[103X. There is not output but the following
+  side effects are applied to [3XC[103X:[133X
+  
+  [30X    [33X[0;6Y[10XSetRangeCategoryOfHomomorphismStructure[110X( [3XC[103X, [3XH[103X )[133X
+  
+  [30X    [33X[0;6Y[10XSetIsEquippedWithHomomorphismStructure[110X( [3XC[103X, [10Xtrue[110X )[133X
+  
+  [33X[0;0YFurthermore, if [10XIsCategoryWithDecidableLifts[110X( [3XH[103X ) then[133X
+  
+  [30X    [33X[0;6Y[10XSetIsCategoryWithDecidableLifts[110X( [3XC[103X, [10Xtrue[110X )[133X
+  
+  [30X    [33X[0;6Y[10XSetIsCategoryWithDecidableColifts[110X( [3XC[103X, [10Xtrue[110X )[133X
+  
+  [33X[0;0YAn  error  is raised if [10XRangeCategoryOfHomomorphismStructure[110X( [3XC[103X ) is already
+  set.[133X
+  
   
   [1X3.21 [33X[0;0YSimplified Morphisms[133X[101X
   

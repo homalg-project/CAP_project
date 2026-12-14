@@ -91,6 +91,7 @@
 <span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap9_mj.html#X7914B5437CBEB3EC">9.2-55 FirstWithKeys</a></span>
 <span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap9_mj.html#X849D015F79B08FCC">9.2-56 LastWithKeys</a></span>
 <span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap9_mj.html#X81386B5D7CE25406">9.2-57 CreateGapObjectWithAttributes</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap9_mj.html#X7A71FE36863F998F">9.2-58 INSTALL_DOT_METHOD</a></span>
 </div></div>
 </div>
 
@@ -607,6 +608,13 @@
 
 <div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; CreateGapObjectWithAttributes</code>( <var class="Arg">type</var>[, <var class="Arg">attribute1</var>, <var class="Arg">value1</var>, <var class="Arg">...</var>] )</td><td class="tdright">(&nbsp;function&nbsp;)</td></tr></table></div>
 <p>Shorthand for <code class="code">ObjectifyWithAttributes( rec( ), type, [attribute1, value1, ...] )</code>.</p>
+
+<p><a id="X7A71FE36863F998F" name="X7A71FE36863F998F"></a></p>
+
+<h5>9.2-58 INSTALL_DOT_METHOD</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; INSTALL_DOT_METHOD</code>( <var class="Arg">gap_filter</var> )</td><td class="tdright">(&nbsp;function&nbsp;)</td></tr></table></div>
+<p>When applied on a filter <var class="Arg">gap_filter</var>, then for any instance <code class="code">C</code> of <var class="Arg">gap_filter</var> <code class="code">C.string</code> falls back to <code class="code">"string" / C</code>.</p>
 
 
 <div class="chlinkprevnextbot">&nbsp;<a href="chap0_mj.html">[Top of Book]</a>&nbsp;  <a href="chap0_mj.html#contents">[Contents]</a>&nbsp;  &nbsp;<a href="chap8_mj.html">[Previous Chapter]</a>&nbsp;  &nbsp;<a href="chap10_mj.html">[Next Chapter]</a>&nbsp;  </div>

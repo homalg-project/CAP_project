@@ -49,10 +49,12 @@
 <span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2.html#X854468CF79122D57">2.4-1 IsBijectiveObject</a></span>
 <span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2.html#X849A94147D3446BE">2.4-2 IsProjective</a></span>
 <span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2.html#X8788D5A27EC1F994">2.4-3 IsInjective</a></span>
-<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2.html#X7D3542EE7A8448A7">2.4-4 IsTerminal</a></span>
-<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2.html#X83F6095A80DCCDC3">2.4-5 IsInitial</a></span>
-<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2.html#X856FA5E084753312">2.4-6 IsZeroForObjects</a></span>
-<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2.html#X824765AD78E027CC">2.4-7 IsZero</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2.html#X7F7BBC8C79995A93">2.4-4 IsWeakTerminal</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2.html#X8642512586735F67">2.4-5 IsWeakInitial</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2.html#X7D3542EE7A8448A7">2.4-6 IsTerminal</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2.html#X83F6095A80DCCDC3">2.4-7 IsInitial</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2.html#X856FA5E084753312">2.4-8 IsZeroForObjects</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2.html#X824765AD78E027CC">2.4-9 IsZero</a></span>
 </div></div>
 <div class="ContSect"><span class="tocline"><span class="nocss">&nbsp;</span><a href="chap2.html#X8332653E7EA2EB72">2.5 <span class="Heading">Random Objects</span></a>
 </span>
@@ -254,9 +256,27 @@
 
 <p>The argument is an object <span class="Math">a</span>. The output is <code class="code">true</code> if <span class="Math">a</span> is an injective object, otherwise the output is <code class="code">false</code>.</p>
 
+<p><a id="X7F7BBC8C79995A93" name="X7F7BBC8C79995A93"></a></p>
+
+<h5>2.4-4 IsWeakTerminal</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; IsWeakTerminal</code>( <var class="Arg">a</var> )</td><td class="tdright">(&nbsp;property&nbsp;)</td></tr></table></div>
+<p>Returns: a boolean</p>
+
+<p>The argument is an object <span class="Math">a</span> of a category <span class="Math">\mathbf{C}</span>. The output is <code class="code">true</code> if <span class="Math">a</span> is weak terminal <span class="Math">\mathbf{C}</span>, otherwise the output is <code class="code">false</code>.</p>
+
+<p><a id="X8642512586735F67" name="X8642512586735F67"></a></p>
+
+<h5>2.4-5 IsWeakInitial</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; IsWeakInitial</code>( <var class="Arg">a</var> )</td><td class="tdright">(&nbsp;property&nbsp;)</td></tr></table></div>
+<p>Returns: a boolean</p>
+
+<p>The argument is an object <span class="Math">a</span> of a category <span class="Math">\mathbf{C}</span>. The output is <code class="code">true</code> if <span class="Math">a</span> is weak initial in <span class="Math">\mathbf{C}</span>, otherwise the output is <code class="code">false</code>.</p>
+
 <p><a id="X7D3542EE7A8448A7" name="X7D3542EE7A8448A7"></a></p>
 
-<h5>2.4-4 IsTerminal</h5>
+<h5>2.4-6 IsTerminal</h5>
 
 <div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; IsTerminal</code>( <var class="Arg">a</var> )</td><td class="tdright">(&nbsp;property&nbsp;)</td></tr></table></div>
 <p>Returns: a boolean</p>
@@ -265,7 +285,7 @@
 
 <p><a id="X83F6095A80DCCDC3" name="X83F6095A80DCCDC3"></a></p>
 
-<h5>2.4-5 IsInitial</h5>
+<h5>2.4-7 IsInitial</h5>
 
 <div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; IsInitial</code>( <var class="Arg">a</var> )</td><td class="tdright">(&nbsp;property&nbsp;)</td></tr></table></div>
 <p>Returns: a boolean</p>
@@ -274,7 +294,7 @@
 
 <p><a id="X856FA5E084753312" name="X856FA5E084753312"></a></p>
 
-<h5>2.4-6 IsZeroForObjects</h5>
+<h5>2.4-8 IsZeroForObjects</h5>
 
 <div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; IsZeroForObjects</code>( <var class="Arg">a</var> )</td><td class="tdright">(&nbsp;property&nbsp;)</td></tr></table></div>
 <p>Returns: a boolean</p>
@@ -283,7 +303,7 @@
 
 <p><a id="X824765AD78E027CC" name="X824765AD78E027CC"></a></p>
 
-<h5>2.4-7 IsZero</h5>
+<h5>2.4-9 IsZero</h5>
 
 <div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; IsZero</code>( <var class="Arg">a</var> )</td><td class="tdright">(&nbsp;property&nbsp;)</td></tr></table></div>
 <p>Returns: a boolean</p>
