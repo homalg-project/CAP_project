@@ -2,7 +2,7 @@ codecov:
   disable_default_path_fixes: true
   require_ci_to_pass: false
 comment:
-  after_n_builds: 20
+  after_n_builds: 21
 flags:
   CAP:
     paths:
@@ -61,6 +61,9 @@ flags:
   MonoidalCategories:
     paths:
       - "MonoidalCategories/"
+  Toposes:
+    paths:
+      - "Toposes/"
   ToricSheaves:
     paths:
       - "ToricSheaves/"
