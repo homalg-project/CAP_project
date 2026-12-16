@@ -65,6 +65,7 @@ for pkg in \
   ModulePresentationsForCAP \
   ModulesOverLocalRingsForCAP \
   MonoidalCategories \
+  Toposes \
   ToricSheaves \
 ; do
   while ! ./codecov -v upload-coverage -s ../ -F "$pkg" "${TOKEN_ARGS[@]}" "${EXTRA_ARGS[@]}"; do

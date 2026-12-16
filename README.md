@@ -40,6 +40,7 @@ Please take a look at our [manual](https://github.com/homalg-project/CAP_project
 | [ModulePresentationsForCAP](ModulePresentationsForCAP#readme) | Category R-pres for CAP | [![HTML stable documentation][html-ModulePresentationsForCAP-img]][html-ModulePresentationsForCAP-url] [![PDF stable documentation][pdf-ModulePresentationsForCAP-img]][pdf-ModulePresentationsForCAP-url] |
 | [ModulesOverLocalRingsForCAP](ModulesOverLocalRingsForCAP#readme) | Category of modules over a local ring modeled by Serre quotients for CAP | [![HTML stable documentation][html-ModulesOverLocalRingsForCAP-img]][html-ModulesOverLocalRingsForCAP-url] [![PDF stable documentation][pdf-ModulesOverLocalRingsForCAP-img]][pdf-ModulesOverLocalRingsForCAP-url] |
 | [MonoidalCategories](MonoidalCategories#readme) | Monoidal and monoidal (co)closed categories | [![HTML stable documentation][html-MonoidalCategories-img]][html-MonoidalCategories-url] [![PDF stable documentation][pdf-MonoidalCategories-img]][pdf-MonoidalCategories-url] |
+| [Toposes](Toposes#readme) | Elementary toposes | [![HTML stable documentation][html-Toposes-img]][html-Toposes-url] [![PDF stable documentation][pdf-Toposes-img]][pdf-Toposes-url] |
 | [ToricSheaves](ToricSheaves#readme) | Toric sheaves as Serre quotients | [![HTML stable documentation][html-ToricSheaves-img]][html-ToricSheaves-url] [![PDF stable documentation][pdf-ToricSheaves-img]][pdf-ToricSheaves-url] |
 
 [html-CAP-img]: https://img.shields.io/badge/🔗%20HTML-stable-blue.svg
@@ -173,6 +174,13 @@ Please take a look at our [manual](https://github.com/homalg-project/CAP_project
 
 [pdf-MonoidalCategories-img]: https://img.shields.io/badge/🔗%20PDF-stable-blue.svg
 [pdf-MonoidalCategories-url]: https://homalg-project.github.io/CAP_project/MonoidalCategories/download_pdf.html
+
+
+[html-Toposes-img]: https://img.shields.io/badge/🔗%20HTML-stable-blue.svg
+[html-Toposes-url]: https://homalg-project.github.io/CAP_project/Toposes/doc/chap0_mj.html
+
+[pdf-Toposes-img]: https://img.shields.io/badge/🔗%20PDF-stable-blue.svg
+[pdf-Toposes-url]: https://homalg-project.github.io/CAP_project/Toposes/download_pdf.html
 
 
 [html-ToricSheaves-img]: https://img.shields.io/badge/🔗%20HTML-stable-blue.svg

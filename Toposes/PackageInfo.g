@@ -10,7 +10,7 @@ SetPackageInfo( rec(
 
 PackageName := "Toposes",
 Subtitle := "Elementary toposes",
-Version := "2026.12-02",
+Version := "2026.12-03",
 Date := ~.Version{[ 1 .. 10 ]},
 Date := (function ( ) if IsBound( GAPInfo.SystemEnvironment.GAP_PKG_RELEASE_DATE ) then return GAPInfo.SystemEnvironment.GAP_PKG_RELEASE_DATE; else return Concatenation( ~.Version{[ 1 .. 4 ]}, "-", ~.Version{[ 6, 7 ]}, "-01" ); fi; end)( ),
 License := "GPL-2.0-or-later",
@@ -77,13 +77,13 @@ Persons := [
 # BEGIN URLS
 SourceRepository := rec(
     Type := "git",
-    URL := "https://github.com/homalg-project/CategoricalTowers",
+    URL := "https://github.com/homalg-project/CAP_project",
 ),
 IssueTrackerURL := Concatenation( ~.SourceRepository.URL, "/issues" ),
 PackageWWWHome  := "https://homalg-project.github.io/pkg/Toposes",
-PackageInfoURL  := "https://homalg-project.github.io/CategoricalTowers/Toposes/PackageInfo.g",
-README_URL      := "https://homalg-project.github.io/CategoricalTowers/Toposes/README.md",
-ArchiveURL      := Concatenation( "https://github.com/homalg-project/CategoricalTowers/releases/download/Toposes-", ~.Version, "/Toposes-", ~.Version ),
+PackageInfoURL  := "https://homalg-project.github.io/CAP_project/Toposes/PackageInfo.g",
+README_URL      := "https://homalg-project.github.io/CAP_project/Toposes/README.md",
+ArchiveURL      := Concatenation( "https://github.com/homalg-project/CAP_project/releases/download/Toposes-", ~.Version, "/Toposes-", ~.Version ),
 # END URLS
 
 ArchiveFormats := ".tar.gz .zip",
