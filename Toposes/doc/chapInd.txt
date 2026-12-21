@@ -1,0 +1,274 @@
+  
+  
+  [1XIndex[101X
+  
+  [2XAddCartesianSquareOfSubobjectClassifier[102X, for IsCapCategory, IsFunction 1.10-1 
+      for IsCapCategory, IsFunction, IsInt 1.10-1 
+  [2XAddClassifyingMorphismOfSubobject[102X, for IsCapCategory, IsFunction 1.10-2 
+      for IsCapCategory, IsFunction, IsInt 1.10-2 
+  [2XAddClassifyingMorphismOfSubobjectWithGivenSubobjectClassifier[102X, for IsCapCategory, IsFunction 1.10-3 
+      for IsCapCategory, IsFunction, IsInt 1.10-3 
+  [2XAddCoproductComplement[102X, for IsCapCategory, IsFunction 1.10-4 
+      for IsCapCategory, IsFunction, IsInt 1.10-4 
+  [2XAddDirectProductComplement[102X, for IsCapCategory, IsFunction 1.10-5 
+      for IsCapCategory, IsFunction, IsInt 1.10-5 
+  [2XAddEmbeddingOfIntersectionSubobject[102X, for IsCapCategory, IsFunction 1.10-6 
+      for IsCapCategory, IsFunction, IsInt 1.10-6 
+  [2XAddEmbeddingOfIntersectionSubobjectWithGivenIntersection[102X, for IsCapCategory, IsFunction 1.10-7 
+      for IsCapCategory, IsFunction, IsInt 1.10-7 
+  [2XAddEmbeddingOfPseudoComplementSubobject[102X, for IsCapCategory, IsFunction 1.10-8 
+      for IsCapCategory, IsFunction, IsInt 1.10-8 
+  [2XAddEmbeddingOfPseudoComplementSubobjectWithGivenPseudoComplement[102X, for IsCapCategory, IsFunction 1.10-9 
+      for IsCapCategory, IsFunction, IsInt 1.10-9 
+  [2XAddEmbeddingOfRelativePseudoComplementSubobject[102X, for IsCapCategory, IsFunction 1.10-10 
+      for IsCapCategory, IsFunction, IsInt 1.10-10 
+  [2XAddEmbeddingOfRelativePseudoComplementSubobjectWithGivenImplication[102X, for IsCapCategory, IsFunction 1.10-11 
+      for IsCapCategory, IsFunction, IsInt 1.10-11 
+  [2XAddEmbeddingOfUnionSubobject[102X, for IsCapCategory, IsFunction 1.10-12 
+      for IsCapCategory, IsFunction, IsInt 1.10-12 
+  [2XAddEmbeddingOfUnionSubobjectWithGivenUnion[102X, for IsCapCategory, IsFunction 1.10-13 
+      for IsCapCategory, IsFunction, IsInt 1.10-13 
+  [2XAddExactCoverWithGlobalElements[102X, for IsCapCategory, IsFunction 1.10-14 
+      for IsCapCategory, IsFunction, IsInt 1.10-14 
+  [2XAddHasPushoutComplement[102X, for IsCapCategory, IsFunction 1.10-15 
+      for IsCapCategory, IsFunction, IsInt 1.10-15 
+  [2XAddIndexOfNonliftableMorphismFromDistinguishedObject[102X, for IsCapCategory, IsFunction 1.10-16 
+      for IsCapCategory, IsFunction, IsInt 1.10-16 
+  [2XAddInjectionOfCoproductComplement[102X, for IsCapCategory, IsFunction 1.10-17 
+      for IsCapCategory, IsFunction, IsInt 1.10-17 
+  [2XAddInjectionOfCoproductComplementWithGivenCoproductComplement[102X, for IsCapCategory, IsFunction 1.10-18 
+      for IsCapCategory, IsFunction, IsInt 1.10-18 
+  [2XAddIntersectionSubobject[102X, for IsCapCategory, IsFunction 1.10-19 
+      for IsCapCategory, IsFunction, IsInt 1.10-19 
+  [2XAddIsomorphismOntoCartesianSquareOfPowerObject[102X, for IsCapCategory, IsFunction 1.10-20 
+      for IsCapCategory, IsFunction, IsInt 1.10-20 
+  [2XAddIsomorphismOntoCartesianSquareOfPowerObjectWithGivenObjects[102X, for IsCapCategory, IsFunction 1.10-21 
+      for IsCapCategory, IsFunction, IsInt 1.10-21 
+  [2XAddLawvereTierneyEmbeddingsOfSubobjectClassifiers[102X, for IsCapCategory, IsFunction 1.10-22 
+      for IsCapCategory, IsFunction, IsInt 1.10-22 
+  [2XAddLawvereTierneyLocalModalityOperators[102X, for IsCapCategory, IsFunction 1.10-23 
+      for IsCapCategory, IsFunction, IsInt 1.10-23 
+  [2XAddLawvereTierneySubobjects[102X, for IsCapCategory, IsFunction 1.10-24 
+      for IsCapCategory, IsFunction, IsInt 1.10-24 
+  [2XAddLeftFiberMorphism[102X, for IsCapCategory, IsFunction 1.10-25 
+      for IsCapCategory, IsFunction, IsInt 1.10-25 
+  [2XAddLeftFiberMorphismWithGivenObjects[102X, for IsCapCategory, IsFunction 1.10-26 
+      for IsCapCategory, IsFunction, IsInt 1.10-26 
+  [2XAddListOfSubobjects[102X, for IsCapCategory, IsFunction 1.10-27 
+      for IsCapCategory, IsFunction, IsInt 1.10-27 
+  [2XAddLowerSegmentOfRelation[102X, for IsCapCategory, IsFunction 1.10-28 
+      for IsCapCategory, IsFunction, IsInt 1.10-28 
+  [2XAddLowerSegmentOfRelationWithGivenRange[102X, for IsCapCategory, IsFunction 1.10-29 
+      for IsCapCategory, IsFunction, IsInt 1.10-29 
+  [2XAddNonliftableMorphismFromDistinguishedObject[102X, for IsCapCategory, IsFunction 1.10-30 
+      for IsCapCategory, IsFunction, IsInt 1.10-30 
+  [2XAddPLeftTransposeMorphism[102X, for IsCapCategory, IsFunction 1.10-31 
+      for IsCapCategory, IsFunction, IsInt 1.10-31 
+  [2XAddPLeftTransposeMorphismWithGivenRange[102X, for IsCapCategory, IsFunction 1.10-32 
+      for IsCapCategory, IsFunction, IsInt 1.10-32 
+  [2XAddPowerObject[102X, for IsCapCategory, IsFunction 1.10-35 
+      for IsCapCategory, IsFunction, IsInt 1.10-35 
+  [2XAddPowerObjectFunctorial[102X, for IsCapCategory, IsFunction 1.10-36 
+      for IsCapCategory, IsFunction, IsInt 1.10-36 
+  [2XAddPowerObjectFunctorialWithGivenPowerObjects[102X, for IsCapCategory, IsFunction 1.10-37 
+      for IsCapCategory, IsFunction, IsInt 1.10-37 
+  [2XAddPowerObjectLeftEvaluationMorphism[102X, for IsCapCategory, IsFunction 1.10-38 
+      for IsCapCategory, IsFunction, IsInt 1.10-38 
+  [2XAddPowerObjectLeftEvaluationMorphismWithGivenObjects[102X, for IsCapCategory, IsFunction 1.10-39 
+      for IsCapCategory, IsFunction, IsInt 1.10-39 
+  [2XAddPowerObjectRightEvaluationMorphism[102X, for IsCapCategory, IsFunction 1.10-40 
+      for IsCapCategory, IsFunction, IsInt 1.10-40 
+  [2XAddPowerObjectRightEvaluationMorphismWithGivenObjects[102X, for IsCapCategory, IsFunction 1.10-41 
+      for IsCapCategory, IsFunction, IsInt 1.10-41 
+  [2XAddPRightTransposeMorphism[102X, for IsCapCategory, IsFunction 1.10-33 
+      for IsCapCategory, IsFunction, IsInt 1.10-33 
+  [2XAddPRightTransposeMorphismWithGivenRange[102X, for IsCapCategory, IsFunction 1.10-34 
+      for IsCapCategory, IsFunction, IsInt 1.10-34 
+  [2XAddProjectionInDirectProductComplement[102X, for IsCapCategory, IsFunction 1.10-42 
+      for IsCapCategory, IsFunction, IsInt 1.10-42 
+  [2XAddProjectionInDirectProductComplementWithGivenDirectProductComplement[102X, for IsCapCategory, IsFunction 1.10-43 
+      for IsCapCategory, IsFunction, IsInt 1.10-43 
+  [2XAddPseudoComplementSubobject[102X, for IsCapCategory, IsFunction 1.10-44 
+      for IsCapCategory, IsFunction, IsInt 1.10-44 
+  [2XAddPushoutComplement[102X, for IsCapCategory, IsFunction 1.10-45 
+      for IsCapCategory, IsFunction, IsInt 1.10-45 
+  [2XAddRelativePseudoComplementSubobject[102X, for IsCapCategory, IsFunction 1.10-46 
+      for IsCapCategory, IsFunction, IsInt 1.10-46 
+  [2XAddRelativeTruthMorphismOfAnd[102X, for IsCapCategory, IsFunction 1.10-47 
+      for IsCapCategory, IsFunction, IsInt 1.10-47 
+  [2XAddRelativeTruthMorphismOfAndWithGivenObjects[102X, for IsCapCategory, IsFunction 1.10-48 
+      for IsCapCategory, IsFunction, IsInt 1.10-48 
+  [2XAddRelativeTruthMorphismOfFalse[102X, for IsCapCategory, IsFunction 1.10-49 
+      for IsCapCategory, IsFunction, IsInt 1.10-49 
+  [2XAddRelativeTruthMorphismOfFalseWithGivenObjects[102X, for IsCapCategory, IsFunction 1.10-50 
+      for IsCapCategory, IsFunction, IsInt 1.10-50 
+  [2XAddRelativeTruthMorphismOfImplies[102X, for IsCapCategory, IsFunction 1.10-51 
+      for IsCapCategory, IsFunction, IsInt 1.10-51 
+  [2XAddRelativeTruthMorphismOfImpliesWithGivenObjects[102X, for IsCapCategory, IsFunction 1.10-52 
+      for IsCapCategory, IsFunction, IsInt 1.10-52 
+  [2XAddRelativeTruthMorphismOfNot[102X, for IsCapCategory, IsFunction 1.10-53 
+      for IsCapCategory, IsFunction, IsInt 1.10-53 
+  [2XAddRelativeTruthMorphismOfNotWithGivenObjects[102X, for IsCapCategory, IsFunction 1.10-54 
+      for IsCapCategory, IsFunction, IsInt 1.10-54 
+  [2XAddRelativeTruthMorphismOfOr[102X, for IsCapCategory, IsFunction 1.10-55 
+      for IsCapCategory, IsFunction, IsInt 1.10-55 
+  [2XAddRelativeTruthMorphismOfOrWithGivenObjects[102X, for IsCapCategory, IsFunction 1.10-56 
+      for IsCapCategory, IsFunction, IsInt 1.10-56 
+  [2XAddRelativeTruthMorphismOfTrue[102X, for IsCapCategory, IsFunction 1.10-57 
+      for IsCapCategory, IsFunction, IsInt 1.10-57 
+  [2XAddRelativeTruthMorphismOfTrueWithGivenObjects[102X, for IsCapCategory, IsFunction 1.10-58 
+      for IsCapCategory, IsFunction, IsInt 1.10-58 
+  [2XAddRightFiberMorphism[102X, for IsCapCategory, IsFunction 1.10-59 
+      for IsCapCategory, IsFunction, IsInt 1.10-59 
+  [2XAddRightFiberMorphismWithGivenObjects[102X, for IsCapCategory, IsFunction 1.10-60 
+      for IsCapCategory, IsFunction, IsInt 1.10-60 
+  [2XAddSingletonMorphism[102X, for IsCapCategory, IsFunction 1.10-61 
+      for IsCapCategory, IsFunction, IsInt 1.10-61 
+  [2XAddSingletonMorphismWithGivenPowerObject[102X, for IsCapCategory, IsFunction 1.10-62 
+      for IsCapCategory, IsFunction, IsInt 1.10-62 
+  [2XAddSubobjectClassifier[102X, for IsCapCategory, IsFunction 1.10-63 
+      for IsCapCategory, IsFunction, IsInt 1.10-63 
+  [2XAddSubobjectOfClassifyingMorphism[102X, for IsCapCategory, IsFunction 1.10-64 
+      for IsCapCategory, IsFunction, IsInt 1.10-64 
+  [2XAddTruthMorphismOfAnd[102X, for IsCapCategory, IsFunction 1.10-65 
+      for IsCapCategory, IsFunction, IsInt 1.10-65 
+  [2XAddTruthMorphismOfAndWithGivenObjects[102X, for IsCapCategory, IsFunction 1.10-66 
+      for IsCapCategory, IsFunction, IsInt 1.10-66 
+  [2XAddTruthMorphismOfFalse[102X, for IsCapCategory, IsFunction 1.10-67 
+      for IsCapCategory, IsFunction, IsInt 1.10-67 
+  [2XAddTruthMorphismOfFalseWithGivenObjects[102X, for IsCapCategory, IsFunction 1.10-68 
+      for IsCapCategory, IsFunction, IsInt 1.10-68 
+  [2XAddTruthMorphismOfImplies[102X, for IsCapCategory, IsFunction 1.10-69 
+      for IsCapCategory, IsFunction, IsInt 1.10-69 
+  [2XAddTruthMorphismOfImpliesWithGivenObjects[102X, for IsCapCategory, IsFunction 1.10-70 
+      for IsCapCategory, IsFunction, IsInt 1.10-70 
+  [2XAddTruthMorphismOfNot[102X, for IsCapCategory, IsFunction 1.10-71 
+      for IsCapCategory, IsFunction, IsInt 1.10-71 
+  [2XAddTruthMorphismOfNotWithGivenObjects[102X, for IsCapCategory, IsFunction 1.10-72 
+      for IsCapCategory, IsFunction, IsInt 1.10-72 
+  [2XAddTruthMorphismOfOr[102X, for IsCapCategory, IsFunction 1.10-73 
+      for IsCapCategory, IsFunction, IsInt 1.10-73 
+  [2XAddTruthMorphismOfOrWithGivenObjects[102X, for IsCapCategory, IsFunction 1.10-74 
+      for IsCapCategory, IsFunction, IsInt 1.10-74 
+  [2XAddTruthMorphismOfTrue[102X, for IsCapCategory, IsFunction 1.10-75 
+      for IsCapCategory, IsFunction, IsInt 1.10-75 
+  [2XAddTruthMorphismOfTrueWithGivenObjects[102X, for IsCapCategory, IsFunction 1.10-76 
+      for IsCapCategory, IsFunction, IsInt 1.10-76 
+  [2XAddUnionSubobject[102X, for IsCapCategory, IsFunction 1.10-77 
+      for IsCapCategory, IsFunction, IsInt 1.10-77 
+  [2XAddUpperSegmentOfRelation[102X, for IsCapCategory, IsFunction 1.10-78 
+      for IsCapCategory, IsFunction, IsInt 1.10-78 
+  [2XAddUpperSegmentOfRelationWithGivenRange[102X, for IsCapCategory, IsFunction 1.10-79 
+      for IsCapCategory, IsFunction, IsInt 1.10-79 
+  [2XAsMorphismInCategoryOfRelations[102X, for IsCapCategoryMorphism 2.2-2 
+  [2XCartesianSquareOfSubobjectClassifier[102X, for IsCapCategory 1.2-3 
+  [2XCategoryOfRelations[102X, for IsCapCategory 2.2-1 
+  [2XClassifyingMorphismOfSubobject[102X, for IsCapCategoryMorphism 1.2-4 
+  [2XClassifyingMorphismOfSubobjectWithGivenSubobjectClassifier[102X, for IsCapCategoryMorphism, IsCapCategoryObject 1.2-5 
+  [2XCoproductComplement[102X, for IsCapCategoryMorphism 1.11-1 
+  [2XDigraphOfSubobjects[102X, for IsCapCategoryObject 3.1-2 
+      for IsCapCategoryObject, IsList 3.1-1 
+  [2XDirectProductComplement[102X, for IsCapCategoryMorphism 1.11-4 
+  [2XDPO[102X, for IsCapCategoryMorphism, IsCapCategoryMorphism, IsCapCategoryMorphism 1.8-1 
+  [2XEmbeddingOfIntersectionSubobject[102X, for IsCapCategoryMorphism, IsCapCategoryMorphism 1.6-5 
+  [2XEmbeddingOfIntersectionSubobjectWithGivenIntersection[102X, for IsCapCategoryMorphism, IsCapCategoryMorphism, IsCapCategoryObject 1.6-6 
+  [2XEmbeddingOfPseudoComplementSubobject[102X, for IsCapCategoryMorphism 1.6-2 
+  [2XEmbeddingOfPseudoComplementSubobjectWithGivenPseudoComplement[102X, for IsCapCategoryMorphism, IsCapCategoryObject 1.6-3 
+  [2XEmbeddingOfRelationInDirectProduct[102X, for IsMorphismInCategoryOfRelations 2.3-8 
+  [2XEmbeddingOfRelativePowerObject[102X, for IsCapCategoryMorphism 1.4-21 
+  [2XEmbeddingOfRelativePseudoComplementSubobject[102X, for IsCapCategoryMorphism, IsCapCategoryMorphism 1.6-11 
+  [2XEmbeddingOfRelativePseudoComplementSubobjectWithGivenImplication[102X, for IsCapCategoryMorphism, IsCapCategoryMorphism, IsCapCategoryObject 1.6-12 
+  [2XEmbeddingOfUnionSubobject[102X, for IsCapCategoryMorphism, IsCapCategoryMorphism 1.6-8 
+  [2XEmbeddingOfUnionSubobjectWithGivenUnion[102X, for IsCapCategoryMorphism, IsCapCategoryMorphism, IsCapCategoryObject 1.6-9 
+  [2XExactCoverWithGlobalElements[102X, for IsCapCategoryObject 1.1-1 
+  [2XHasPushoutComplement[102X, for IsCapCategoryMorphism, IsCapCategoryMorphism 1.7-3 
+  [2XHonestRepresentative[102X, for IsMorphismInCategoryOfRelations 2.3-13 
+  [2XIndexOfNonliftableMorphismFromDistinguishedObject[102X, for IsCapCategoryMorphism 1.1-2 
+  [2XInjectionOfCoproductComplement[102X, for IsCapCategoryMorphism 1.11-2 
+  [2XInjectionOfCoproductComplementWithGivenCoproductComplement[102X, for IsCapCategoryMorphism, IsCapCategoryObject 1.11-3 
+  [2XIntersectionSubobject[102X, for IsCapCategoryMorphism, IsCapCategoryMorphism 1.6-4 
+  [2XIntersectWithPreimagesWithGivenObjects[102X, for IsCapCategoryObject, IsCapCategoryMorphism, IsCapCategoryObject 1.4-20 
+  [2XIsCategoryOfRelations[102X, for IsCapCategory 2.1-1 
+  [2XIsElementaryTopos[102X, for IsCapCategory 1.2-1 
+  [2XIsHonest[102X, for IsMorphismInCategoryOfRelations 2.4-1 
+  [2XIsMorphismInCategoryOfRelations[102X, for IsCapCategoryMorphism 2.1-3 
+  [2XIsObjectInCategoryOfRelations[102X, for IsCapCategoryObject 2.1-2 
+  [2XIsomorphismOntoCartesianSquareOfPowerObject[102X, for IsCapCategoryObject 1.4-18 
+  [2XIsomorphismOntoCartesianSquareOfPowerObjectWithGivenObjects[102X, for IsCapCategoryObject, IsCapCategoryObject, IsCapCategoryObject 1.4-19 
+  [2XLawvereTierneyEmbeddingsOfSubobjectClassifiers[102X, for IsCapCategory 1.9-3 
+  [2XLawvereTierneyLocalModalityOperators[102X, for IsCapCategory 1.9-1 
+  [2XLawvereTierneySubobjects[102X, for IsCapCategory 1.9-2 
+  [2XLeftFiberMorphism[102X, for IsCapCategoryObject, IsCapCategoryObject 1.4-26 
+  [2XLeftFiberMorphismWithGivenObjects[102X, for IsCapCategoryObject, IsCapCategoryObject, IsCapCategoryObject, IsCapCategoryObject 1.4-27 
+  [2XListOfSubobjects[102X, for IsCapCategoryObject 1.2-7 
+  [2XLowerSegmentOfRelation[102X, for IsCapCategoryObject, IsCapCategoryObject, IsCapCategoryMorphism 1.4-14 
+  [2XLowerSegmentOfRelationWithGivenRange[102X, for IsCapCategoryObject, IsCapCategoryObject, IsCapCategoryMorphism, IsCapCategoryObject 1.4-15 
+  [2XMaximalRelationIntoTerminalObject[102X, for IsObjectInCategoryOfRelations 2.3-5 
+  [2XMorphismByStandardizedSpan[102X, for IsMorphismInCategoryOfRelations 2.3-12 
+  [2XNonliftableMorphismFromDistinguishedObject[102X, for IsCapCategoryMorphism 1.1-3 
+  [2XPLeftTransposeMorphism[102X, for IsCapCategoryObject, IsCapCategoryObject, IsCapCategoryMorphism 1.4-10 
+  [2XPLeftTransposeMorphismWithGivenRange[102X, for IsCapCategoryObject, IsCapCategoryObject, IsCapCategoryMorphism, IsCapCategoryObject 1.4-11 
+  [2XPowerObject[102X, for IsCapCategoryObject 1.4-1 
+  [2XPowerObjectFunctorial[102X, for IsCapCategoryMorphism 1.4-2 
+  [2XPowerObjectFunctorialWithGivenPowerObjects[102X, for IsCapCategoryObject, IsCapCategoryMorphism, IsCapCategoryObject 1.4-3 
+  [2XPowerObjectLeftEvaluationMorphism[102X, for IsCapCategoryObject 1.4-6 
+  [2XPowerObjectLeftEvaluationMorphismWithGivenObjects[102X, for IsCapCategoryObject, IsCapCategoryObject, IsCapCategoryObject 1.4-7 
+  [2XPowerObjectRightEvaluationMorphism[102X, for IsCapCategoryObject 1.4-4 
+  [2XPowerObjectRightEvaluationMorphismWithGivenObjects[102X, for IsCapCategoryObject, IsCapCategoryObject, IsCapCategoryObject 1.4-5 
+  [2XPRightTransposeMorphism[102X, for IsCapCategoryObject, IsCapCategoryObject, IsCapCategoryMorphism 1.4-8 
+  [2XPRightTransposeMorphismWithGivenRange[102X, for IsCapCategoryObject, IsCapCategoryObject, IsCapCategoryMorphism, IsCapCategoryObject 1.4-9 
+  [2XProjectionInDirectProductComplement[102X, for IsCapCategoryMorphism 1.11-5 
+  [2XProjectionInDirectProductComplementWithGivenDirectProductComplement[102X, for IsCapCategoryMorphism, IsCapCategoryObject 1.11-6 
+  [2XPseudoComplementSubobject[102X, for IsCapCategoryMorphism 1.6-1 
+  [2XPseudoInverse[102X, for IsMorphismInCategoryOfRelations 2.3-6 
+  [2XPseudoInverseOfHonestMorphism[102X, for IsCapCategoryMorphism 2.3-7 
+  [2XPushoutComplement[102X, for IsCapCategoryMorphism, IsCapCategoryMorphism 1.7-4 
+  [2XRangeProjection[102X, for IsMorphismInCategoryOfRelations 2.3-10 
+  [2XRelativePowerObjectFibrationMorphism[102X, for IsCapCategoryMorphism 1.4-22 
+  [2XRelativePowerObjectLeftEvaluationMorphism[102X, for IsCapCategoryMorphism 1.4-23 
+  [2XRelativePseudoComplementSubobject[102X, for IsCapCategoryMorphism, IsCapCategoryMorphism 1.6-10 
+  [2XRelativeTruthMorphismOfAnd[102X, for IsCapCategoryObject 1.5-7 
+  [2XRelativeTruthMorphismOfAndWithGivenObjects[102X, for IsCapCategoryObject, IsCapCategoryObject, IsCapCategoryObject 1.5-8 
+  [2XRelativeTruthMorphismOfFalse[102X, for IsCapCategoryObject 1.5-3 
+  [2XRelativeTruthMorphismOfFalseWithGivenObjects[102X, for IsCapCategoryObject, IsCapCategoryObject, IsCapCategoryObject 1.5-4 
+  [2XRelativeTruthMorphismOfImplies[102X, for IsCapCategoryObject 1.5-11 
+  [2XRelativeTruthMorphismOfImpliesWithGivenObjects[102X, for IsCapCategoryObject, IsCapCategoryObject, IsCapCategoryObject 1.5-12 
+  [2XRelativeTruthMorphismOfNot[102X, for IsCapCategoryObject 1.5-5 
+  [2XRelativeTruthMorphismOfNotWithGivenObjects[102X, for IsCapCategoryObject, IsCapCategoryObject, IsCapCategoryObject 1.5-6 
+  [2XRelativeTruthMorphismOfOr[102X, for IsCapCategoryObject 1.5-9 
+  [2XRelativeTruthMorphismOfOrWithGivenObjects[102X, for IsCapCategoryObject, IsCapCategoryObject, IsCapCategoryObject 1.5-10 
+  [2XRelativeTruthMorphismOfTrue[102X, for IsCapCategoryObject 1.5-1 
+  [2XRelativeTruthMorphismOfTrueWithGivenObjects[102X, for IsCapCategoryObject, IsCapCategoryObject, IsCapCategoryObject 1.5-2 
+  [2XRightFiberMorphism[102X, for IsCapCategoryObject, IsCapCategoryObject 1.4-24 
+  [2XRightFiberMorphismWithGivenObjects[102X, for IsCapCategoryObject, IsCapCategoryObject, IsCapCategoryObject, IsCapCategoryObject 1.4-25 
+  [2XSingletonMorphism[102X, for IsCapCategoryObject 1.4-16 
+  [2XSingletonMorphismWithGivenPowerObject[102X, for IsCapCategoryObject, IsCapCategoryObject 1.4-17 
+  [2XSingletonSupportOfRelationsWithGivenObjects[102X, for IsCapCategoryObject, IsCapCategoryObject, IsCapCategoryObject, IsCapCategoryObject 1.4-28 
+  [2XSourceProjection[102X, for IsMorphismInCategoryOfRelations 2.3-9 
+  [2XStandardizedSpan[102X, for IsMorphismInCategoryOfRelations 2.3-11 
+  [2XSubobjectClassifier[102X, for IsCapCategory 1.2-2 
+  [2XSubobjectOfClassifyingMorphism[102X, for IsCapCategoryMorphism 1.2-6 
+  [2XSvgString[102X, for IsDigraph and IsDigraphOfSubobjects 3.1-4 
+  [2XTruthMorphismOfAnd[102X, for IsCapCategory 1.3-7 
+  [2XTruthMorphismOfAndWithGivenObjects[102X, for IsCapCategoryObject, IsCapCategoryObject 1.3-8 
+  [2XTruthMorphismOfFalse[102X, for IsCapCategory 1.3-3 
+  [2XTruthMorphismOfFalseWithGivenObjects[102X, for IsCapCategoryObject, IsCapCategoryObject 1.3-4 
+  [2XTruthMorphismOfImplies[102X, for IsCapCategory 1.3-11 
+  [2XTruthMorphismOfImpliesWithGivenObjects[102X, for IsCapCategoryObject, IsCapCategoryObject 1.3-12 
+  [2XTruthMorphismOfNot[102X, for IsCapCategory 1.3-5 
+  [2XTruthMorphismOfNotWithGivenObjects[102X, for IsCapCategoryObject, IsCapCategoryObject 1.3-6 
+  [2XTruthMorphismOfOr[102X, for IsCapCategory 1.3-9 
+  [2XTruthMorphismOfOrWithGivenObjects[102X, for IsCapCategoryObject, IsCapCategoryObject 1.3-10 
+  [2XTruthMorphismOfTrue[102X, for IsCapCategory 1.3-1 
+  [2XTruthMorphismOfTrueWithGivenObjects[102X, for IsCapCategoryObject, IsCapCategoryObject 1.3-2 
+  [2XUnderlyingCategory[102X, for IsCategoryOfRelations 2.3-1 
+  [2XUnderlyingCell[102X, for IsObjectInCategoryOfRelations 2.3-3 
+  [2XUnderlyingSpan[102X, for IsMorphismInCategoryOfRelations 2.3-4 
+  [2XUnionSubobject[102X, for IsCapCategoryMorphism, IsCapCategoryMorphism 1.6-7 
+  [2XUnitObjectInCategoryOfRelations[102X, for IsCategoryOfRelations 2.3-2 
+  [2XUpperSegmentOfRelation[102X, for IsCapCategoryObject, IsCapCategoryObject, IsCapCategoryMorphism 1.4-12 
+  [2XUpperSegmentOfRelationWithGivenRange[102X, for IsCapCategoryObject, IsCapCategoryObject, IsCapCategoryMorphism, IsCapCategoryObject 1.4-13 
+  [2XVisualize[102X, for IsDigraphOfSubobjects 3.1-3 
+  
+  
+  -------------------------------------------------------

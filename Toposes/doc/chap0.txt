@@ -1,0 +1,274 @@
+  
+  
+                                   [1X Toposes [101X
+  
+  
+                              [1X Elementary toposes [101X
+  
+  
+                                   2026.12-03
+  
+  
+                                21 December 2026
+  
+  
+                                Mohamed Barakat
+  
+                                Fabian Zickgraf
+  
+                                  Mario Román
+  
+                                 Tom Kuhmichel
+  
+  
+  
+  Mohamed Barakat
+      Email:    [7Xmailto:mohamed.barakat@uni-siegen.de[107X
+      Homepage: [7Xhttps://mohamed-barakat.github.io[107X
+      Address:  [33X[0;14YWalter-Flex-Str. 3[133X
+                [33X[0;14Y57068 Siegen[133X
+                [33X[0;14YGermany[133X
+  
+  
+  Fabian Zickgraf
+      Email:    [7Xmailto:fabian.zickgraf@uni-siegen.de[107X
+      Homepage: [7Xhttps://github.com/zickgraf/[107X
+      Address:  [33X[0;14YWalter-Flex-Str. 3[133X
+                [33X[0;14Y57068 Siegen[133X
+                [33X[0;14YGermany[133X
+  
+  
+  Mario Román
+      Email:    [7Xmailto:mromang08@gmail.com[107X
+      Homepage: [7Xhttps://mroman42.github.io/[107X
+      Address:  [33X[0;14YMathematical Institute[133X
+                [33X[0;14YUniversity of Oxford[133X
+                [33X[0;14YOxford, United Kingdom[133X
+  
+  
+  Tom Kuhmichel
+      Email:    [7Xmailto:tom.kuhmichel@student.uni-siegen.de[107X
+      Homepage: [7Xhttps://github.com/TKuh[107X
+      Address:  [33X[0;14YWalter-Flex-Str. 3[133X
+                [33X[0;14Y57068 Siegen[133X
+                [33X[0;14YGermany[133X
+  
+  
+  
+  -------------------------------------------------------
+  
+  
+  [1XContents (Toposes)[101X
+  
+  1 [33X[0;0YToposes[133X
+    1.1 [33X[0;0YExact cover with global elements[133X
+      1.1-1 ExactCoverWithGlobalElements
+      1.1-2 IndexOfNonliftableMorphismFromDistinguishedObject
+      1.1-3 NonliftableMorphismFromDistinguishedObject
+    1.2 [33X[0;0YSubobject classifier[133X
+      1.2-1 IsElementaryTopos
+      1.2-2 SubobjectClassifier
+      1.2-3 CartesianSquareOfSubobjectClassifier
+      1.2-4 ClassifyingMorphismOfSubobject
+      1.2-5 ClassifyingMorphismOfSubobjectWithGivenSubobjectClassifier
+      1.2-6 SubobjectOfClassifyingMorphism
+      1.2-7 ListOfSubobjects
+    1.3 [33X[0;0YTruth morphisms[133X
+      1.3-1 TruthMorphismOfTrue
+      1.3-2 TruthMorphismOfTrueWithGivenObjects
+      1.3-3 TruthMorphismOfFalse
+      1.3-4 TruthMorphismOfFalseWithGivenObjects
+      1.3-5 TruthMorphismOfNot
+      1.3-6 TruthMorphismOfNotWithGivenObjects
+      1.3-7 TruthMorphismOfAnd
+      1.3-8 TruthMorphismOfAndWithGivenObjects
+      1.3-9 TruthMorphismOfOr
+      1.3-10 TruthMorphismOfOrWithGivenObjects
+      1.3-11 TruthMorphismOfImplies
+      1.3-12 TruthMorphismOfImpliesWithGivenObjects
+    1.4 [33X[0;0YPower object[133X
+      1.4-1 PowerObject
+      1.4-2 PowerObjectFunctorial
+      1.4-3 PowerObjectFunctorialWithGivenPowerObjects
+      1.4-4 PowerObjectRightEvaluationMorphism
+      1.4-5 PowerObjectRightEvaluationMorphismWithGivenObjects
+      1.4-6 PowerObjectLeftEvaluationMorphism
+      1.4-7 PowerObjectLeftEvaluationMorphismWithGivenObjects
+      1.4-8 PRightTransposeMorphism
+      1.4-9 PRightTransposeMorphismWithGivenRange
+      1.4-10 PLeftTransposeMorphism
+      1.4-11 PLeftTransposeMorphismWithGivenRange
+      1.4-12 UpperSegmentOfRelation
+      1.4-13 UpperSegmentOfRelationWithGivenRange
+      1.4-14 LowerSegmentOfRelation
+      1.4-15 LowerSegmentOfRelationWithGivenRange
+      1.4-16 SingletonMorphism
+      1.4-17 SingletonMorphismWithGivenPowerObject
+      1.4-18 IsomorphismOntoCartesianSquareOfPowerObject
+      1.4-19 IsomorphismOntoCartesianSquareOfPowerObjectWithGivenObjects
+      1.4-20 IntersectWithPreimagesWithGivenObjects
+      1.4-21 EmbeddingOfRelativePowerObject
+      1.4-22 RelativePowerObjectFibrationMorphism
+      1.4-23 RelativePowerObjectLeftEvaluationMorphism
+      1.4-24 RightFiberMorphism
+      1.4-25 RightFiberMorphismWithGivenObjects
+      1.4-26 LeftFiberMorphism
+      1.4-27 LeftFiberMorphismWithGivenObjects
+      1.4-28 SingletonSupportOfRelationsWithGivenObjects
+    1.5 [33X[0;0YRelative truth morphisms[133X
+      1.5-1 RelativeTruthMorphismOfTrue
+      1.5-2 RelativeTruthMorphismOfTrueWithGivenObjects
+      1.5-3 RelativeTruthMorphismOfFalse
+      1.5-4 RelativeTruthMorphismOfFalseWithGivenObjects
+      1.5-5 RelativeTruthMorphismOfNot
+      1.5-6 RelativeTruthMorphismOfNotWithGivenObjects
+      1.5-7 RelativeTruthMorphismOfAnd
+      1.5-8 RelativeTruthMorphismOfAndWithGivenObjects
+      1.5-9 RelativeTruthMorphismOfOr
+      1.5-10 RelativeTruthMorphismOfOrWithGivenObjects
+      1.5-11 RelativeTruthMorphismOfImplies
+      1.5-12 RelativeTruthMorphismOfImpliesWithGivenObjects
+    1.6 [33X[0;0YHeyting algebra of subobjects[133X
+      1.6-1 PseudoComplementSubobject
+      1.6-2 EmbeddingOfPseudoComplementSubobject
+      1.6-3 EmbeddingOfPseudoComplementSubobjectWithGivenPseudoComplement
+      1.6-4 IntersectionSubobject
+      1.6-5 EmbeddingOfIntersectionSubobject
+      1.6-6 EmbeddingOfIntersectionSubobjectWithGivenIntersection
+      1.6-7 UnionSubobject
+      1.6-8 EmbeddingOfUnionSubobject
+      1.6-9 EmbeddingOfUnionSubobjectWithGivenUnion
+      1.6-10 RelativePseudoComplementSubobject
+      1.6-11 EmbeddingOfRelativePseudoComplementSubobject
+      1.6-12 EmbeddingOfRelativePseudoComplementSubobjectWithGivenImplication
+    1.7 [33X[0;0YPushout complements[133X
+      1.7-1 [33X[0;0YExample in FinSets[133X
+      1.7-2 [33X[0;0YExample in SkeletalFinSets[133X
+      1.7-3 HasPushoutComplement
+      1.7-4 PushoutComplement
+    1.8 [33X[0;0YDouble-pushout rewriting[133X
+      1.8-1 DPO
+    1.9 [33X[0;0YLawvere-Tierney topologies[133X
+      1.9-1 LawvereTierneyLocalModalityOperators
+      1.9-2 LawvereTierneySubobjects
+      1.9-3 LawvereTierneyEmbeddingsOfSubobjectClassifiers
+    1.10 [33X[0;0YAdd-methods[133X
+      1.10-1 AddCartesianSquareOfSubobjectClassifier
+      1.10-2 AddClassifyingMorphismOfSubobject
+      1.10-3 AddClassifyingMorphismOfSubobjectWithGivenSubobjectClassifier
+      1.10-4 AddCoproductComplement
+      1.10-5 AddDirectProductComplement
+      1.10-6 AddEmbeddingOfIntersectionSubobject
+      1.10-7 AddEmbeddingOfIntersectionSubobjectWithGivenIntersection
+      1.10-8 AddEmbeddingOfPseudoComplementSubobject
+      1.10-9 AddEmbeddingOfPseudoComplementSubobjectWithGivenPseudoComplement
+      1.10-10 AddEmbeddingOfRelativePseudoComplementSubobject
+      1.10-11 AddEmbeddingOfRelativePseudoComplementSubobjectWithGivenImplication
+      1.10-12 AddEmbeddingOfUnionSubobject
+      1.10-13 AddEmbeddingOfUnionSubobjectWithGivenUnion
+      1.10-14 AddExactCoverWithGlobalElements
+      1.10-15 AddHasPushoutComplement
+      1.10-16 AddIndexOfNonliftableMorphismFromDistinguishedObject
+      1.10-17 AddInjectionOfCoproductComplement
+      1.10-18 AddInjectionOfCoproductComplementWithGivenCoproductComplement
+      1.10-19 AddIntersectionSubobject
+      1.10-20 AddIsomorphismOntoCartesianSquareOfPowerObject
+      1.10-21 AddIsomorphismOntoCartesianSquareOfPowerObjectWithGivenObjects
+      1.10-22 AddLawvereTierneyEmbeddingsOfSubobjectClassifiers
+      1.10-23 AddLawvereTierneyLocalModalityOperators
+      1.10-24 AddLawvereTierneySubobjects
+      1.10-25 AddLeftFiberMorphism
+      1.10-26 AddLeftFiberMorphismWithGivenObjects
+      1.10-27 AddListOfSubobjects
+      1.10-28 AddLowerSegmentOfRelation
+      1.10-29 AddLowerSegmentOfRelationWithGivenRange
+      1.10-30 AddNonliftableMorphismFromDistinguishedObject
+      1.10-31 AddPLeftTransposeMorphism
+      1.10-32 AddPLeftTransposeMorphismWithGivenRange
+      1.10-33 AddPRightTransposeMorphism
+      1.10-34 AddPRightTransposeMorphismWithGivenRange
+      1.10-35 AddPowerObject
+      1.10-36 AddPowerObjectFunctorial
+      1.10-37 AddPowerObjectFunctorialWithGivenPowerObjects
+      1.10-38 AddPowerObjectLeftEvaluationMorphism
+      1.10-39 AddPowerObjectLeftEvaluationMorphismWithGivenObjects
+      1.10-40 AddPowerObjectRightEvaluationMorphism
+      1.10-41 AddPowerObjectRightEvaluationMorphismWithGivenObjects
+      1.10-42 AddProjectionInDirectProductComplement
+      1.10-43 AddProjectionInDirectProductComplementWithGivenDirectProductComplement
+      1.10-44 AddPseudoComplementSubobject
+      1.10-45 AddPushoutComplement
+      1.10-46 AddRelativePseudoComplementSubobject
+      1.10-47 AddRelativeTruthMorphismOfAnd
+      1.10-48 AddRelativeTruthMorphismOfAndWithGivenObjects
+      1.10-49 AddRelativeTruthMorphismOfFalse
+      1.10-50 AddRelativeTruthMorphismOfFalseWithGivenObjects
+      1.10-51 AddRelativeTruthMorphismOfImplies
+      1.10-52 AddRelativeTruthMorphismOfImpliesWithGivenObjects
+      1.10-53 AddRelativeTruthMorphismOfNot
+      1.10-54 AddRelativeTruthMorphismOfNotWithGivenObjects
+      1.10-55 AddRelativeTruthMorphismOfOr
+      1.10-56 AddRelativeTruthMorphismOfOrWithGivenObjects
+      1.10-57 AddRelativeTruthMorphismOfTrue
+      1.10-58 AddRelativeTruthMorphismOfTrueWithGivenObjects
+      1.10-59 AddRightFiberMorphism
+      1.10-60 AddRightFiberMorphismWithGivenObjects
+      1.10-61 AddSingletonMorphism
+      1.10-62 AddSingletonMorphismWithGivenPowerObject
+      1.10-63 AddSubobjectClassifier
+      1.10-64 AddSubobjectOfClassifyingMorphism
+      1.10-65 AddTruthMorphismOfAnd
+      1.10-66 AddTruthMorphismOfAndWithGivenObjects
+      1.10-67 AddTruthMorphismOfFalse
+      1.10-68 AddTruthMorphismOfFalseWithGivenObjects
+      1.10-69 AddTruthMorphismOfImplies
+      1.10-70 AddTruthMorphismOfImpliesWithGivenObjects
+      1.10-71 AddTruthMorphismOfNot
+      1.10-72 AddTruthMorphismOfNotWithGivenObjects
+      1.10-73 AddTruthMorphismOfOr
+      1.10-74 AddTruthMorphismOfOrWithGivenObjects
+      1.10-75 AddTruthMorphismOfTrue
+      1.10-76 AddTruthMorphismOfTrueWithGivenObjects
+      1.10-77 AddUnionSubobject
+      1.10-78 AddUpperSegmentOfRelation
+      1.10-79 AddUpperSegmentOfRelationWithGivenRange
+    1.11 [33X[0;0YCoproduct and direct product complements[133X
+      1.11-1 CoproductComplement
+      1.11-2 InjectionOfCoproductComplement
+      1.11-3 InjectionOfCoproductComplementWithGivenCoproductComplement
+      1.11-4 DirectProductComplement
+      1.11-5 ProjectionInDirectProductComplement
+      1.11-6 ProjectionInDirectProductComplementWithGivenDirectProductComplement
+  2 [33X[0;0YCategory of relations[133X
+    2.1 [33X[0;0YGAP categories[133X
+      2.1-1 IsCategoryOfRelations
+      2.1-2 IsObjectInCategoryOfRelations
+      2.1-3 IsMorphismInCategoryOfRelations
+    2.2 [33X[0;0YConstructors[133X
+      2.2-1 CategoryOfRelations
+      2.2-2 AsMorphismInCategoryOfRelations
+    2.3 [33X[0;0YAttributes[133X
+      2.3-1 UnderlyingCategory
+      2.3-2 UnitObjectInCategoryOfRelations
+      2.3-3 UnderlyingCell
+      2.3-4 UnderlyingSpan
+      2.3-5 MaximalRelationIntoTerminalObject
+      2.3-6 PseudoInverse
+      2.3-7 PseudoInverseOfHonestMorphism
+      2.3-8 EmbeddingOfRelationInDirectProduct
+      2.3-9 SourceProjection
+      2.3-10 RangeProjection
+      2.3-11 StandardizedSpan
+      2.3-12 MorphismByStandardizedSpan
+      2.3-13 HonestRepresentative
+    2.4 [33X[0;0YProperties[133X
+      2.4-1 IsHonest
+  3 [33X[0;0YTools[133X
+    3.1 [33X[0;0YVisualizing posets of subobjects[133X
+      3.1-1 DigraphOfSubobjects
+      3.1-2 DigraphOfSubobjects
+      3.1-3 Visualize
+      3.1-4 SvgString
+  
+  
+  [32X

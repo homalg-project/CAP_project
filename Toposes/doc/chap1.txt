@@ -1,0 +1,2224 @@
+  
+  [1X1 [33X[0;0YToposes[133X[101X
+  
+  [33X[0;0YAn  elementary  topos is a finite complete, cartesian closed category with a
+  subobject classifier. It follows that an elementary topos is also a finitely
+  cocomplete Heyting category.[133X
+  
+  [33X[0;0YThe  doctrines  of  (co)cartesian (co)closed categories and their variations
+  are implemented in the CAP-based package [10XCartesianCategories[110X.[133X
+  
+  
+  [1X1.1 [33X[0;0YExact cover with global elements[133X[101X
+  
+  [1X1.1-1 ExactCoverWithGlobalElements[101X
+  
+  [33X[1;0Y[29X[2XExactCoverWithGlobalElements[102X( [3Xa[103X ) [32X attribute[133X
+  [6XReturns:[106X  [33X[0;10Ya list of morphisms in [23X\mathrm{Hom}( t, a )[123X[133X
+  
+  [33X[0;0YThe  argument is an object [3Xa[103X of a category [23X\mathbf{C}[123X which is enriched over
+  itself,  i.e., [23X\mathbf{C}[123X = [10XRangeCategoryOfHomomorphismStructure[110X( [23X\mathbf{C}[123X
+  ).  The output is a list [23XD[123X of global elements of [3Xa[103X (i.e., morphisms from the
+  distinguished    object    [23Xt   :=[123X[10XDistinguishedObjectOfHomomorphismStructure[110X(
+  [23X\mathbf{C}[123X  )  to  [3Xa[103X),  such that [10XUniversalMorphismFromCoproduct[110X([3Xa[103X, [23XD[123X) is an
+  isomorphism.[133X
+  
+  [1X1.1-2 IndexOfNonliftableMorphismFromDistinguishedObject[101X
+  
+  [33X[1;0Y[29X[2XIndexOfNonliftableMorphismFromDistinguishedObject[102X( [3Xiota[103X ) [32X attribute[133X
+  [6XReturns:[106X  [33X[0;10Ya morphism in [23X\mathrm{Hom}( t, \mathrm{Target}( \iota ) )[123X[133X
+  
+  [33X[0;0YThe  argument  is a [13Xnonepimorphic[113X [13Xmonomorphism[113X [3Xiota[103X of a category [23X\mathbf{C}[123X
+  which     is     enriched     over     itself,     i.e.,     [23X\mathbf{C}[123X    =
+  [10XRangeCategoryOfHomomorphismStructure[110X( [23X\mathbf{C}[123X ). The output is a positive
+  integer,   namely   the   position   of   a   morphism   [23X\tau[123X  in  the  list
+  [10XExactCoverWithGlobalElements[110X(   [10XRange[110X(  [3Xiota[103X  )  )  of  morphisms  from  the
+  distinguished    object    [23Xt   :=[123X[10XDistinguishedObjectOfHomomorphismStructure[110X(
+  [23X\mathbf{C}[123X  ) to [10XRange[110X( [3Xiota[103X ), such that [10XIsLiftableAlongMonomorphism[110X( [3Xiota[103X,
+  [23X\tau[123X ) = [10Xfalse[110X.[133X
+  
+  [1X1.1-3 NonliftableMorphismFromDistinguishedObject[101X
+  
+  [33X[1;0Y[29X[2XNonliftableMorphismFromDistinguishedObject[102X( [3Xiota[103X ) [32X attribute[133X
+  [6XReturns:[106X  [33X[0;10Ya morphism in [23X\mathrm{Hom}( t, \mathrm{Target}( \iota ) )[123X[133X
+  
+  [33X[0;0YThe  argument  is a [13Xnonepimorphic[113X [13Xmonomorphism[113X [3Xiota[103X of a category [23X\mathbf{C}[123X
+  which     is     enriched     over     itself,     i.e.,     [23X\mathbf{C}[123X    =
+  [10XRangeCategoryOfHomomorphismStructure[110X( [23X\mathbf{C}[123X ). The output is a morphism
+  [23X\tau[123X         from         the         distinguished         object         [23Xt
+  :=[123X[10XDistinguishedObjectOfHomomorphismStructure[110X( [23X\mathbf{C}[123X ) to [10XRange[110X( [3Xiota[103X ),
+  such that [10XIsLiftableAlongMonomorphism[110X( [3Xiota[103X, [23X\tau[123X ) = [10Xfalse[110X.[133X
+  
+  
+  [1X1.2 [33X[0;0YSubobject classifier[133X[101X
+  
+  [1X1.2-1 IsElementaryTopos[101X
+  
+  [33X[1;0Y[29X[2XIsElementaryTopos[102X( [3XC[103X ) [32X property[133X
+  [6XReturns:[106X  [33X[0;10Y[9Xtrue[109X or [9Xfalse[109X[133X
+  
+  [33X[0;0YThe property of the category [3XC[103X being an elementary topos.[133X
+  
+  [33X[0;0YA subobject classifier consists of three parts:[133X
+  
+  [30X    [33X[0;6Yan object [23X\Omega[123X,[133X
+  
+  [30X    [33X[0;6Ya   function  [23X\mathrm{true}[123X  providing  a  morphism  [23X\mathrm{true}:  1
+        \rightarrow \Omega[123X,[133X
+  
+  [30X    [33X[0;6Ya  function  [23X\chi[123X  mapping  each monomorphism [23Xi : A \rightarrow S[123X to a
+        morphism [23X\chi_i : S \to \Omega[123X.[133X
+  
+  [33X[0;0YThe  triple  [23X(\Omega,\mathrm{true},\chi)[123X is called a [13Xsubobject classifier[113X if
+  for each monomorphism [23Xi : A \to S[123X, the morphism [23X\chi_i : S \to \Omega[123X is the
+  unique  morphism  such  that  [23X\chi_i  \circ  i  =  \mathrm{true}  \circ \ast[123X
+  determine a pullback diagram.[133X
+  
+  [1X1.2-2 SubobjectClassifier[101X
+  
+  [33X[1;0Y[29X[2XSubobjectClassifier[102X( [3XC[103X ) [32X attribute[133X
+  [6XReturns:[106X  [33X[0;10Yan object[133X
+  
+  [33X[0;0YThe  argument is a category [23XC[123X. The output is the subobject classifier object
+  [23X\Omega[123X of [23XC[123X.[133X
+  
+  [1X1.2-3 CartesianSquareOfSubobjectClassifier[101X
+  
+  [33X[1;0Y[29X[2XCartesianSquareOfSubobjectClassifier[102X( [3XC[103X ) [32X attribute[133X
+  [6XReturns:[106X  [33X[0;10Yan object[133X
+  
+  [33X[0;0YThe  argument  is  a  category  [23XC[123X. The output is the cartesian square of the
+  subobject classifier object [3X\Omega[103X of [23XC[123X.[133X
+  
+  [1X1.2-4 ClassifyingMorphismOfSubobject[101X
+  
+  [33X[1;0Y[29X[2XClassifyingMorphismOfSubobject[102X( [3Xm[103X ) [32X attribute[133X
+  [6XReturns:[106X  [33X[0;10Ya      morphism      in      [23X\mathrm{Hom}(     \mathrm{Target}(m),
+            \mathrm{SubobjectClassifier} )[123X[133X
+  
+  [33X[0;0YThe  argument  is  a  monomorphism  [23Xm  :  A \rightarrow S[123X. The output is its
+  classifying morphism [23X\chi_m : S \rightarrow \mathrm{SubobjectClassifier}[123X.[133X
+  
+  [1X1.2-5 ClassifyingMorphismOfSubobjectWithGivenSubobjectClassifier[101X
+  
+  [33X[1;0Y[29X[2XClassifyingMorphismOfSubobjectWithGivenSubobjectClassifier[102X( [3Xm[103X, [3Xomega[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ya      morphism      in      [23X\mathrm{Hom}(     \mathrm{Target}(m),
+            \mathrm{SubobjectClassifier} )[123X[133X
+  
+  [33X[0;0YThe  arguments  are  a  monomorphism  [23Xm  : A \rightarrow S[123X and the subobject
+  classifier   [23X\Omega[123X.   The   output  is  the  classifying  morphism  of  the
+  monomorphism [23X\chi_m : S \rightarrow \mathrm{SubobjectClassifier}[123X.[133X
+  
+  [1X1.2-6 SubobjectOfClassifyingMorphism[101X
+  
+  [33X[1;0Y[29X[2XSubobjectOfClassifyingMorphism[102X( [3Xchi[103X ) [32X attribute[133X
+  [6XReturns:[106X  [33X[0;10Ya monomorphism in [23X\mathrm{Hom}( A, S )[123X[133X
+  
+  [33X[0;0YThe  argument  is  a  classifying  morphism [23X\chi : S \rightarrow \Omega[123X. The
+  output  is  the  subobject  monomorphism  of the classifying morphism, [23Xm : A
+  \rightarrow S[123X.[133X
+  
+  [1X1.2-7 ListOfSubobjects[101X
+  
+  [33X[1;0Y[29X[2XListOfSubobjects[102X( [3XA[103X ) [32X attribute[133X
+  [6XReturns:[106X  [33X[0;10Ya list of monomorphisms into [23XA[123X.[133X
+  
+  [33X[0;0YThe argument is an object [3XA[103X. The output is a list of all subobjects of [3XA[103X.[133X
+  
+  
+  [1X1.3 [33X[0;0YTruth morphisms[133X[101X
+  
+  [1X1.3-1 TruthMorphismOfTrue[101X
+  
+  [33X[1;0Y[29X[2XTruthMorphismOfTrue[102X( [3XC[103X ) [32X attribute[133X
+  [6XReturns:[106X  [33X[0;10Ya     morphism     in    [23X\mathrm{Hom}(    \mathrm{TerminalObject},
+            \mathrm{SubobjectClassifier} )[123X[133X
+  
+  [33X[0;0YThe   argument   is   a  category  [23XC[123X.  The  output  is  the  truth  morphism
+  [23X\mathrm{true}:              \mathrm{TerminalObject}              \rightarrow
+  \mathrm{SubobjectClassifier}[123X.[133X
+  
+  [1X1.3-2 TruthMorphismOfTrueWithGivenObjects[101X
+  
+  [33X[1;0Y[29X[2XTruthMorphismOfTrueWithGivenObjects[102X( [3XT[103X, [3XOmega[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ya morphism in [23X\mathrm{Hom}( T, \Omega )[123X[133X
+  
+  [33X[0;0YThe  arguments  are  the  terminal  object of the category and the subobject
+  classifier.  The  output  is the truth morphism [23X\mathrm{true}: T \rightarrow
+  \Omega[123X.[133X
+  
+  [1X1.3-3 TruthMorphismOfFalse[101X
+  
+  [33X[1;0Y[29X[2XTruthMorphismOfFalse[102X( [3XC[103X ) [32X attribute[133X
+  [6XReturns:[106X  [33X[0;10Ya     morphism     in    [23X\mathrm{Hom}(    \mathrm{TerminalObject},
+            \mathrm{SubobjectClassifier} )[123X[133X
+  
+  [33X[0;0YThe   argument   is   a  category  [23XC[123X.  The  output  is  the  truth  morphism
+  [23X\mathrm{false}:              \mathrm{TerminalObject}             \rightarrow
+  \mathrm{SubobjectClassifier}[123X.[133X
+  
+  [1X1.3-4 TruthMorphismOfFalseWithGivenObjects[101X
+  
+  [33X[1;0Y[29X[2XTruthMorphismOfFalseWithGivenObjects[102X( [3XT[103X, [3XOmega[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ya morphism in [23X\mathrm{Hom}( T, \Omega )[123X[133X
+  
+  [33X[0;0YThe  arguments  are  the terminal object [3XT[103X of the category and the subobject
+  classifier  [3XOmega[103X.  The  output  is  the  truth  morphism  [23X\mathrm{false}: T
+  \rightarrow \Omega[123X.[133X
+  
+  [1X1.3-5 TruthMorphismOfNot[101X
+  
+  [33X[1;0Y[29X[2XTruthMorphismOfNot[102X( [3XC[103X ) [32X attribute[133X
+  [6XReturns:[106X  [33X[0;10Ya    morphism   in   [23X\mathrm{Hom}(   \mathrm{SubobjectClassifier},
+            \mathrm{SubobjectClassifier} )[123X[133X
+  
+  [33X[0;0YThe  argument  is  a  category  [23XC[123X.  The  output  is  the  truth endomorphism
+  [23X\mathrm{not}:            \mathrm{SubobjectClassifier}            \rightarrow
+  \mathrm{SubobjectClassifier}[123X.[133X
+  
+  [1X1.3-6 TruthMorphismOfNotWithGivenObjects[101X
+  
+  [33X[1;0Y[29X[2XTruthMorphismOfNotWithGivenObjects[102X( [3XOmega[103X, [3XOmega[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ya morphism in [23X\mathrm{Hom}( \Omega, \Omega )[123X[133X
+  
+  [33X[0;0YThe  arguments  are  a  subobject  classifier  [3XOmega[103X  as first and as second
+  argument.   The  output  is  the  truth  endomorphism  [23X\mathrm{not}:  \Omega
+  \rightarrow \Omega[123X.[133X
+  
+  [1X1.3-7 TruthMorphismOfAnd[101X
+  
+  [33X[1;0Y[29X[2XTruthMorphismOfAnd[102X( [3XC[103X ) [32X attribute[133X
+  [6XReturns:[106X  [33X[0;10Ya              morphism              in              [23X\mathrm{Hom}(
+            \mathrm{CartesianSquareOfSubobjectClassifier},
+            \mathrm{SubobjectClassifier} )[123X[133X
+  
+  [33X[0;0YThe argument is a category [23XC[123X. The output is the truth morphism [23X\mathrm{and}:
+  \mathrm{CartesianSquareOfSubobjectClassifier}                    \rightarrow
+  \mathrm{SubobjectClassifier}[123X.[133X
+  
+  [1X1.3-8 TruthMorphismOfAndWithGivenObjects[101X
+  
+  [33X[1;0Y[29X[2XTruthMorphismOfAndWithGivenObjects[102X( [3XOmega2[103X, [3XOmega[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ya morphism in [23X\mathrm{Hom}( \Omega^{\times 2}, \Omega )[123X[133X
+  
+  [33X[0;0YThe  arguments  are  the  cartesian  square  [3XOmega^{\times 2}[103X of a subobject
+  classifier [3XOmega[103X of the category and the subobject classifier. The output is
+  the truth morphism [23X\mathrm{and}: \Omega^{\times 2} \rightarrow \Omega[123X.[133X
+  
+  [1X1.3-9 TruthMorphismOfOr[101X
+  
+  [33X[1;0Y[29X[2XTruthMorphismOfOr[102X( [3XC[103X ) [32X attribute[133X
+  [6XReturns:[106X  [33X[0;10Ya              morphism              in              [23X\mathrm{Hom}(
+            \mathrm{CartesianSquareOfSubobjectClassifier},
+            \mathrm{SubobjectClassifier} )[123X[133X
+  
+  [33X[0;0YThe  argument is a category [23XC[123X. The output is the truth morphism [23X\mathrm{or}:
+  \mathrm{CartesianSquareOfSubobjectClassifier}                    \rightarrow
+  \mathrm{SubobjectClassifier}[123X.[133X
+  
+  [1X1.3-10 TruthMorphismOfOrWithGivenObjects[101X
+  
+  [33X[1;0Y[29X[2XTruthMorphismOfOrWithGivenObjects[102X( [3XOmega2[103X, [3XOmega[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ya morphism in [23X\mathrm{Hom}( \Omega^{\times 2}, \Omega )[123X[133X
+  
+  [33X[0;0YThe  arguments  are  the  cartesian  square  [3XOmega^{\times 2}[103X of a subobject
+  classifier [3XOmega[103X of the category and the subobject classifier. The output is
+  the truth morphism [23X\mathrm{or}: \Omega^{\times 2} \rightarrow \Omega[123X.[133X
+  
+  [1X1.3-11 TruthMorphismOfImplies[101X
+  
+  [33X[1;0Y[29X[2XTruthMorphismOfImplies[102X( [3XC[103X ) [32X attribute[133X
+  [6XReturns:[106X  [33X[0;10Ya              morphism              in              [23X\mathrm{Hom}(
+            \mathrm{CartesianSquareOfSubobjectClassifier},
+            \mathrm{SubobjectClassifier} )[123X[133X
+  
+  [33X[0;0YThe   argument   is   a  category  [23XC[123X.  The  output  is  the  truth  morphism
+  [23X\mathrm{implies}:  \mathrm{CartesianSquareOfSubobjectClassifier} \rightarrow
+  \mathrm{SubobjectClassifier}[123X.[133X
+  
+  [1X1.3-12 TruthMorphismOfImpliesWithGivenObjects[101X
+  
+  [33X[1;0Y[29X[2XTruthMorphismOfImpliesWithGivenObjects[102X( [3XOmega2[103X, [3XOmega[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ya morphism in [23X\mathrm{Hom}( \Omega^{\times 2}, \Omega )[123X[133X
+  
+  [33X[0;0YThe  arguments  are  the  cartesian  square  [3XOmega^{\times 2}[103X of a subobject
+  classifier [3XOmega[103X of the category and the subobject classifier. The output is
+  the truth morphism [23X\mathrm{implies}: \Omega^{\times 2} \rightarrow \Omega[123X.[133X
+  
+  
+  [1X1.4 [33X[0;0YPower object[133X[101X
+  
+  [1X1.4-1 PowerObject[101X
+  
+  [33X[1;0Y[29X[2XPowerObject[102X( [3Xa[103X ) [32X attribute[133X
+  [6XReturns:[106X  [33X[0;10Yan object[133X
+  
+  [33X[0;0YThe argument is an object [3Xa[103X. The output is the power object [23XP(a)[123X of [3Xa[103X.[133X
+  
+  [1X1.4-2 PowerObjectFunctorial[101X
+  
+  [33X[1;0Y[29X[2XPowerObjectFunctorial[102X( [3Xf[103X ) [32X attribute[133X
+  [6XReturns:[106X  [33X[0;10Ya     morphism     in    [23X\mathrm{Hom}(    \mathrm{PowerObject}(b),
+            \mathrm{PowerObject}(a) )[123X[133X
+  
+  [33X[0;0YThe  argument  is  a morphism [3Xf[103X[23X:a \to b[123X. The output is the power morphism of
+  [23XP(f): P(b) \to P(a)[123X.[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XLoadPackage( "FinSetsForCAP" );[127X[104X
+    [4X[28Xtrue[128X[104X
+    [4X[25Xgap>[125X [27Xa := FinSet( 3 );[127X[104X
+    [4X[28X|3|[128X[104X
+    [4X[25Xgap>[125X [27Xb := FinSet( 4 );[127X[104X
+    [4X[28X|4|[128X[104X
+    [4X[25Xgap>[125X [27Xf := MapOfFinSets( a, [ 0, 1, 1 ], b );[127X[104X
+    [4X[28X|3| → |4|[128X[104X
+    [4X[25Xgap>[125X [27XPf := PowerObjectFunctorial( f );[127X[104X
+    [4X[28X|16| → |8|[128X[104X
+    [4X[25Xgap>[125X [27XDisplay( Pf );[127X[104X
+    [4X[28X{ 0,..., 15 } ⱶ[ 0, 1, 6, 7, 0, 1, 6, 7, 0, 1, 6, 7, 0, 1, 6, 7 ]→ { 0,..., 7 }[128X[104X
+  [4X[32X[104X
+  
+  [1X1.4-3 PowerObjectFunctorialWithGivenPowerObjects[101X
+  
+  [33X[1;0Y[29X[2XPowerObjectFunctorialWithGivenPowerObjects[102X( [3XPb[103X, [3Xf[103X, [3XPa[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ya morphism in [23X\mathrm{Hom}( Pb, Pa )[123X[133X
+  
+  [33X[0;0YThe  arguments  are  an object [3XPb[103X, a morphism [23Xf:a \to b[123X, and object [3XPa[103X, such
+  that [3XPa[103X[23X= P(a)[123X and [3XPb[103X[23X= P(b)[123X. The output is the power morphism of [23XP(f): Pb \to
+  Pa[123X.[133X
+  
+  [1X1.4-4 PowerObjectRightEvaluationMorphism[101X
+  
+  [33X[1;0Y[29X[2XPowerObjectRightEvaluationMorphism[102X( [3Xa[103X ) [32X attribute[133X
+  [6XReturns:[106X  [33X[0;10Ya  morphism  in  [23X\mathrm{Hom}(  a  \times \mathrm{PowerObject}(a),
+            \Omega )[123X[133X
+  
+  [33X[0;0YThe argument is an object [3Xa[103X. The output is the power object right evaluation
+  morphism  of  [23X\epsilon_a:  a  \times  P(a)  \to  \Omega[123X, where [23X\Omega[123X is the
+  subobject classifier of [10XCapCategory[110X([3Xa[103X).[133X
+  
+  [1X1.4-5 PowerObjectRightEvaluationMorphismWithGivenObjects[101X
+  
+  [33X[1;0Y[29X[2XPowerObjectRightEvaluationMorphismWithGivenObjects[102X( [3XaxPa[103X, [3Xa[103X, [3XOmega[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ya morphism in [23X\mathrm{Hom}( axPa, Omega )[123X[133X
+  
+  [33X[0;0YThe  arguments  are  three  objects  [3XPa_xa[103X,  [3Xa[103X, and [3XOmega[103X, such that [3XaxPa[103X[23X= a
+  \times P(a)[123X and [3XOmega[103X the subobject classifier of [10XCapCategory[110X([3Xa[103X). The output
+  is the power object right evaluation morphism of [23X\epsilon_a:[123X [3XaxPa[103X [23X\to[123X [3XOmega[103X.[133X
+  
+  [1X1.4-6 PowerObjectLeftEvaluationMorphism[101X
+  
+  [33X[1;0Y[29X[2XPowerObjectLeftEvaluationMorphism[102X( [3Xa[103X ) [32X attribute[133X
+  [6XReturns:[106X  [33X[0;10Ya  morphism  in  [23X\mathrm{Hom}(  \mathrm{PowerObject}(a)  \times a,
+            \Omega )[123X[133X
+  
+  [33X[0;0YThe  argument is an object [3Xa[103X. The output is the power object left evaluation
+  morphism  of  [23X\epsilon_a:  P(a)  \times  a  \to  \Omega[123X, where [23X\Omega[123X is the
+  subobject classifier of [10XCapCategory[110X([3Xa[103X).[133X
+  
+  [1X1.4-7 PowerObjectLeftEvaluationMorphismWithGivenObjects[101X
+  
+  [33X[1;0Y[29X[2XPowerObjectLeftEvaluationMorphismWithGivenObjects[102X( [3XPa_xa[103X, [3Xa[103X, [3XOmega[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ya morphism in [23X\mathrm{Hom}( Pa_xa, Omega )[123X[133X
+  
+  [33X[0;0YThe  arguments  are three objects [3XPa_xa[103X, [3Xa[103X, and [3XOmega[103X, such that [3XPa_xa[103X[23X= P(a)
+  \times a[123X and [3XOmega[103X the subobject classifier of [10XCapCategory[110X([3Xa[103X). The output is
+  the power object left evaluation morphism of [23X\epsilon_a:[123X [3XPa_xa[103X [23X\to[123X [3XOmega[103X.[133X
+  
+  [1X1.4-8 PRightTransposeMorphism[101X
+  
+  [33X[1;0Y[29X[2XPRightTransposeMorphism[102X( [3Xa[103X, [3Xb[103X, [3Xf[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ya morphism in [23X\mathrm{Hom}( b, P(a) )[123X[133X
+  
+  [33X[0;0YThe  arguments  are  two  objects [3Xa[103X, [3Xb[103X, a morphism [3Xf[103X: [3Xa[103X [23X\times[123X [3Xb[103X [23X\to \Omega[123X,
+  where  [23X\Omega[123X  is  the subobject classifier of [10XCapCategory[110X([3Xf[103X). The output is
+  the [23XP[123X-right-transpose morphism [3Xb[103X [23X\to P(a)[123X, where [23XP(a) =[123X [10XPowerObject[110X( [3Xa[103X ).[133X
+  
+  [1X1.4-9 PRightTransposeMorphismWithGivenRange[101X
+  
+  [33X[1;0Y[29X[2XPRightTransposeMorphismWithGivenRange[102X( [3Xa[103X, [3Xb[103X, [3Xf[103X, [3XPa[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ya morphism in [23X\mathrm{Hom}( b, Pa )[123X[133X
+  
+  [33X[0;0YThe arguments are two objects [3Xa[103X, [3Xb[103X, a morphism [3Xf[103X: [3Xa[103X [23X\times[123X [3Xb[103X [23X\to \Omega[123X, and
+  an object [3XPa[103X, where [23X\Omega[123X is the subobject classifier of [10XCapCategory[110X([3Xf[103X) and
+  [3XPa[103X  =  [10XPowerObject[110X(  [3Xa[103X ). The output is the [23XP[123X-right-transpose morphism [3Xb[103X [23X\to[123X
+  [3XPa[103X.[133X
+  
+  [1X1.4-10 PLeftTransposeMorphism[101X
+  
+  [33X[1;0Y[29X[2XPLeftTransposeMorphism[102X( [3Xa[103X, [3Xb[103X, [3Xf[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ya morphism in [23X\mathrm{Hom}( a, P(b) )[123X[133X
+  
+  [33X[0;0YThe  arguments  are  two  objects [3Xa[103X, [3Xb[103X, a morphism [3Xf[103X: [3Xa[103X [23X\times[123X [3Xb[103X [23X\to \Omega[123X,
+  where  [23X\Omega[123X  is  the subobject classifier of [10XCapCategory[110X([3Xf[103X). The output is
+  the [23XP[123X-left-transpose morphism [3Xa[103X [23X\to P(b)[123X, where [23XP(b) =[123X [10XPowerObject[110X( [3Xb[103X ).[133X
+  
+  [1X1.4-11 PLeftTransposeMorphismWithGivenRange[101X
+  
+  [33X[1;0Y[29X[2XPLeftTransposeMorphismWithGivenRange[102X( [3Xa[103X, [3Xb[103X, [3Xf[103X, [3XPb[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ya morphism in [23X\mathrm{Hom}( a, Pb )[123X[133X
+  
+  [33X[0;0YThe arguments are two objects [3Xa[103X, [3Xb[103X, a morphism [3Xf[103X: [3Xa[103X [23X\times[123X [3Xb[103X [23X\to \Omega[123X, and
+  an object [3XPb[103X, where [23X\Omega[123X is the subobject classifier of [10XCapCategory[110X([3Xf[103X) and
+  [3XPb[103X = [10XPowerObject[110X( [3Xb[103X ). The output is the [23XP[123X-left-transpose morphism [3Xa[103X [23X\to[123X [3XPb[103X.[133X
+  
+  [1X1.4-12 UpperSegmentOfRelation[101X
+  
+  [33X[1;0Y[29X[2XUpperSegmentOfRelation[102X( [3Xa[103X, [3Xb[103X, [3Xmu[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ya morphism in [23X\mathrm{Hom}( a, \mathrm{PowerObject}( b ) )[123X[133X
+  
+  [33X[0;0YThe  arguments are two objects [3Xa[103X, [3Xb[103X in a category [23XC[123X and a monomorphism [3Xmu[103X[23X: r
+  \hookrightarrow  a \times b[123X defining a relation on [23Xa \times b[123X. The output is
+  the  upper segment of the relation which is a morphism [23Xa \to Pb[123X given by the
+  adjunction, where [23XPb[123X := [10XPowerObject[110X( [3Xb[103X ) is the the power object of [3Xb[103X.[133X
+  
+  [1X1.4-13 UpperSegmentOfRelationWithGivenRange[101X
+  
+  [33X[1;0Y[29X[2XUpperSegmentOfRelationWithGivenRange[102X( [3Xa[103X, [3Xb[103X, [3Xmu[103X, [3XPb[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ya morphism in [23X\mathrm{Hom}( a, Pb )[123X[133X
+  
+  [33X[0;0YThe  arguments  are  two  objects [3Xa[103X, [3Xb[103X in a category [23XC[123X, a monomorphism [3Xmu[103X[23X: r
+  \hookrightarrow  a \times b[123X defining a relation on [23Xa \times b[123X, and the power
+  object  [3XPb[103X  := [10XPowerObject[110X( [3Xb[103X ) of [3Xb[103X. The output is the upper segment of the
+  relation which is a morphism [23Xa \to Pb[123X given by the adjunction.[133X
+  
+  [1X1.4-14 LowerSegmentOfRelation[101X
+  
+  [33X[1;0Y[29X[2XLowerSegmentOfRelation[102X( [3Xa[103X, [3Xb[103X, [3Xmu[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ya morphism in [23X\mathrm{Hom}( b, \mathrm{PowerObject}( a ) )[123X[133X
+  
+  [33X[0;0YThe  arguments  are two objects [3Xa[103X, [3Xb[103X in a category [23XC[123X and a monomorphism [3Xmu[103X[23X:r
+  \hookrightarrow  a \times b[123X defining a relation on [23Xa \times b[123X. The output is
+  the  lower segment of the relation which is a morphism [23Xb \to Pa[123X given by the
+  adjunction, where [23XPa[123X := [10XPowerObject[110X( [3Xa[103X ) is the the power object of [3Xa[103X.[133X
+  
+  [1X1.4-15 LowerSegmentOfRelationWithGivenRange[101X
+  
+  [33X[1;0Y[29X[2XLowerSegmentOfRelationWithGivenRange[102X( [3Xa[103X, [3Xb[103X, [3Xmu[103X, [3XPa[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ya morphism in [23X\mathrm{Hom}( b, Pa )[123X[133X
+  
+  [33X[0;0YThe  arguments  are  two  objects  [3Xa[103X, [3Xb[103X in a category [23XC[123X, a monomorphism [3Xmu[103X[23X:r
+  \hookrightarrow  a \times b[123X defining a relation on [23Xa \times b[123X, and the power
+  object  [3XPa[103X  := [10XPowerObject[110X( [3Xa[103X ) of [3Xa[103X. The output is the lower segment of the
+  relation which is a morphism [23Xb \to Pa[123X given by the adjunction.[133X
+  
+  [1X1.4-16 SingletonMorphism[101X
+  
+  [33X[1;0Y[29X[2XSingletonMorphism[102X( [3Xa[103X ) [32X attribute[133X
+  [6XReturns:[106X  [33X[0;10Ya morphism in [23X\mathrm{Hom}( a, \mathrm{PowerObject}(a) )[123X[133X
+  
+  [33X[0;0YThe  argument is an object [3Xa[103X. The output is the singleton morphism from [3Xa[103X to
+  the power object [23X\mathrm{PowerObject}(a)[123X.[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XLoadPackage( "FinSetsForCAP" );[127X[104X
+    [4X[28Xtrue[128X[104X
+    [4X[25Xgap>[125X [27XsFinSets := SkeletalCategoryOfFiniteSets( : no_precompiled_code := true );[127X[104X
+    [4X[28XSkeletalFinSets[128X[104X
+    [4X[25Xgap>[125X [27Xa := BigInt( 3 ) / sFinSets;[127X[104X
+    [4X[28X|3|[128X[104X
+    [4X[25Xgap>[125X [27Xsa := SingletonMorphism( a );[127X[104X
+    [4X[28X|3| ↪ |8|[128X[104X
+    [4X[25Xgap>[125X [27XDisplay( sa );[127X[104X
+    [4X[28X{ 0, 1, 2 } ⱶ[ 1, 2, 4 ]→ { 0,..., 7 }[128X[104X
+    [4X[25Xgap>[125X [27Xsa = UpperSegmentOfRelation( a, a, CartesianDiagonal( a, 2 ) );[127X[104X
+    [4X[28Xtrue[128X[104X
+    [4X[25Xgap>[125X [27Xsa = LowerSegmentOfRelation( a, a, CartesianDiagonal( a, 2 ) );[127X[104X
+    [4X[28Xtrue[128X[104X
+  [4X[32X[104X
+  
+  [1X1.4-17 SingletonMorphismWithGivenPowerObject[101X
+  
+  [33X[1;0Y[29X[2XSingletonMorphismWithGivenPowerObject[102X( [3Xa[103X, [3XPa[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ya morphism in [23X\mathrm{Hom}( a, Pa )[123X[133X
+  
+  [33X[0;0YThe  arguments  are an object [3Xa[103X and an object [3XPa[103X which is equal to the power
+  object  [23X\mathrm{PowerObject}(a)[123X. The output is the singleton morphism from [3Xa[103X
+  to [3XPa[103X.[133X
+  
+  [1X1.4-18 IsomorphismOntoCartesianSquareOfPowerObject[101X
+  
+  [33X[1;0Y[29X[2XIsomorphismOntoCartesianSquareOfPowerObject[102X( [3Xa[103X ) [32X attribute[133X
+  [6XReturns:[106X  [33X[0;10Ya    morphism    in    [23X\mathrm{Hom}(    \mathrm{Exponential}(   a,
+            \mathrm{CartesianSquareOfSubobjectClassifier}(      C     )     ),
+            \mathrm{DirectProduct}(                   \mathrm{PowerObject}(a),
+            \mathrm{PowerObject}(a) ) )[123X[133X
+  
+  [33X[0;0YThe  argument  is an object [3Xa[103X in a category [23XC[123X. The output is the isomorphism
+  [23X\mathrm{Exponential}(  a, \mathrm{CartesianSquareOfSubobjectClassifier}( C )
+  )      \rightarrow      \mathrm{DirectProduct}(     \mathrm{PowerObject}(a),
+  \mathrm{PowerObject}(a) )[123X.[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XLoadPackage( "FinSetsForCAP" );[127X[104X
+    [4X[28Xtrue[128X[104X
+    [4X[25Xgap>[125X [27Xa := FinSet( 2 );[127X[104X
+    [4X[28X|2|[128X[104X
+    [4X[25Xgap>[125X [27Xia := IsomorphismOntoCartesianSquareOfPowerObject( a );[127X[104X
+    [4X[28X|16| ⭇ |16|[128X[104X
+    [4X[25Xgap>[125X [27XDisplay( ia );[127X[104X
+    [4X[28X{ 0,..., 15 }\[128X[104X
+    [4X[28X ⱶ[ 0, 1, 4, 5, 2, 3, 6, 7, 8, 9, 12, 13, 10, 11, 14, 15 ]→ { 0,..., 15 }[128X[104X
+  [4X[32X[104X
+  
+  [1X1.4-19 IsomorphismOntoCartesianSquareOfPowerObjectWithGivenObjects[101X
+  
+  [33X[1;0Y[29X[2XIsomorphismOntoCartesianSquareOfPowerObjectWithGivenObjects[102X( [3XExp_a_Omega2[103X, [3Xa[103X, [3XPaxPa[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ya morphism in [23X\mathrm{Hom}( Exp\_a\_Omega2, PaxPa )[123X[133X
+  
+  [33X[0;0YThe  arguments  are an object the exponential [3XExp_a_Omega2[103X = [10XExponential[110X( [3Xa[103X,
+  [10XCartesianSquareOfSubobjectClassifier[110X ), an object [3Xa[103X in a category [23XC[123X, and the
+  cartesian  squre  [3XPaxPa[103X  of the power object [10XPowerObject[110X( [3Xa[103X ). The output is
+  the isomorphism [23XExp\_a\_Omega2 \stackrel{\sim}{\rightarrow} PaxPa[123X[133X
+  
+  [1X1.4-20 IntersectWithPreimagesWithGivenObjects[101X
+  
+  [33X[1;0Y[29X[2XIntersectWithPreimagesWithGivenObjects[102X( [3XPAxB[103X, [3Xf[103X, [3XPA[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ya morphism [23X\mathrm{Hom}( PAxB, PA )[123X[133X
+  
+  [33X[0;0YThe  input  is the direct product [3XPAxB[103X = [3XPA[103X [23X\times B[123X, a morphism [3Xf[103X: [23XA \to B[123X,
+  and  the  power  object [3XPA[103X = [10XPowerObject[110X([23XA[123X). The output is the morphism [3XPAxB[103X
+  [23X\rightarrow[123X [3XPA[103X, [23X(T, b) \mapsto T \cap f^{-1}(b)[123X.[133X
+  
+  [1X1.4-21 EmbeddingOfRelativePowerObject[101X
+  
+  [33X[1;0Y[29X[2XEmbeddingOfRelativePowerObject[102X( [3Xf[103X ) [32X attribute[133X
+  [6XReturns:[106X  [33X[0;10Ya monomorphism [23X\mathrm{Hom}( P_fa, Pa \times b )[123X[133X
+  
+  [33X[0;0YThe  input  is  a  morphism  [3Xf[103X:  [23Xa \to b[123X. The output is the embedding of the
+  relative  power  object  [23XP_fa  \hookrightarrow  Pa  \times  b[123X,  where  [23XPa[123X  =
+  [10XPowerObject[110X([23Xa[123X).[133X
+  
+  [1X1.4-22 RelativePowerObjectFibrationMorphism[101X
+  
+  [33X[1;0Y[29X[2XRelativePowerObjectFibrationMorphism[102X( [3Xf[103X ) [32X attribute[133X
+  [6XReturns:[106X  [33X[0;10Ya monomorphism [23X\mathrm{Hom}( P_fa, b )[123X[133X
+  
+  [33X[0;0YThe  input  is  a  morphism [3Xf[103X: [23Xa \to b[123X. The output is the fibration morphism
+  [23XP_f:  P_fa  \rightarrow \times b[123X, where is [23XP_fa[123X the relative power object of
+  [3Xf[103X.[133X
+  
+  [1X1.4-23 RelativePowerObjectLeftEvaluationMorphism[101X
+  
+  [33X[1;0Y[29X[2XRelativePowerObjectLeftEvaluationMorphism[102X( [3Xf[103X ) [32X attribute[133X
+  [6XReturns:[106X  [33X[0;10Ya monomorphism [23X\mathrm{Hom}( P_fa \times a, \Omega \times b )[123X[133X
+  
+  [33X[0;0YThe  input  is  a morphism [3Xf[103X: [23Xa \to b[123X. The output is the evaluation morphism
+  [23XP_fa  \times a \rightarrow \Omega \times b[123X, where [23XP_fa[123X is the relative power
+  object of [3Xf[103X.[133X
+  
+  [1X1.4-24 RightFiberMorphism[101X
+  
+  [33X[1;0Y[29X[2XRightFiberMorphism[102X( [3Xb[103X, [3Xc[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ya morphism in [23X\mathrm{Hom}( c \times P(b \times c), P(b) )[123X[133X
+  
+  [33X[0;0YThe  arguments  are  two  objects  [3Xb[103X, [3Xc[103X. The output is the morphism [3Xc[103X [23X\times[123X
+  [10XPowerObject[110X(b  \times  c)  [23X\to[123X  [10XPowerObject[110X( [3Xb[103X ) that for a given relation [23XR
+  \subseteq[123X  [3Xb[103X [23X\times[123X [3Xc[103X and an element [23Xy[123X in the base [3Xc[103X computes the fiber over
+  [23Xy[123X as subset of [3Xb[103X.[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XLoadPackage( "FinSetsForCAP", false );[127X[104X
+    [4X[28Xtrue[128X[104X
+    [4X[25Xgap>[125X [27Xa := FinSet( 3 );[127X[104X
+    [4X[28X|3|[128X[104X
+    [4X[25Xgap>[125X [27Xb := FinSet( 2 );[127X[104X
+    [4X[28X|2|[128X[104X
+    [4X[25Xgap>[125X [27Xright := RightFiberMorphism( a, b );[127X[104X
+    [4X[28X|128| → |8|[128X[104X
+  [4X[32X[104X
+  
+  [1X1.4-25 RightFiberMorphismWithGivenObjects[101X
+  
+  [33X[1;0Y[29X[2XRightFiberMorphismWithGivenObjects[102X( [3XcxPbxc[103X, [3Xb[103X, [3Xc[103X, [3XPb[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ya morphism in [23X\mathrm{Hom}( cxPbxc, Pb )[123X[133X
+  
+  [33X[0;0YThe arguments are four objects [3XcxPbxc[103X, [3Xb[103X, [3Xc[103X, [3XPb[103X, where [3XcxPbxc[103X = [23Xc \times P(b
+  \times  c)[123X  and [3XPb[103X = [10XPowerObject[110X( [3Xb[103X ). The output is the morphism that for a
+  given  relation  [23XR  \subseteq[123X  [3Xb[103X  [23X\times[123X  [3Xc[103X  and  an element [23Xy[123X in the base [3Xc[103X
+  computes the fiber over [23Xy[123X as subset of [3Xb[103X.[133X
+  
+  [1X1.4-26 LeftFiberMorphism[101X
+  
+  [33X[1;0Y[29X[2XLeftFiberMorphism[102X( [3Xb[103X, [3Xc[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ya morphism in [23X\mathrm{Hom}( P(b \times c) \times b, P(c) )[123X[133X
+  
+  [33X[0;0YThe arguments are two objects [3Xb[103X, [3Xc[103X. The output is the morphism [10XPowerObject[110X(b
+  \times  c)  [23X\times[123X  [3Xb[103X  [23X\to[123X  [10XPowerObject[110X(  [3Xc[103X  )  that  for a given relation [23XR
+  \subseteq[123X  [3Xb[103X [23X\times[123X [3Xc[103X and an element [23Xx[123X in the base [3Xb[103X computes the fiber over
+  [23Xx[123X as subset of [3Xc[103X.[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XLoadPackage( "FinSetsForCAP", false );[127X[104X
+    [4X[28Xtrue[128X[104X
+    [4X[25Xgap>[125X [27Xa := FinSet( 2 );[127X[104X
+    [4X[28X|2|[128X[104X
+    [4X[25Xgap>[125X [27Xb := FinSet( 3 );[127X[104X
+    [4X[28X|3|[128X[104X
+    [4X[25Xgap>[125X [27Xleft := LeftFiberMorphism( a, b );[127X[104X
+    [4X[28X|128| → |8|[128X[104X
+  [4X[32X[104X
+  
+  [1X1.4-27 LeftFiberMorphismWithGivenObjects[101X
+  
+  [33X[1;0Y[29X[2XLeftFiberMorphismWithGivenObjects[102X( [3XPbxc_xb[103X, [3Xb[103X, [3Xc[103X, [3XPc[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ya morphism in [23X\mathrm{Hom}( Pbxc_xb, Pc )[123X[133X
+  
+  [33X[0;0YThe arguments are four objects [3XPbxc_xb[103X, [3Xb[103X, [3Xc[103X, [3XPc[103X, where [3XPbxc_xb[103X = [23XP(b \times
+  c) \times b[123X and [3XPc[103X = [10XPowerObject[110X( [3Xc[103X ). The output is the morphism that for a
+  given  relation  [23XR  \subseteq[123X  [3Xb[103X  [23X\times[123X  [3Xc[103X  and  an element [23Xx[123X in the base [3Xb[103X
+  computes the fiber over [23Xx[123X as subset of [3Xc[103X.[133X
+  
+  [1X1.4-28 SingletonSupportOfRelationsWithGivenObjects[101X
+  
+  [33X[1;0Y[29X[2XSingletonSupportOfRelationsWithGivenObjects[102X( [3XPbxc[103X, [3Xb[103X, [3Xc[103X, [3XPb[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ya morphism in [23X\mathrm{Hom}( Pbxc, Pb )[123X[133X
+  
+  [33X[0;0YReturn  the  morphism  that  for  a  given  relation  [23XR \subseteq[123X [3Xb[103X [23X\times[123X [3Xc[103X
+  computes the subset of [3Xb[103X over which [23XR[123X is a singleton.[133X
+  
+  
+  [1X1.5 [33X[0;0YRelative truth morphisms[133X[101X
+  
+  [1X1.5-1 RelativeTruthMorphismOfTrue[101X
+  
+  [33X[1;0Y[29X[2XRelativeTruthMorphismOfTrue[102X( [3Xa[103X ) [32X attribute[133X
+  [6XReturns:[106X  [33X[0;10Ya     morphism     in    [23X\mathrm{Hom}(    \mathrm{TerminalObject},
+            \mathrm{PowerObect}( a ) )[123X[133X
+  
+  [33X[0;0YThe  argument  is  an  object  [3Xa[103X in a category [23XC[123X. The output is the relative
+  truth    morphism    [23X\mathrm{true}:    \mathrm{TerminalObject}   \rightarrow
+  \mathrm{PowerObject}( a )[123X.[133X
+  
+  [1X1.5-2 RelativeTruthMorphismOfTrueWithGivenObjects[101X
+  
+  [33X[1;0Y[29X[2XRelativeTruthMorphismOfTrueWithGivenObjects[102X( [3XT[103X, [3Xa[103X, [3XPa[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ya morphism in [23X\mathrm{Hom}( T, Pa )[123X[133X
+  
+  [33X[0;0YThe  arguments  are  the terminal object of the category [23XC[123X, an object [3Xa[103X, and
+  the  power  object  [3XPa[103X  of  [3Xa[103X.  The  output  is  the relative truth morphism
+  [23X\mathrm{true}: T \rightarrow Pa[123X.[133X
+  
+  [1X1.5-3 RelativeTruthMorphismOfFalse[101X
+  
+  [33X[1;0Y[29X[2XRelativeTruthMorphismOfFalse[102X( [3Xa[103X ) [32X attribute[133X
+  [6XReturns:[106X  [33X[0;10Ya     morphism     in    [23X\mathrm{Hom}(    \mathrm{TerminalObject},
+            \mathrm{PowerObect}( a ) )[123X[133X
+  
+  [33X[0;0YThe  argument  is  an  object  [3Xa[103X in a category [23XC[123X. The output is the relative
+  truth    morphism    [23X\mathrm{false}:   \mathrm{TerminalObject}   \rightarrow
+  \mathrm{PowerObject}( a )[123X.[133X
+  
+  [1X1.5-4 RelativeTruthMorphismOfFalseWithGivenObjects[101X
+  
+  [33X[1;0Y[29X[2XRelativeTruthMorphismOfFalseWithGivenObjects[102X( [3XT[103X, [3Xa[103X, [3XPa[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ya morphism in [23X\mathrm{Hom}( T, Pa )[123X[133X
+  
+  [33X[0;0YThe  arguments  are  the terminal object of the category [23XC[123X, an object [3Xa[103X, and
+  the  power  object  [3XPa[103X  of  [3Xa[103X.  The  output  is  the relative truth morphism
+  [23X\mathrm{false}: T \rightarrow Pa[123X.[133X
+  
+  [1X1.5-5 RelativeTruthMorphismOfNot[101X
+  
+  [33X[1;0Y[29X[2XRelativeTruthMorphismOfNot[102X( [3Xa[103X ) [32X attribute[133X
+  [6XReturns:[106X  [33X[0;10Ya   morphism   in   [23X\mathrm{Hom}(   \mathrm{PowerObject}(   a   ),
+            \mathrm{PowerObect}( a ) )[123X[133X
+  
+  [33X[0;0YThe  argument  is  an  object  [3Xa[103X in a category [23XC[123X. The output is the relative
+  truth  endomorphism  [23X\mathrm{not}:  \mathrm{PowerObject}(  a  )  \rightarrow
+  \mathrm{PowerObject}( a )[123X.[133X
+  
+  [1X1.5-6 RelativeTruthMorphismOfNotWithGivenObjects[101X
+  
+  [33X[1;0Y[29X[2XRelativeTruthMorphismOfNotWithGivenObjects[102X( [3XPa[103X, [3Xa[103X, [3XPa[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ya morphism in [23X\mathrm{Hom}( Pa, Pa )[123X[133X
+  
+  [33X[0;0YThe arguments are the power object [3XPa[103X of [3Xa[103X, the object [3Xa[103X, and [3XPa[103X. The output
+  is the relative truth endomorphism [23X\mathrm{not}: Pa \rightarrow Pa[123X.[133X
+  
+  [1X1.5-7 RelativeTruthMorphismOfAnd[101X
+  
+  [33X[1;0Y[29X[2XRelativeTruthMorphismOfAnd[102X( [3Xa[103X ) [32X attribute[133X
+  [6XReturns:[106X  [33X[0;10Ya  morphism  in  [23X\mathrm{Hom}(  \mathrm{PowerObject}(  a  ) \times
+            \mathrm{PowerObject}( a ), \mathrm{PowerObject}( a ) )[123X[133X
+  
+  [33X[0;0YThe  argument  is  an  object  [3Xa[103X in a category [23XC[123X. The output is the relative
+  truth    morphism    [23X\mathrm{and}:    \mathrm{PowerObject}(   a   )   \times
+  \mathrm{PowerObject}( a ) \rightarrow \mathrm{PowerObject}( a )[123X.[133X
+  
+  [1X1.5-8 RelativeTruthMorphismOfAndWithGivenObjects[101X
+  
+  [33X[1;0Y[29X[2XRelativeTruthMorphismOfAndWithGivenObjects[102X( [3XPaxPa[103X, [3Xa[103X, [3XPa[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ya morphism in [23X\mathrm{Hom}( PaxPa, Pa )[123X[133X
+  
+  [33X[0;0YThe  arguments  are  the cartesian square [3XPaxPa[103X of the power object [3XPa[103X of [3Xa[103X,
+  the   object   [3Xa[103X,  and  [3XPa[103X.  The  output  is  the  relative  truth  morphism
+  [23X\mathrm{and}: PaxPa \rightarrow Pa[123X.[133X
+  
+  [1X1.5-9 RelativeTruthMorphismOfOr[101X
+  
+  [33X[1;0Y[29X[2XRelativeTruthMorphismOfOr[102X( [3Xa[103X ) [32X attribute[133X
+  [6XReturns:[106X  [33X[0;10Ya  morphism  in  [23X\mathrm{Hom}(  \mathrm{PowerObject}(  a  ) \times
+            \mathrm{PowerObject}( a ), \mathrm{PowerObject}( a ) )[123X[133X
+  
+  [33X[0;0YThe  argument  is  an  object  [3Xa[103X in a category [23XC[123X. The output is the relative
+  truth    morphism    [23X\mathrm{or}:    \mathrm{PowerObject}(    a   )   \times
+  \mathrm{PowerObject}( a ) \rightarrow \mathrm{PowerObject}( a )[123X.[133X
+  
+  [1X1.5-10 RelativeTruthMorphismOfOrWithGivenObjects[101X
+  
+  [33X[1;0Y[29X[2XRelativeTruthMorphismOfOrWithGivenObjects[102X( [3XPaxPa[103X, [3Xa[103X, [3XPa[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ya morphism in [23X\mathrm{Hom}( PaxPa, Pa )[123X[133X
+  
+  [33X[0;0YThe  arguments  are  the cartesian square [3XPaxPa[103X of the power object [3XPa[103X of [3Xa[103X,
+  the object [3Xa[103X, and [3XPa[103X. The output is the relative truth morphism [23X\mathrm{or}:
+  PaxPa \rightarrow Pa[123X.[133X
+  
+  [1X1.5-11 RelativeTruthMorphismOfImplies[101X
+  
+  [33X[1;0Y[29X[2XRelativeTruthMorphismOfImplies[102X( [3Xa[103X ) [32X attribute[133X
+  [6XReturns:[106X  [33X[0;10Ya  morphism  in  [23X\mathrm{Hom}(  \mathrm{PowerObject}(  a  ) \times
+            \mathrm{PowerObject}( a ), \mathrm{PowerObject}( a ) )[123X[133X
+  
+  [33X[0;0YThe  argument  is  an  object  [3Xa[103X in a category [23XC[123X. The output is the relative
+  truth   morphism   [23X\mathrm{implies}:   \mathrm{PowerObject}(   a   )  \times
+  \mathrm{PowerObject}( a ) \rightarrow \mathrm{PowerObject}( a )[123X.[133X
+  
+  [1X1.5-12 RelativeTruthMorphismOfImpliesWithGivenObjects[101X
+  
+  [33X[1;0Y[29X[2XRelativeTruthMorphismOfImpliesWithGivenObjects[102X( [3XPaxPa[103X, [3Xa[103X, [3XPa[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ya morphism in [23X\mathrm{Hom}( PaxPa, Pa )[123X[133X
+  
+  [33X[0;0YThe  arguments  are  the cartesian square [3XPaxPa[103X of the power object [3XPa[103X of [3Xa[103X,
+  the   object   [3Xa[103X,  and  [3XPa[103X.  The  output  is  the  relative  truth  morphism
+  [23X\mathrm{implies}: PaxPa \rightarrow Pa[123X.[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XLoadPackage( "FinSetsForCAP" );[127X[104X
+    [4X[28Xtrue[128X[104X
+    [4X[25Xgap>[125X [27XsFinSets := SkeletalFinSets;[127X[104X
+    [4X[28XSkeletalFinSets[128X[104X
+    [4X[25Xgap>[125X [27Xt := TerminalObject( sFinSets );[127X[104X
+    [4X[28X|1|[128X[104X
+    [4X[25Xgap>[125X [27XTruthMorphismOfFalse( sFinSets ) = RelativeTruthMorphismOfFalse( t );[127X[104X
+    [4X[28Xtrue[128X[104X
+    [4X[25Xgap>[125X [27XTruthMorphismOfTrue( sFinSets ) = RelativeTruthMorphismOfTrue( t );[127X[104X
+    [4X[28Xtrue[128X[104X
+    [4X[25Xgap>[125X [27XTruthMorphismOfNot( sFinSets ) = RelativeTruthMorphismOfNot( t );[127X[104X
+    [4X[28Xtrue[128X[104X
+    [4X[25Xgap>[125X [27XTruthMorphismOfAnd( sFinSets ) = RelativeTruthMorphismOfAnd( t );[127X[104X
+    [4X[28Xtrue[128X[104X
+    [4X[25Xgap>[125X [27XTruthMorphismOfOr( sFinSets ) = RelativeTruthMorphismOfOr( t );[127X[104X
+    [4X[28Xtrue[128X[104X
+    [4X[25Xgap>[125X [27XTruthMorphismOfImplies( sFinSets ) = RelativeTruthMorphismOfImplies( t );[127X[104X
+    [4X[28Xtrue[128X[104X
+    [4X[25Xgap>[125X [27Xa := FinSet( 2 );[127X[104X
+    [4X[28X|2|[128X[104X
+    [4X[25Xgap>[125X [27XfPa := RelativeTruthMorphismOfFalse( a );[127X[104X
+    [4X[28X|1| → |4|[128X[104X
+    [4X[25Xgap>[125X [27XDisplay( fPa );[127X[104X
+    [4X[28X{ 0 } ⱶ[ 0 ]→ { 0,..., 3 }[128X[104X
+    [4X[25Xgap>[125X [27XtPa := RelativeTruthMorphismOfTrue( a );[127X[104X
+    [4X[28X|1| → |4|[128X[104X
+    [4X[25Xgap>[125X [27XDisplay( tPa );[127X[104X
+    [4X[28X{ 0 } ⱶ[ 3 ]→ { 0,..., 3 }[128X[104X
+    [4X[25Xgap>[125X [27XnPa := RelativeTruthMorphismOfNot( a );[127X[104X
+    [4X[28X|4| → |4|[128X[104X
+    [4X[25Xgap>[125X [27XDisplay( nPa );[127X[104X
+    [4X[28X{ 0,..., 3 } ⱶ[ 3, 2, 1, 0 ]→ { 0,..., 3 }[128X[104X
+    [4X[25Xgap>[125X [27XaPa := RelativeTruthMorphismOfAnd( a );[127X[104X
+    [4X[28X|16| → |4|[128X[104X
+    [4X[25Xgap>[125X [27XDisplay( aPa );[127X[104X
+    [4X[28X{ 0,..., 15 } ⱶ[ 0, 0, 0, 0, 0, 1, 0, 1, 0, 0, 2, 2, 0, 1, 2, 3 ]→ { 0,..., 3 }[128X[104X
+    [4X[25Xgap>[125X [27XoPa := RelativeTruthMorphismOfOr( a );[127X[104X
+    [4X[28X|16| → |4|[128X[104X
+    [4X[25Xgap>[125X [27XDisplay( oPa );[127X[104X
+    [4X[28X{ 0,..., 15 } ⱶ[ 0, 1, 2, 3, 1, 1, 3, 3, 2, 3, 2, 3, 3, 3, 3, 3 ]→ { 0,..., 3 }[128X[104X
+    [4X[25Xgap>[125X [27XiPa := RelativeTruthMorphismOfImplies( a );[127X[104X
+    [4X[28X|16| → |4|[128X[104X
+    [4X[25Xgap>[125X [27XDisplay( iPa );[127X[104X
+    [4X[28X{ 0,..., 15 } ⱶ[ 3, 2, 1, 0, 3, 3, 1, 1, 3, 2, 3, 2, 3, 3, 3, 3 ]→ { 0,..., 3 }[128X[104X
+  [4X[32X[104X
+  
+  
+  [1X1.6 [33X[0;0YHeyting algebra of subobjects[133X[101X
+  
+  [1X1.6-1 PseudoComplementSubobject[101X
+  
+  [33X[1;0Y[29X[2XPseudoComplementSubobject[102X( [3Xiota[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Yan object[133X
+  
+  [33X[0;0YThe argument is a monomorphism [23X\iota: S \hookrightarrow A[123X. The output is the
+  [21Xpseudo-complement of [23XS[123X in [23XA[123X[121X, i.e., the pseudo-complement object of [23X\iota[123X.[133X
+  
+  [1X1.6-2 EmbeddingOfPseudoComplementSubobject[101X
+  
+  [33X[1;0Y[29X[2XEmbeddingOfPseudoComplementSubobject[102X( [3Xiota[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Yan object[133X
+  
+  [33X[0;0YThe argument is a monomorphism [23X\iota: S \hookrightarrow A[123X. The output is the
+  embedding     [10XPseudoComplementSubobject[110X([23X\iota[123X)    [23X\hookrightarrow    A[123X    of
+  pseudo-complement object of [23X\iota[123X.[133X
+  
+  [1X1.6-3 EmbeddingOfPseudoComplementSubobjectWithGivenPseudoComplement[101X
+  
+  [33X[1;0Y[29X[2XEmbeddingOfPseudoComplementSubobjectWithGivenPseudoComplement[102X( [3Xiota[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Yan object[133X
+  
+  [33X[0;0YThe  argument  is  a monomorphism [23X\iota: S \hookrightarrow A[123X and an object [3XT[103X
+  with  [10XIsEqualForObjects[110X([3XT[103X,  [10XPseudoComplementSubobject[110X([23X\iota[123X)). The output is
+  the  embedding of [23X\iota:T \hookrightarrow A[123X of pseudo-complement object [3XT[103X of
+  [23X\iota[123X.[133X
+  
+  [1X1.6-4 IntersectionSubobject[101X
+  
+  [33X[1;0Y[29X[2XIntersectionSubobject[102X( [3Xiota1[103X, [3Xiota2[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Yan object[133X
+  
+  [33X[0;0YThe  arguments  are  two  monomorphisms  [23X\iota_i:  S_i \hookrightarrow A[123X for
+  [23Xi=1,2[123X.  The  output  is  the [21Xintersection of [23XS_1[123X and [23XS_2[123X[121X, which is naturally
+  isomorphic to the pullback of [23X\iota_1[123X and [23X\iota_2[123X.[133X
+  
+  [1X1.6-5 EmbeddingOfIntersectionSubobject[101X
+  
+  [33X[1;0Y[29X[2XEmbeddingOfIntersectionSubobject[102X( [3Xiota1[103X, [3Xiota2[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ya monomorphism into [23XA[123X[133X
+  
+  [33X[0;0YThe  arguments  are  two  monomorphisms  [23X\iota_i:  S_i \hookrightarrow A[123X for
+  [23Xi=1,2[123X.    The   output   is   the   embedding   [10XIntersectionSubobject[110X([23X\iota[123X)
+  [23X\hookrightarrow A[123X of their intersection subobject.[133X
+  
+  [1X1.6-6 EmbeddingOfIntersectionSubobjectWithGivenIntersection[101X
+  
+  [33X[1;0Y[29X[2XEmbeddingOfIntersectionSubobjectWithGivenIntersection[102X( [3Xiota1[103X, [3Xiota2[103X, [3XT[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ya monomorphism in [23X\mathrm{Hom}( T, A )[123X[133X
+  
+  [33X[0;0YThe arguments are two monomorphisms [23X\iota_i: S_i \hookrightarrow A[123X for [23Xi=1,2[123X
+  and  an  object  [3XT[103X  with  [10XIsEqualForObjects[110X([3XT[103X,  [10XIntersectionSubobject[110X([3Xiota1[103X,
+  [3Xiota2[103X)).   The  output  is  the  embedding  [23XT  \hookrightarrow  A[123X  of  their
+  intersection subobject [3XT[103X.[133X
+  
+  [1X1.6-7 UnionSubobject[101X
+  
+  [33X[1;0Y[29X[2XUnionSubobject[102X( [3Xiota1[103X, [3Xiota2[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Yan object[133X
+  
+  [33X[0;0YThe  arguments  are  two  monomorphisms  [23X\iota_i:  S_i \hookrightarrow A[123X for
+  [23Xi=1,2[123X. The output is the [21Xunion of [23XS_1[123X and [23XS_2[123X[121X, which is naturally isomorphic
+  to the image object of the coproduct morphism of [23X\iota_1[123X and [23X\iota_2[123X.[133X
+  
+  [1X1.6-8 EmbeddingOfUnionSubobject[101X
+  
+  [33X[1;0Y[29X[2XEmbeddingOfUnionSubobject[102X( [3Xiota1[103X, [3Xiota2[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ya monomorphism into [23XA[123X[133X
+  
+  [33X[0;0YThe  arguments  are  two  monomorphisms  [23X\iota_i:  S_i \hookrightarrow A[123X for
+  [23Xi=1,2[123X.   The   output   is   the   embedding   [10XUnionSubobject[110X([3Xiota1[103X,  [3Xiota2[103X)
+  [23X\hookrightarrow A[123X of their union subobject.[133X
+  
+  [1X1.6-9 EmbeddingOfUnionSubobjectWithGivenUnion[101X
+  
+  [33X[1;0Y[29X[2XEmbeddingOfUnionSubobjectWithGivenUnion[102X( [3Xiota1[103X, [3Xiota2[103X, [3XU[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ya monomorphism in [23X\mathrm{Hom}( U, A )[123X[133X
+  
+  [33X[0;0YThe arguments are two monomorphisms [23X\iota_i: S_i \hookrightarrow A[123X for [23Xi=1,2[123X
+  and an object [3XU[103X with [10XIsEqualForObjects[110X([3XU[103X, [10XUnionSubobject[110X([3Xiota1[103X, [3Xiota2[103X)). The
+  output is the embedding [23XU \hookrightarrow A[123X of their union subobject [3XU[103X.[133X
+  
+  [1X1.6-10 RelativePseudoComplementSubobject[101X
+  
+  [33X[1;0Y[29X[2XRelativePseudoComplementSubobject[102X( [3Xiota1[103X, [3Xiota2[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Yan object[133X
+  
+  [33X[0;0YThe  arguments  are  two  monomorphisms  [23X\iota_i:  S_i \hookrightarrow A[123X for
+  [23Xi=1,2[123X. The output is the [21Xrelative pseudo-complement of [23XS_1[123X relative to [23XS_2[123X[121X.[133X
+  
+  [1X1.6-11 EmbeddingOfRelativePseudoComplementSubobject[101X
+  
+  [33X[1;0Y[29X[2XEmbeddingOfRelativePseudoComplementSubobject[102X( [3Xiota1[103X, [3Xiota2[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ya monomorphism into [23XA[123X[133X
+  
+  [33X[0;0YThe  arguments  are  two  monomorphisms  [23X\iota_i:  S_i \hookrightarrow A[123X for
+  [23Xi=1,2[123X.  The output is the embedding [10XRelativePseudoComplementSubobject[110X([3Xiota1[103X,
+  [3Xiota2[103X) [23X\hookrightarrow A[123X of their relative pseudo-complement into [23XA[123X.[133X
+  
+  [1X1.6-12 EmbeddingOfRelativePseudoComplementSubobjectWithGivenImplication[101X
+  
+  [33X[1;0Y[29X[2XEmbeddingOfRelativePseudoComplementSubobjectWithGivenImplication[102X( [3Xiota1[103X, [3Xiota2[103X, [3XI[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ya monomorphism in [23X\mathrm{Hom}( I, A )[123X[133X
+  
+  [33X[0;0YThe arguments are two monomorphisms [23X\iota_i: S_i \hookrightarrow A[123X for [23Xi=1,2[123X
+  and        an        object        [3XI[103X        with        [10XIsEqualForObjects[110X([3XI[103X,
+  [10XRelativePseudoComplementSubobject[110X([3Xiota1[103X,   [3Xiota2[103X)).   The   output   is  the
+  embedding [23XI \hookrightarrow A[123X of their relative pseudo-complement [3XI[103X into [23XA[123X.[133X
+  
+  
+  [1X1.7 [33X[0;0YPushout complements[133X[101X
+  
+  
+  [1X1.7-1 [33X[0;0YExample in FinSets[133X[101X
+  
+  [33X[0;0YDefine    two    composable    monos   [23XK   \stackrel{l}{\hookrightarrow}   L
+  \stackrel{m}{\hookrightarrow} G[123X in [10XFinSets[110X:[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XLoadPackage( "FinSetsForCAP" );[127X[104X
+    [4X[28Xtrue[128X[104X
+    [4X[25Xgap>[125X [27XK := FinSet( [ 2, 3, 5 ] );;[127X[104X
+    [4X[25Xgap>[125X [27XDisplay( K );[127X[104X
+    [4X[28X[ 2, 3, 5 ][128X[104X
+    [4X[25Xgap>[125X [27XL := FinSet( [ 0, 1, 2, 3, 5, 6 ] );;[127X[104X
+    [4X[25Xgap>[125X [27XDisplay( L );[127X[104X
+    [4X[28X[ 0, 1, 2, 3, 5, 6 ][128X[104X
+    [4X[25Xgap>[125X [27Xl := EmbeddingOfFinSets( K, L );[127X[104X
+    [4X[28X<A monomorphism in FinSets>[128X[104X
+    [4X[25Xgap>[125X [27XG := FinSet( [ 0, 1, 2, 3, 4, 5, 6, 10 ] );;[127X[104X
+    [4X[25Xgap>[125X [27XDisplay( G );[127X[104X
+    [4X[28X[ 0, 1, 2, 3, 4, 5, 6, 10 ][128X[104X
+    [4X[25Xgap>[125X [27Xm := EmbeddingOfFinSets( L, G );[127X[104X
+    [4X[28X<A monomorphism in FinSets>[128X[104X
+  [4X[32X[104X
+  
+  [33X[0;0YNow we compute the pushout complement [23XD \stackrel{c}{\hookrightarrow} G[123X of [23XK
+  \stackrel{l}{\hookrightarrow} L \stackrel{m}{\hookrightarrow} G[123X:[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XHasPushoutComplement( l, m );[127X[104X
+    [4X[28Xtrue[128X[104X
+    [4X[25Xgap>[125X [27Xc := PushoutComplement( l, m );[127X[104X
+    [4X[28X<A monomorphism in FinSets>[128X[104X
+    [4X[25Xgap>[125X [27XD := Source( c );;[127X[104X
+    [4X[25Xgap>[125X [27XDisplay( D );[127X[104X
+    [4X[28X[ 2, 3, 4, 5, 10 ][128X[104X
+  [4X[32X[104X
+  
+  
+  [1X1.7-2 [33X[0;0YExample in SkeletalFinSets[133X[101X
+  
+  [33X[0;0YDefine    two    composable    monos   [23XK   \stackrel{l}{\hookrightarrow}   L
+  \stackrel{m}{\hookrightarrow} G[123X in [10XSkeletalFinSets[110X:[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XLoadPackage( "FinSetsForCAP" );[127X[104X
+    [4X[28Xtrue[128X[104X
+    [4X[25Xgap>[125X [27XK := FinSet( 3 );[127X[104X
+    [4X[28X|3|[128X[104X
+    [4X[25Xgap>[125X [27XL := FinSet( 6 );[127X[104X
+    [4X[28X|6|[128X[104X
+    [4X[25Xgap>[125X [27Xl := MapOfFinSets( K, [ 2, 3, 4 ], L );; IsMonomorphism( l );; l;[127X[104X
+    [4X[28X|3| ↪ |6|[128X[104X
+    [4X[25Xgap>[125X [27XDisplay( l );[127X[104X
+    [4X[28X{ 0, 1, 2 } ⱶ[ 2, 3, 4 ]→ { 0,..., 5 }[128X[104X
+    [4X[25Xgap>[125X [27XG := FinSet( 8 );[127X[104X
+    [4X[28X|8|[128X[104X
+    [4X[25Xgap>[125X [27XDisplay( G );[127X[104X
+    [4X[28X{ 0,..., 7 }[128X[104X
+    [4X[25Xgap>[125X [27Xm := MapOfFinSets( L, [ 0, 1, 2, 3, 5, 6 ], G );[127X[104X
+    [4X[28X|6| → |8|[128X[104X
+    [4X[25Xgap>[125X [27XDisplay( m );[127X[104X
+    [4X[28X{ 0,..., 5 } ⱶ[ 0, 1, 2, 3, 5, 6 ]→ { 0,..., 7 }[128X[104X
+  [4X[32X[104X
+  
+  [33X[0;0YNow we compute the pushout complement [23XD \stackrel{c}{\hookrightarrow} G[123X of [23XK
+  \stackrel{l}{\hookrightarrow} L \stackrel{m}{\hookrightarrow} G[123X:[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XHasPushoutComplement( l, m );[127X[104X
+    [4X[28Xtrue[128X[104X
+    [4X[25Xgap>[125X [27Xc := PushoutComplement( l, m );[127X[104X
+    [4X[28X|5| → |8|[128X[104X
+    [4X[25Xgap>[125X [27XDisplay( c );[127X[104X
+    [4X[28X{ 0,..., 4 } ⱶ[ 2, 3, 4, 5, 7 ]→ { 0,..., 7 }[128X[104X
+  [4X[32X[104X
+  
+  [1X1.7-3 HasPushoutComplement[101X
+  
+  [33X[1;0Y[29X[2XHasPushoutComplement[102X( [3Xl[103X, [3Xm[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ya boolean[133X
+  
+  [33X[0;0YThe  arguments  are  two  composable  morphisms  [23Xl:  K  \rightarrow  L[123X, [23Xm: L
+  \rightarrow  G[123X.  The  output  is  [10Xtrue[110X  if  there  exists  a  morphism  [23Xd: K
+  \rightarrow D[123X and a morphism [23Xg: D \rightarrow G[123X such that the four morphisms
+  [23Xl,d,m,g[123X      form     a     pushout     diagram,     i.e.,     such     that
+  [23Xm[123X=[10XInjectionOfCofactorOfPushoutWithGivenPushout[110X([[23Xl,d[123X],         1)         and
+  [23Xg[123X=[10XInjectionOfCofactorOfPushoutWithGivenPushout[110X([[23Xl,d[123X],   2).   Otherwise  the
+  output is [10Xfalse[110X.[133X
+  
+  [1X1.7-4 PushoutComplement[101X
+  
+  [33X[1;0Y[29X[2XPushoutComplement[102X( [3Xl[103X, [3Xm[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ya morphism[133X
+  
+  [33X[0;0YThe  arguments  are  two  composable  morphisms  [23Xl:  K  \rightarrow  L[123X, [23Xm: L
+  \rightarrow  G[123X.  The output is a morphism [23Xd: K \rightarrow D[123X such that there
+  exists  a morphism [23Xg: D \rightarrow G[123X turing the four morphisms [23Xl,d,m,g[123X into
+  a          pushout          diagram,         i.e.,         such         that
+  [23Xm[123X=[10XInjectionOfCofactorOfPushoutWithGivenPushout[110X([[23Xl,d[123X],         1)         and
+  [23Xg[123X=[10XInjectionOfCofactorOfPushoutWithGivenPushout[110X([[23Xl,d[123X], 2).[133X
+  
+  
+  [1X1.8 [33X[0;0YDouble-pushout rewriting[133X[101X
+  
+  [1X1.8-1 DPO[101X
+  
+  [33X[1;0Y[29X[2XDPO[102X( [3Xm[103X, [3Xl[103X, [3Xr[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ya pair of morhpisms[133X
+  
+  [33X[0;0YCompute the double-pushout of [3Xm[103X along the rule given by [ [3Xl[103X, [3Xr[103X ].[133X
+  
+  [33X[0;0YWe  start  by  defining  a  linear  rewriting  rule as a span of two monos [23XL
+  \stackrel{l}{\hookleftarrow} K \stackrel{r}{\hookrightarrow} R[123X in [10XFinSets[110X:[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XLoadPackage( "FinSetsForCAP" );[127X[104X
+    [4X[28Xtrue[128X[104X
+    [4X[25Xgap>[125X [27XK := FinSet( [ 2, 3, 5 ] );;[127X[104X
+    [4X[25Xgap>[125X [27XLength( K );[127X[104X
+    [4X[28X3[128X[104X
+    [4X[25Xgap>[125X [27XDisplay( K );[127X[104X
+    [4X[28X[ 2, 3, 5 ][128X[104X
+    [4X[25Xgap>[125X [27XL := FinSet( [ 0, 1, 2, 3, 5, 6 ] );;[127X[104X
+    [4X[25Xgap>[125X [27XLength( L );[127X[104X
+    [4X[28X6[128X[104X
+    [4X[25Xgap>[125X [27XDisplay( L );[127X[104X
+    [4X[28X[ 0, 1, 2, 3, 5, 6 ][128X[104X
+    [4X[25Xgap>[125X [27XR := FinSet( [ 2, 3, 4, 5, 7 ] );;[127X[104X
+    [4X[25Xgap>[125X [27XLength( R );[127X[104X
+    [4X[28X5[128X[104X
+    [4X[25Xgap>[125X [27XDisplay( R );[127X[104X
+    [4X[28X[ 2, 3, 4, 5, 7 ][128X[104X
+    [4X[25Xgap>[125X [27Xl := EmbeddingOfFinSets( K, L );[127X[104X
+    [4X[28X<A monomorphism in FinSets>[128X[104X
+    [4X[25Xgap>[125X [27Xr := EmbeddingOfFinSets( K, R );[127X[104X
+    [4X[28X<A monomorphism in FinSets>[128X[104X
+  [4X[32X[104X
+  
+  [33X[0;0YThen  we  define  an  object within the context of the rule and a matching [23XL
+  \stackrel{m}{\hookrightarrow} G[123X:[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XG := FinSet( [ 0, 1, 2, 3, 4, 5, 6, 10 ] );;[127X[104X
+    [4X[25Xgap>[125X [27XLength( G );[127X[104X
+    [4X[28X8[128X[104X
+    [4X[25Xgap>[125X [27XDisplay( G );[127X[104X
+    [4X[28X[ 0, 1, 2, 3, 4, 5, 6, 10 ][128X[104X
+    [4X[25Xgap>[125X [27Xm := EmbeddingOfFinSets( L, G );[127X[104X
+    [4X[28X<A monomorphism in FinSets>[128X[104X
+  [4X[32X[104X
+  
+  [33X[0;0YThe  double-pushout  rewriting  now  applies  the  linear  rule [23X(l,r)[123X to the
+  matriching [23Xm[123X:[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27Xp := DPO( m, l, r );;[127X[104X
+    [4X[25Xgap>[125X [27Xh := p[1];[127X[104X
+    [4X[28X<A monomorphism in FinSets>[128X[104X
+    [4X[25Xgap>[125X [27Xp := p[2];[127X[104X
+    [4X[28X<A monomorphism in FinSets>[128X[104X
+    [4X[25Xgap>[125X [27XH := Target( p );;[127X[104X
+    [4X[25Xgap>[125X [27XLength( H );[127X[104X
+    [4X[28X7[128X[104X
+    [4X[25Xgap>[125X [27XDisplay( H );[127X[104X
+    [4X[28X[ [ [ 1, 2 ], [ 2, 2 ] ],\[128X[104X
+    [4X[28X [ [ 1, 3 ], [ 2, 3 ] ],\[128X[104X
+    [4X[28X [ [ 1, 4 ] ],\[128X[104X
+    [4X[28X [ [ 1, 5 ], [ 2, 5 ] ],\[128X[104X
+    [4X[28X [ [ 1, 10 ] ],\[128X[104X
+    [4X[28X [ [ 2, 4 ] ],\[128X[104X
+    [4X[28X [ [ 2, 7 ] ] ][128X[104X
+  [4X[32X[104X
+  
+  [33X[0;0YThis means[133X
+  
+  [30X    [33X[0;6Y[23X2, 3, 5[123X are in [23XK[123X and hence in both [23XG[123X and [23XR[123X;[133X
+  
+  [30X    [33X[0;6Y[23X10[123X is only in [23XG[123X;[133X
+  
+  [30X    [33X[0;6Y[23X7[123X are only in [23XR[123X;[133X
+  
+  [30X    [33X[0;6Y[23X4[123X  is  in [23XG[123X but it must be duplicated since it is also in [23XR[123X but not in
+        [23XK[123X.[133X
+  
+  
+  [1X1.9 [33X[0;0YLawvere-Tierney topologies[133X[101X
+  
+  [33X[0;0YCompute the Lawvere-Tierney topologies of [10XSkeletalFinSets[110X:[133X
+  
+  [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XLoadPackage( "FinSetsForCAP" );[127X[104X
+    [4X[28Xtrue[128X[104X
+    [4X[25Xgap>[125X [27XLTI := LawvereTierneyLocalModalityOperators( SkeletalFinSets );;[127X[104X
+    [4X[25Xgap>[125X [27XPerform( LTI, Display );[127X[104X
+    [4X[28X{ 0, 1 } ⱶ[ 0, 1 ]→ { 0, 1 }[128X[104X
+    [4X[28X{ 0, 1 } ⱶ[ 1, 1 ]→ { 0, 1 }[128X[104X
+    [4X[25Xgap>[125X [27XLTS := LawvereTierneySubobjects( SkeletalFinSets );;[127X[104X
+    [4X[25Xgap>[125X [27XPerform( LTS, Display );[127X[104X
+    [4X[28X{ 0 } ⱶ[ 1 ]→ { 0, 1 }[128X[104X
+    [4X[28X{ 0, 1 } ⱶ[ 0, 1 ]→ { 0, 1 }[128X[104X
+    [4X[25Xgap>[125X [27XLTC := LawvereTierneyEmbeddingsOfSubobjectClassifiers( SkeletalFinSets );;[127X[104X
+    [4X[25Xgap>[125X [27XPerform( LTC, Display );[127X[104X
+    [4X[28X{ 0, 1 } ⱶ[ 0, 1 ]→ { 0, 1 }[128X[104X
+    [4X[28X{ 0 } ⱶ[ 1 ]→ { 0, 1 }[128X[104X
+  [4X[32X[104X
+  
+  [1X1.9-1 LawvereTierneyLocalModalityOperators[101X
+  
+  [33X[1;0Y[29X[2XLawvereTierneyLocalModalityOperators[102X( [3XT[103X ) [32X attribute[133X
+  [6XReturns:[106X  [33X[0;10Ya       list      of      endomorphisms      in      [23X\mathrm{Hom}(
+            \mathrm{SubobjectClassifier}( T ), \mathrm{SubobjectClassifier}( T
+            ) )[123X[133X
+  
+  [33X[0;0YThe   input   is   an  elementary  topos  [3XT[103X.  The  output  is  the  list  of
+  Lawvere-Tierney idempotents of the subobject classifier of the topos [3XT[103X.[133X
+  
+  [1X1.9-2 LawvereTierneySubobjects[101X
+  
+  [33X[1;0Y[29X[2XLawvereTierneySubobjects[102X( [3XT[103X ) [32X attribute[133X
+  [6XReturns:[106X  [33X[0;10Ya list of monomorphisms into [23X\mathrm{SubobjectClassifier}( T )[123X[133X
+  
+  [33X[0;0YThe   input   is   an  elementary  topos  [3XT[103X.  The  output  is  the  list  of
+  Lawvere-Tierney subobjects of the subobject classifier of the topos [3XT[103X.[133X
+  
+  [1X1.9-3 LawvereTierneyEmbeddingsOfSubobjectClassifiers[101X
+  
+  [33X[1;0Y[29X[2XLawvereTierneyEmbeddingsOfSubobjectClassifiers[102X( [3XT[103X ) [32X attribute[133X
+  [6XReturns:[106X  [33X[0;10Ya list of monomorphisms [23X\mathrm{SubobjectClassifier}( T )[123X[133X
+  
+  [33X[0;0YThe  input is an elementary topos [3XT[103X. The output is the list of embeddings of
+  the  subobject  classifiers  of  full  sheaf subtoposes (with respect to the
+  Lawvere-Tierney  topologies of the topos [3XT[103X) into the subobject classifier of
+  [3XT[103X.[133X
+  
+  
+  [1X1.10 [33X[0;0YAdd-methods[133X[101X
+  
+  [1X1.10-1 AddCartesianSquareOfSubobjectClassifier[101X
+  
+  [33X[1;0Y[29X[2XAddCartesianSquareOfSubobjectClassifier[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddCartesianSquareOfSubobjectClassifier[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given    function    [23XF[123X   to   the   category   for   the   basic   operation
+  [10XCartesianSquareOfSubobjectClassifier[110X.  Optionally,  a  weight (default: 100)
+  can  be  specified  which  should  roughly  correspond  to the computational
+  complexity of the function (lower weight = less complex = faster execution).
+  [23XF: ( ) \mapsto \mathtt{CartesianSquareOfSubobjectClassifier}()[123X.[133X
+  
+  [1X1.10-2 AddClassifyingMorphismOfSubobject[101X
+  
+  [33X[1;0Y[29X[2XAddClassifyingMorphismOfSubobject[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddClassifyingMorphismOfSubobject[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given    function    [23XF[123X   to   the   category   for   the   basic   operation
+  [10XClassifyingMorphismOfSubobject[110X.  Optionally,  a weight (default: 100) can be
+  specified which should roughly correspond to the computational complexity of
+  the  function (lower weight = less complex = faster execution). [23XF: ( alpha )
+  \mapsto \mathtt{ClassifyingMorphismOfSubobject}(alpha)[123X.[133X
+  
+  [1X1.10-3 AddClassifyingMorphismOfSubobjectWithGivenSubobjectClassifier[101X
+  
+  [33X[1;0Y[29X[2XAddClassifyingMorphismOfSubobjectWithGivenSubobjectClassifier[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddClassifyingMorphismOfSubobjectWithGivenSubobjectClassifier[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given    function    [23XF[123X   to   the   category   for   the   basic   operation
+  [10XClassifyingMorphismOfSubobjectWithGivenSubobjectClassifier[110X.   Optionally,  a
+  weight  (default:  100)  can be specified which should roughly correspond to
+  the  computational complexity of the function (lower weight = less complex =
+  faster      execution).      [23XF:     (     alpha,     Omega     )     \mapsto
+  \mathtt{ClassifyingMorphismOfSubobjectWithGivenSubobjectClassifier}(alpha,
+  Omega)[123X.[133X
+  
+  [1X1.10-4 AddCoproductComplement[101X
+  
+  [33X[1;0Y[29X[2XAddCoproductComplement[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddCoproductComplement[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given    function    [23XF[123X   to   the   category   for   the   basic   operation
+  [10XCoproductComplement[110X.  Optionally,  a  weight (default: 100) can be specified
+  which  should  roughly  correspond  to  the  computational complexity of the
+  function  (lower  weight  =  less  complex  = faster execution). [23XF: ( iota )
+  \mapsto \mathtt{CoproductComplement}(iota)[123X.[133X
+  
+  [1X1.10-5 AddDirectProductComplement[101X
+  
+  [33X[1;0Y[29X[2XAddDirectProductComplement[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddDirectProductComplement[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given    function    [23XF[123X   to   the   category   for   the   basic   operation
+  [10XDirectProductComplement[110X.   Optionally,   a  weight  (default:  100)  can  be
+  specified which should roughly correspond to the computational complexity of
+  the  function  (lower  weight  = less complex = faster execution). [23XF: ( pi )
+  \mapsto \mathtt{DirectProductComplement}(pi)[123X.[133X
+  
+  [1X1.10-6 AddEmbeddingOfIntersectionSubobject[101X
+  
+  [33X[1;0Y[29X[2XAddEmbeddingOfIntersectionSubobject[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddEmbeddingOfIntersectionSubobject[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given    function    [23XF[123X   to   the   category   for   the   basic   operation
+  [10XEmbeddingOfIntersectionSubobject[110X. Optionally, a weight (default: 100) can be
+  specified which should roughly correspond to the computational complexity of
+  the  function  (lower weight = less complex = faster execution). [23XF: ( iota1,
+  iota2 ) \mapsto \mathtt{EmbeddingOfIntersectionSubobject}(iota1, iota2)[123X.[133X
+  
+  [1X1.10-7 AddEmbeddingOfIntersectionSubobjectWithGivenIntersection[101X
+  
+  [33X[1;0Y[29X[2XAddEmbeddingOfIntersectionSubobjectWithGivenIntersection[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddEmbeddingOfIntersectionSubobjectWithGivenIntersection[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given    function    [23XF[123X   to   the   category   for   the   basic   operation
+  [10XEmbeddingOfIntersectionSubobjectWithGivenIntersection[110X.  Optionally, a weight
+  (default:  100)  can  be  specified  which  should roughly correspond to the
+  computational  complexity  of  the  function  (lower weight = less complex =
+  faster   execution).   [23XF:   (   iota1,   iota2,   intersection   )   \mapsto
+  \mathtt{EmbeddingOfIntersectionSubobjectWithGivenIntersection}(iota1, iota2,
+  intersection)[123X.[133X
+  
+  [1X1.10-8 AddEmbeddingOfPseudoComplementSubobject[101X
+  
+  [33X[1;0Y[29X[2XAddEmbeddingOfPseudoComplementSubobject[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddEmbeddingOfPseudoComplementSubobject[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given    function    [23XF[123X   to   the   category   for   the   basic   operation
+  [10XEmbeddingOfPseudoComplementSubobject[110X.  Optionally,  a  weight (default: 100)
+  can  be  specified  which  should  roughly  correspond  to the computational
+  complexity of the function (lower weight = less complex = faster execution).
+  [23XF: ( iota ) \mapsto \mathtt{EmbeddingOfPseudoComplementSubobject}(iota)[123X.[133X
+  
+  [1X1.10-9 AddEmbeddingOfPseudoComplementSubobjectWithGivenPseudoComplement[101X
+  
+  [33X[1;0Y[29X[2XAddEmbeddingOfPseudoComplementSubobjectWithGivenPseudoComplement[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddEmbeddingOfPseudoComplementSubobjectWithGivenPseudoComplement[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given    function    [23XF[123X   to   the   category   for   the   basic   operation
+  [10XEmbeddingOfPseudoComplementSubobjectWithGivenPseudoComplement[110X. Optionally, a
+  weight  (default:  100)  can be specified which should roughly correspond to
+  the  computational complexity of the function (lower weight = less complex =
+  faster     execution).     [23XF:     (     iota,     complement    )    \mapsto
+  \mathtt{EmbeddingOfPseudoComplementSubobjectWithGivenPseudoComplement}(iota,
+  complement)[123X.[133X
+  
+  [1X1.10-10 AddEmbeddingOfRelativePseudoComplementSubobject[101X
+  
+  [33X[1;0Y[29X[2XAddEmbeddingOfRelativePseudoComplementSubobject[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddEmbeddingOfRelativePseudoComplementSubobject[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given    function    [23XF[123X   to   the   category   for   the   basic   operation
+  [10XEmbeddingOfRelativePseudoComplementSubobject[110X. Optionally, a weight (default:
+  100)  can  be specified which should roughly correspond to the computational
+  complexity of the function (lower weight = less complex = faster execution).
+  [23XF:           (           iota1,           iota2           )          \mapsto
+  \mathtt{EmbeddingOfRelativePseudoComplementSubobject}(iota1, iota2)[123X.[133X
+  
+  [1X1.10-11 AddEmbeddingOfRelativePseudoComplementSubobjectWithGivenImplication[101X
+  
+  [33X[1;0Y[29X[2XAddEmbeddingOfRelativePseudoComplementSubobjectWithGivenImplication[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddEmbeddingOfRelativePseudoComplementSubobjectWithGivenImplication[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given    function    [23XF[123X   to   the   category   for   the   basic   operation
+  [10XEmbeddingOfRelativePseudoComplementSubobjectWithGivenImplication[110X.
+  Optionally,  a  weight  (default: 100) can be specified which should roughly
+  correspond  to  the computational complexity of the function (lower weight =
+  less  complex  = faster execution). [23XF: ( iota1, iota2, implication ) \mapsto
+  \mathtt{EmbeddingOfRelativePseudoComplementSubobjectWithGivenImplication}(iota1,
+  iota2, implication)[123X.[133X
+  
+  [1X1.10-12 AddEmbeddingOfUnionSubobject[101X
+  
+  [33X[1;0Y[29X[2XAddEmbeddingOfUnionSubobject[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddEmbeddingOfUnionSubobject[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given    function    [23XF[123X   to   the   category   for   the   basic   operation
+  [10XEmbeddingOfUnionSubobject[110X.  Optionally,  a  weight  (default:  100)  can  be
+  specified which should roughly correspond to the computational complexity of
+  the  function  (lower weight = less complex = faster execution). [23XF: ( iota1,
+  iota2 ) \mapsto \mathtt{EmbeddingOfUnionSubobject}(iota1, iota2)[123X.[133X
+  
+  [1X1.10-13 AddEmbeddingOfUnionSubobjectWithGivenUnion[101X
+  
+  [33X[1;0Y[29X[2XAddEmbeddingOfUnionSubobjectWithGivenUnion[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddEmbeddingOfUnionSubobjectWithGivenUnion[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given    function    [23XF[123X   to   the   category   for   the   basic   operation
+  [10XEmbeddingOfUnionSubobjectWithGivenUnion[110X. Optionally, a weight (default: 100)
+  can  be  specified  which  should  roughly  correspond  to the computational
+  complexity of the function (lower weight = less complex = faster execution).
+  [23XF:        (        iota1,        iota2,        union        )        \mapsto
+  \mathtt{EmbeddingOfUnionSubobjectWithGivenUnion}(iota1, iota2, union)[123X.[133X
+  
+  [1X1.10-14 AddExactCoverWithGlobalElements[101X
+  
+  [33X[1;0Y[29X[2XAddExactCoverWithGlobalElements[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddExactCoverWithGlobalElements[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given    function    [23XF[123X   to   the   category   for   the   basic   operation
+  [10XExactCoverWithGlobalElements[110X.  Optionally,  a  weight  (default: 100) can be
+  specified which should roughly correspond to the computational complexity of
+  the  function  (lower weight = less complex = faster execution). [23XF: ( arg2 )
+  \mapsto \mathtt{ExactCoverWithGlobalElements}(arg2)[123X.[133X
+  
+  [1X1.10-15 AddHasPushoutComplement[101X
+  
+  [33X[1;0Y[29X[2XAddHasPushoutComplement[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddHasPushoutComplement[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given    function    [23XF[123X   to   the   category   for   the   basic   operation
+  [10XHasPushoutComplement[110X.  Optionally,  a weight (default: 100) can be specified
+  which  should  roughly  correspond  to  the  computational complexity of the
+  function (lower weight = less complex = faster execution). [23XF: ( arg2, arg3 )
+  \mapsto \mathtt{HasPushoutComplement}(arg2, arg3)[123X.[133X
+  
+  [1X1.10-16 AddIndexOfNonliftableMorphismFromDistinguishedObject[101X
+  
+  [33X[1;0Y[29X[2XAddIndexOfNonliftableMorphismFromDistinguishedObject[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddIndexOfNonliftableMorphismFromDistinguishedObject[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given    function    [23XF[123X   to   the   category   for   the   basic   operation
+  [10XIndexOfNonliftableMorphismFromDistinguishedObject[110X.   Optionally,   a  weight
+  (default:  100)  can  be  specified  which  should roughly correspond to the
+  computational  complexity  of  the  function  (lower weight = less complex =
+  faster        execution).        [23XF:       (       iota       )       \mapsto
+  \mathtt{IndexOfNonliftableMorphismFromDistinguishedObject}(iota)[123X.[133X
+  
+  [1X1.10-17 AddInjectionOfCoproductComplement[101X
+  
+  [33X[1;0Y[29X[2XAddInjectionOfCoproductComplement[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddInjectionOfCoproductComplement[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given    function    [23XF[123X   to   the   category   for   the   basic   operation
+  [10XInjectionOfCoproductComplement[110X.  Optionally,  a weight (default: 100) can be
+  specified which should roughly correspond to the computational complexity of
+  the  function  (lower weight = less complex = faster execution). [23XF: ( iota )
+  \mapsto \mathtt{InjectionOfCoproductComplement}(iota)[123X.[133X
+  
+  [1X1.10-18 AddInjectionOfCoproductComplementWithGivenCoproductComplement[101X
+  
+  [33X[1;0Y[29X[2XAddInjectionOfCoproductComplementWithGivenCoproductComplement[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddInjectionOfCoproductComplementWithGivenCoproductComplement[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given    function    [23XF[123X   to   the   category   for   the   basic   operation
+  [10XInjectionOfCoproductComplementWithGivenCoproductComplement[110X.   Optionally,  a
+  weight  (default:  100)  can be specified which should roughly correspond to
+  the  computational complexity of the function (lower weight = less complex =
+  faster     execution).     [23XF:     (     iota,     complement    )    \mapsto
+  \mathtt{InjectionOfCoproductComplementWithGivenCoproductComplement}(iota,
+  complement)[123X.[133X
+  
+  [1X1.10-19 AddIntersectionSubobject[101X
+  
+  [33X[1;0Y[29X[2XAddIntersectionSubobject[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddIntersectionSubobject[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given    function    [23XF[123X   to   the   category   for   the   basic   operation
+  [10XIntersectionSubobject[110X.  Optionally, a weight (default: 100) can be specified
+  which  should  roughly  correspond  to  the  computational complexity of the
+  function (lower weight = less complex = faster execution). [23XF: ( arg2, arg3 )
+  \mapsto \mathtt{IntersectionSubobject}(arg2, arg3)[123X.[133X
+  
+  [1X1.10-20 AddIsomorphismOntoCartesianSquareOfPowerObject[101X
+  
+  [33X[1;0Y[29X[2XAddIsomorphismOntoCartesianSquareOfPowerObject[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddIsomorphismOntoCartesianSquareOfPowerObject[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given    function    [23XF[123X   to   the   category   for   the   basic   operation
+  [10XIsomorphismOntoCartesianSquareOfPowerObject[110X.  Optionally, a weight (default:
+  100)  can  be specified which should roughly correspond to the computational
+  complexity of the function (lower weight = less complex = faster execution).
+  [23XF: ( a ) \mapsto \mathtt{IsomorphismOntoCartesianSquareOfPowerObject}(a)[123X.[133X
+  
+  [1X1.10-21 AddIsomorphismOntoCartesianSquareOfPowerObjectWithGivenObjects[101X
+  
+  [33X[1;0Y[29X[2XAddIsomorphismOntoCartesianSquareOfPowerObjectWithGivenObjects[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddIsomorphismOntoCartesianSquareOfPowerObjectWithGivenObjects[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given    function    [23XF[123X   to   the   category   for   the   basic   operation
+  [10XIsomorphismOntoCartesianSquareOfPowerObjectWithGivenObjects[110X.  Optionally,  a
+  weight  (default:  100)  can be specified which should roughly correspond to
+  the  computational complexity of the function (lower weight = less complex =
+  faster    execution).    [23XF:    (    ExpaOmega2,    a,    PaxPa   )   \mapsto
+  \mathtt{IsomorphismOntoCartesianSquareOfPowerObjectWithGivenObjects}(ExpaOmega2,
+  a, PaxPa)[123X.[133X
+  
+  [1X1.10-22 AddLawvereTierneyEmbeddingsOfSubobjectClassifiers[101X
+  
+  [33X[1;0Y[29X[2XAddLawvereTierneyEmbeddingsOfSubobjectClassifiers[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddLawvereTierneyEmbeddingsOfSubobjectClassifiers[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given    function    [23XF[123X   to   the   category   for   the   basic   operation
+  [10XLawvereTierneyEmbeddingsOfSubobjectClassifiers[110X.    Optionally,    a   weight
+  (default:  100)  can  be  specified  which  should roughly correspond to the
+  computational  complexity  of  the  function  (lower weight = less complex =
+  faster          execution).          [23XF:          (         )         \mapsto
+  \mathtt{LawvereTierneyEmbeddingsOfSubobjectClassifiers}()[123X.[133X
+  
+  [1X1.10-23 AddLawvereTierneyLocalModalityOperators[101X
+  
+  [33X[1;0Y[29X[2XAddLawvereTierneyLocalModalityOperators[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddLawvereTierneyLocalModalityOperators[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given    function    [23XF[123X   to   the   category   for   the   basic   operation
+  [10XLawvereTierneyLocalModalityOperators[110X.  Optionally,  a  weight (default: 100)
+  can  be  specified  which  should  roughly  correspond  to the computational
+  complexity of the function (lower weight = less complex = faster execution).
+  [23XF: ( ) \mapsto \mathtt{LawvereTierneyLocalModalityOperators}()[123X.[133X
+  
+  [1X1.10-24 AddLawvereTierneySubobjects[101X
+  
+  [33X[1;0Y[29X[2XAddLawvereTierneySubobjects[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddLawvereTierneySubobjects[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given    function    [23XF[123X   to   the   category   for   the   basic   operation
+  [10XLawvereTierneySubobjects[110X.   Optionally,  a  weight  (default:  100)  can  be
+  specified which should roughly correspond to the computational complexity of
+  the  function  (lower  weight  =  less  complex  = faster execution). [23XF: ( )
+  \mapsto \mathtt{LawvereTierneySubobjects}()[123X.[133X
+  
+  [1X1.10-25 AddLeftFiberMorphism[101X
+  
+  [33X[1;0Y[29X[2XAddLeftFiberMorphism[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddLeftFiberMorphism[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given  function [23XF[123X to the category for the basic operation [10XLeftFiberMorphism[110X.
+  Optionally,  a  weight  (default: 100) can be specified which should roughly
+  correspond  to  the computational complexity of the function (lower weight =
+  less    complex    =    faster   execution).   [23XF:   (   b,   c   )   \mapsto
+  \mathtt{LeftFiberMorphism}(b, c)[123X.[133X
+  
+  [1X1.10-26 AddLeftFiberMorphismWithGivenObjects[101X
+  
+  [33X[1;0Y[29X[2XAddLeftFiberMorphismWithGivenObjects[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddLeftFiberMorphismWithGivenObjects[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given    function    [23XF[123X   to   the   category   for   the   basic   operation
+  [10XLeftFiberMorphismWithGivenObjects[110X.  Optionally,  a weight (default: 100) can
+  be specified which should roughly correspond to the computational complexity
+  of  the  function  (lower  weight  =  less complex = faster execution). [23XF: (
+  Pbxc_b,           b,           c,           Pc           )           \mapsto
+  \mathtt{LeftFiberMorphismWithGivenObjects}(Pbxc_b, b, c, Pc)[123X.[133X
+  
+  [1X1.10-27 AddListOfSubobjects[101X
+  
+  [33X[1;0Y[29X[2XAddListOfSubobjects[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddListOfSubobjects[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given  function  [23XF[123X to the category for the basic operation [10XListOfSubobjects[110X.
+  Optionally,  a  weight  (default: 100) can be specified which should roughly
+  correspond  to  the computational complexity of the function (lower weight =
+  less    complex    =    faster    execution).    [23XF:   (   arg2   )   \mapsto
+  \mathtt{ListOfSubobjects}(arg2)[123X.[133X
+  
+  [1X1.10-28 AddLowerSegmentOfRelation[101X
+  
+  [33X[1;0Y[29X[2XAddLowerSegmentOfRelation[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddLowerSegmentOfRelation[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given    function    [23XF[123X   to   the   category   for   the   basic   operation
+  [10XLowerSegmentOfRelation[110X. Optionally, a weight (default: 100) can be specified
+  which  should  roughly  correspond  to  the  computational complexity of the
+  function  (lower  weight = less complex = faster execution). [23XF: ( a, b, mu )
+  \mapsto \mathtt{LowerSegmentOfRelation}(a, b, mu)[123X.[133X
+  
+  [1X1.10-29 AddLowerSegmentOfRelationWithGivenRange[101X
+  
+  [33X[1;0Y[29X[2XAddLowerSegmentOfRelationWithGivenRange[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddLowerSegmentOfRelationWithGivenRange[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given    function    [23XF[123X   to   the   category   for   the   basic   operation
+  [10XLowerSegmentOfRelationWithGivenRange[110X.  Optionally,  a  weight (default: 100)
+  can  be  specified  which  should  roughly  correspond  to the computational
+  complexity of the function (lower weight = less complex = faster execution).
+  [23XF: ( a, b, mu, Pa ) \mapsto \mathtt{LowerSegmentOfRelationWithGivenRange}(a,
+  b, mu, Pa)[123X.[133X
+  
+  [1X1.10-30 AddNonliftableMorphismFromDistinguishedObject[101X
+  
+  [33X[1;0Y[29X[2XAddNonliftableMorphismFromDistinguishedObject[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddNonliftableMorphismFromDistinguishedObject[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given    function    [23XF[123X   to   the   category   for   the   basic   operation
+  [10XNonliftableMorphismFromDistinguishedObject[110X.  Optionally,  a weight (default:
+  100)  can  be specified which should roughly correspond to the computational
+  complexity of the function (lower weight = less complex = faster execution).
+  [23XF:                (               iota               )               \mapsto
+  \mathtt{NonliftableMorphismFromDistinguishedObject}(iota)[123X.[133X
+  
+  [1X1.10-31 AddPLeftTransposeMorphism[101X
+  
+  [33X[1;0Y[29X[2XAddPLeftTransposeMorphism[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddPLeftTransposeMorphism[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given    function    [23XF[123X   to   the   category   for   the   basic   operation
+  [10XPLeftTransposeMorphism[110X. Optionally, a weight (default: 100) can be specified
+  which  should  roughly  correspond  to  the  computational complexity of the
+  function  (lower  weight  = less complex = faster execution). [23XF: ( a, b, f )
+  \mapsto \mathtt{PLeftTransposeMorphism}(a, b, f)[123X.[133X
+  
+  [1X1.10-32 AddPLeftTransposeMorphismWithGivenRange[101X
+  
+  [33X[1;0Y[29X[2XAddPLeftTransposeMorphismWithGivenRange[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddPLeftTransposeMorphismWithGivenRange[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given    function    [23XF[123X   to   the   category   for   the   basic   operation
+  [10XPLeftTransposeMorphismWithGivenRange[110X.  Optionally,  a  weight (default: 100)
+  can  be  specified  which  should  roughly  correspond  to the computational
+  complexity of the function (lower weight = less complex = faster execution).
+  [23XF:  ( a, b, f, Pb ) \mapsto \mathtt{PLeftTransposeMorphismWithGivenRange}(a,
+  b, f, Pb)[123X.[133X
+  
+  [1X1.10-33 AddPRightTransposeMorphism[101X
+  
+  [33X[1;0Y[29X[2XAddPRightTransposeMorphism[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddPRightTransposeMorphism[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given    function    [23XF[123X   to   the   category   for   the   basic   operation
+  [10XPRightTransposeMorphism[110X.   Optionally,   a  weight  (default:  100)  can  be
+  specified which should roughly correspond to the computational complexity of
+  the  function (lower weight = less complex = faster execution). [23XF: ( a, b, f
+  ) \mapsto \mathtt{PRightTransposeMorphism}(a, b, f)[123X.[133X
+  
+  [1X1.10-34 AddPRightTransposeMorphismWithGivenRange[101X
+  
+  [33X[1;0Y[29X[2XAddPRightTransposeMorphismWithGivenRange[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddPRightTransposeMorphismWithGivenRange[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given    function    [23XF[123X   to   the   category   for   the   basic   operation
+  [10XPRightTransposeMorphismWithGivenRange[110X.  Optionally,  a weight (default: 100)
+  can  be  specified  which  should  roughly  correspond  to the computational
+  complexity of the function (lower weight = less complex = faster execution).
+  [23XF: ( a, b, f, Pa ) \mapsto \mathtt{PRightTransposeMorphismWithGivenRange}(a,
+  b, f, Pa)[123X.[133X
+  
+  [1X1.10-35 AddPowerObject[101X
+  
+  [33X[1;0Y[29X[2XAddPowerObject[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddPowerObject[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given  function  [23XF[123X  to  the  category  for  the basic operation [10XPowerObject[110X.
+  Optionally,  a  weight  (default: 100) can be specified which should roughly
+  correspond  to  the computational complexity of the function (lower weight =
+  less    complex    =    faster    execution).    [23XF:   (   arg2   )   \mapsto
+  \mathtt{PowerObject}(arg2)[123X.[133X
+  
+  [1X1.10-36 AddPowerObjectFunctorial[101X
+  
+  [33X[1;0Y[29X[2XAddPowerObjectFunctorial[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddPowerObjectFunctorial[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given    function    [23XF[123X   to   the   category   for   the   basic   operation
+  [10XPowerObjectFunctorial[110X.  Optionally, a weight (default: 100) can be specified
+  which  should  roughly  correspond  to  the  computational complexity of the
+  function  (lower weight = less complex = faster execution). [23XF: ( f ) \mapsto
+  \mathtt{PowerObjectFunctorial}(f)[123X.[133X
+  
+  [1X1.10-37 AddPowerObjectFunctorialWithGivenPowerObjects[101X
+  
+  [33X[1;0Y[29X[2XAddPowerObjectFunctorialWithGivenPowerObjects[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddPowerObjectFunctorialWithGivenPowerObjects[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given    function    [23XF[123X   to   the   category   for   the   basic   operation
+  [10XPowerObjectFunctorialWithGivenPowerObjects[110X.  Optionally,  a weight (default:
+  100)  can  be specified which should roughly correspond to the computational
+  complexity of the function (lower weight = less complex = faster execution).
+  [23XF:          (          Pb,          f,          Pa         )         \mapsto
+  \mathtt{PowerObjectFunctorialWithGivenPowerObjects}(Pb, f, Pa)[123X.[133X
+  
+  [1X1.10-38 AddPowerObjectLeftEvaluationMorphism[101X
+  
+  [33X[1;0Y[29X[2XAddPowerObjectLeftEvaluationMorphism[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddPowerObjectLeftEvaluationMorphism[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given    function    [23XF[123X   to   the   category   for   the   basic   operation
+  [10XPowerObjectLeftEvaluationMorphism[110X.  Optionally,  a weight (default: 100) can
+  be specified which should roughly correspond to the computational complexity
+  of  the  function (lower weight = less complex = faster execution). [23XF: ( a )
+  \mapsto \mathtt{PowerObjectLeftEvaluationMorphism}(a)[123X.[133X
+  
+  [1X1.10-39 AddPowerObjectLeftEvaluationMorphismWithGivenObjects[101X
+  
+  [33X[1;0Y[29X[2XAddPowerObjectLeftEvaluationMorphismWithGivenObjects[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddPowerObjectLeftEvaluationMorphismWithGivenObjects[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given    function    [23XF[123X   to   the   category   for   the   basic   operation
+  [10XPowerObjectLeftEvaluationMorphismWithGivenObjects[110X.   Optionally,   a  weight
+  (default:  100)  can  be  specified  which  should roughly correspond to the
+  computational  complexity  of  the  function  (lower weight = less complex =
+  faster     execution).     [23XF:     (    Pa_xa,    a,    Omega    )    \mapsto
+  \mathtt{PowerObjectLeftEvaluationMorphismWithGivenObjects}(Pa_xa, a, Omega)[123X.[133X
+  
+  [1X1.10-40 AddPowerObjectRightEvaluationMorphism[101X
+  
+  [33X[1;0Y[29X[2XAddPowerObjectRightEvaluationMorphism[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddPowerObjectRightEvaluationMorphism[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given    function    [23XF[123X   to   the   category   for   the   basic   operation
+  [10XPowerObjectRightEvaluationMorphism[110X.  Optionally, a weight (default: 100) can
+  be specified which should roughly correspond to the computational complexity
+  of  the  function (lower weight = less complex = faster execution). [23XF: ( a )
+  \mapsto \mathtt{PowerObjectRightEvaluationMorphism}(a)[123X.[133X
+  
+  [1X1.10-41 AddPowerObjectRightEvaluationMorphismWithGivenObjects[101X
+  
+  [33X[1;0Y[29X[2XAddPowerObjectRightEvaluationMorphismWithGivenObjects[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddPowerObjectRightEvaluationMorphismWithGivenObjects[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given    function    [23XF[123X   to   the   category   for   the   basic   operation
+  [10XPowerObjectRightEvaluationMorphismWithGivenObjects[110X.   Optionally,  a  weight
+  (default:  100)  can  be  specified  which  should roughly correspond to the
+  computational  complexity  of  the  function  (lower weight = less complex =
+  faster     execution).     [23XF:     (     axPa,    a,    Omega    )    \mapsto
+  \mathtt{PowerObjectRightEvaluationMorphismWithGivenObjects}(axPa, a, Omega)[123X.[133X
+  
+  [1X1.10-42 AddProjectionInDirectProductComplement[101X
+  
+  [33X[1;0Y[29X[2XAddProjectionInDirectProductComplement[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddProjectionInDirectProductComplement[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given    function    [23XF[123X   to   the   category   for   the   basic   operation
+  [10XProjectionInDirectProductComplement[110X. Optionally, a weight (default: 100) can
+  be specified which should roughly correspond to the computational complexity
+  of  the function (lower weight = less complex = faster execution). [23XF: ( pi )
+  \mapsto \mathtt{ProjectionInDirectProductComplement}(pi)[123X.[133X
+  
+  [1X1.10-43 AddProjectionInDirectProductComplementWithGivenDirectProductComplement[101X
+  
+  [33X[1;0Y[29X[2XAddProjectionInDirectProductComplementWithGivenDirectProductComplement[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddProjectionInDirectProductComplementWithGivenDirectProductComplement[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given    function    [23XF[123X   to   the   category   for   the   basic   operation
+  [10XProjectionInDirectProductComplementWithGivenDirectProductComplement[110X.
+  Optionally,  a  weight  (default: 100) can be specified which should roughly
+  correspond  to  the computational complexity of the function (lower weight =
+  less   complex   =   faster  execution).  [23XF:  (  pi,  complement  )  \mapsto
+  \mathtt{ProjectionInDirectProductComplementWithGivenDirectProductComplement}(pi,
+  complement)[123X.[133X
+  
+  [1X1.10-44 AddPseudoComplementSubobject[101X
+  
+  [33X[1;0Y[29X[2XAddPseudoComplementSubobject[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddPseudoComplementSubobject[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given    function    [23XF[123X   to   the   category   for   the   basic   operation
+  [10XPseudoComplementSubobject[110X.  Optionally,  a  weight  (default:  100)  can  be
+  specified which should roughly correspond to the computational complexity of
+  the  function  (lower weight = less complex = faster execution). [23XF: ( arg2 )
+  \mapsto \mathtt{PseudoComplementSubobject}(arg2)[123X.[133X
+  
+  [1X1.10-45 AddPushoutComplement[101X
+  
+  [33X[1;0Y[29X[2XAddPushoutComplement[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddPushoutComplement[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given  function [23XF[123X to the category for the basic operation [10XPushoutComplement[110X.
+  Optionally,  a  weight  (default: 100) can be specified which should roughly
+  correspond  to  the computational complexity of the function (lower weight =
+  less    complex    =    faster   execution).   [23XF:   (   l,   m   )   \mapsto
+  \mathtt{PushoutComplement}(l, m)[123X.[133X
+  
+  [1X1.10-46 AddRelativePseudoComplementSubobject[101X
+  
+  [33X[1;0Y[29X[2XAddRelativePseudoComplementSubobject[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddRelativePseudoComplementSubobject[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given    function    [23XF[123X   to   the   category   for   the   basic   operation
+  [10XRelativePseudoComplementSubobject[110X.  Optionally,  a weight (default: 100) can
+  be specified which should roughly correspond to the computational complexity
+  of the function (lower weight = less complex = faster execution). [23XF: ( arg2,
+  arg3 ) \mapsto \mathtt{RelativePseudoComplementSubobject}(arg2, arg3)[123X.[133X
+  
+  [1X1.10-47 AddRelativeTruthMorphismOfAnd[101X
+  
+  [33X[1;0Y[29X[2XAddRelativeTruthMorphismOfAnd[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddRelativeTruthMorphismOfAnd[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given    function    [23XF[123X   to   the   category   for   the   basic   operation
+  [10XRelativeTruthMorphismOfAnd[110X.  Optionally,  a  weight  (default:  100)  can be
+  specified which should roughly correspond to the computational complexity of
+  the  function  (lower  weight  =  less complex = faster execution). [23XF: ( a )
+  \mapsto \mathtt{RelativeTruthMorphismOfAnd}(a)[123X.[133X
+  
+  [1X1.10-48 AddRelativeTruthMorphismOfAndWithGivenObjects[101X
+  
+  [33X[1;0Y[29X[2XAddRelativeTruthMorphismOfAndWithGivenObjects[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddRelativeTruthMorphismOfAndWithGivenObjects[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given    function    [23XF[123X   to   the   category   for   the   basic   operation
+  [10XRelativeTruthMorphismOfAndWithGivenObjects[110X.  Optionally,  a weight (default:
+  100)  can  be specified which should roughly correspond to the computational
+  complexity of the function (lower weight = less complex = faster execution).
+  [23XF:          (         PaxPa,         a,         Pa         )         \mapsto
+  \mathtt{RelativeTruthMorphismOfAndWithGivenObjects}(PaxPa, a, Pa)[123X.[133X
+  
+  [1X1.10-49 AddRelativeTruthMorphismOfFalse[101X
+  
+  [33X[1;0Y[29X[2XAddRelativeTruthMorphismOfFalse[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddRelativeTruthMorphismOfFalse[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given    function    [23XF[123X   to   the   category   for   the   basic   operation
+  [10XRelativeTruthMorphismOfFalse[110X.  Optionally,  a  weight  (default: 100) can be
+  specified which should roughly correspond to the computational complexity of
+  the  function  (lower  weight  =  less complex = faster execution). [23XF: ( a )
+  \mapsto \mathtt{RelativeTruthMorphismOfFalse}(a)[123X.[133X
+  
+  [1X1.10-50 AddRelativeTruthMorphismOfFalseWithGivenObjects[101X
+  
+  [33X[1;0Y[29X[2XAddRelativeTruthMorphismOfFalseWithGivenObjects[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddRelativeTruthMorphismOfFalseWithGivenObjects[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given    function    [23XF[123X   to   the   category   for   the   basic   operation
+  [10XRelativeTruthMorphismOfFalseWithGivenObjects[110X. Optionally, a weight (default:
+  100)  can  be specified which should roughly correspond to the computational
+  complexity of the function (lower weight = less complex = faster execution).
+  [23XF:          (          T,          a,          Pa          )         \mapsto
+  \mathtt{RelativeTruthMorphismOfFalseWithGivenObjects}(T, a, Pa)[123X.[133X
+  
+  [1X1.10-51 AddRelativeTruthMorphismOfImplies[101X
+  
+  [33X[1;0Y[29X[2XAddRelativeTruthMorphismOfImplies[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddRelativeTruthMorphismOfImplies[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given    function    [23XF[123X   to   the   category   for   the   basic   operation
+  [10XRelativeTruthMorphismOfImplies[110X.  Optionally,  a weight (default: 100) can be
+  specified which should roughly correspond to the computational complexity of
+  the  function  (lower  weight  =  less complex = faster execution). [23XF: ( a )
+  \mapsto \mathtt{RelativeTruthMorphismOfImplies}(a)[123X.[133X
+  
+  [1X1.10-52 AddRelativeTruthMorphismOfImpliesWithGivenObjects[101X
+  
+  [33X[1;0Y[29X[2XAddRelativeTruthMorphismOfImpliesWithGivenObjects[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddRelativeTruthMorphismOfImpliesWithGivenObjects[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given    function    [23XF[123X   to   the   category   for   the   basic   operation
+  [10XRelativeTruthMorphismOfImpliesWithGivenObjects[110X.    Optionally,    a   weight
+  (default:  100)  can  be  specified  which  should roughly correspond to the
+  computational  complexity  of  the  function  (lower weight = less complex =
+  faster     execution).     [23XF:     (     PaxPa,     a,     Pa    )    \mapsto
+  \mathtt{RelativeTruthMorphismOfImpliesWithGivenObjects}(PaxPa, a, Pa)[123X.[133X
+  
+  [1X1.10-53 AddRelativeTruthMorphismOfNot[101X
+  
+  [33X[1;0Y[29X[2XAddRelativeTruthMorphismOfNot[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddRelativeTruthMorphismOfNot[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given    function    [23XF[123X   to   the   category   for   the   basic   operation
+  [10XRelativeTruthMorphismOfNot[110X.  Optionally,  a  weight  (default:  100)  can be
+  specified which should roughly correspond to the computational complexity of
+  the  function  (lower  weight  =  less complex = faster execution). [23XF: ( a )
+  \mapsto \mathtt{RelativeTruthMorphismOfNot}(a)[123X.[133X
+  
+  [1X1.10-54 AddRelativeTruthMorphismOfNotWithGivenObjects[101X
+  
+  [33X[1;0Y[29X[2XAddRelativeTruthMorphismOfNotWithGivenObjects[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddRelativeTruthMorphismOfNotWithGivenObjects[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given    function    [23XF[123X   to   the   category   for   the   basic   operation
+  [10XRelativeTruthMorphismOfNotWithGivenObjects[110X.  Optionally,  a weight (default:
+  100)  can  be specified which should roughly correspond to the computational
+  complexity of the function (lower weight = less complex = faster execution).
+  [23XF:          (          Pa,          a,         Pa1         )         \mapsto
+  \mathtt{RelativeTruthMorphismOfNotWithGivenObjects}(Pa, a, Pa1)[123X.[133X
+  
+  [1X1.10-55 AddRelativeTruthMorphismOfOr[101X
+  
+  [33X[1;0Y[29X[2XAddRelativeTruthMorphismOfOr[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddRelativeTruthMorphismOfOr[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given    function    [23XF[123X   to   the   category   for   the   basic   operation
+  [10XRelativeTruthMorphismOfOr[110X.  Optionally,  a  weight  (default:  100)  can  be
+  specified which should roughly correspond to the computational complexity of
+  the  function  (lower  weight  =  less complex = faster execution). [23XF: ( a )
+  \mapsto \mathtt{RelativeTruthMorphismOfOr}(a)[123X.[133X
+  
+  [1X1.10-56 AddRelativeTruthMorphismOfOrWithGivenObjects[101X
+  
+  [33X[1;0Y[29X[2XAddRelativeTruthMorphismOfOrWithGivenObjects[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddRelativeTruthMorphismOfOrWithGivenObjects[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given    function    [23XF[123X   to   the   category   for   the   basic   operation
+  [10XRelativeTruthMorphismOfOrWithGivenObjects[110X.  Optionally,  a  weight (default:
+  100)  can  be specified which should roughly correspond to the computational
+  complexity of the function (lower weight = less complex = faster execution).
+  [23XF:          (         PaxPa,         a,         Pa         )         \mapsto
+  \mathtt{RelativeTruthMorphismOfOrWithGivenObjects}(PaxPa, a, Pa)[123X.[133X
+  
+  [1X1.10-57 AddRelativeTruthMorphismOfTrue[101X
+  
+  [33X[1;0Y[29X[2XAddRelativeTruthMorphismOfTrue[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddRelativeTruthMorphismOfTrue[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given    function    [23XF[123X   to   the   category   for   the   basic   operation
+  [10XRelativeTruthMorphismOfTrue[110X.  Optionally,  a  weight  (default:  100) can be
+  specified which should roughly correspond to the computational complexity of
+  the  function  (lower  weight  =  less complex = faster execution). [23XF: ( a )
+  \mapsto \mathtt{RelativeTruthMorphismOfTrue}(a)[123X.[133X
+  
+  [1X1.10-58 AddRelativeTruthMorphismOfTrueWithGivenObjects[101X
+  
+  [33X[1;0Y[29X[2XAddRelativeTruthMorphismOfTrueWithGivenObjects[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddRelativeTruthMorphismOfTrueWithGivenObjects[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given    function    [23XF[123X   to   the   category   for   the   basic   operation
+  [10XRelativeTruthMorphismOfTrueWithGivenObjects[110X.  Optionally, a weight (default:
+  100)  can  be specified which should roughly correspond to the computational
+  complexity of the function (lower weight = less complex = faster execution).
+  [23XF:          (          T,          a,          Pa          )         \mapsto
+  \mathtt{RelativeTruthMorphismOfTrueWithGivenObjects}(T, a, Pa)[123X.[133X
+  
+  [1X1.10-59 AddRightFiberMorphism[101X
+  
+  [33X[1;0Y[29X[2XAddRightFiberMorphism[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddRightFiberMorphism[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given function [23XF[123X to the category for the basic operation [10XRightFiberMorphism[110X.
+  Optionally,  a  weight  (default: 100) can be specified which should roughly
+  correspond  to  the computational complexity of the function (lower weight =
+  less    complex    =    faster   execution).   [23XF:   (   b,   c   )   \mapsto
+  \mathtt{RightFiberMorphism}(b, c)[123X.[133X
+  
+  [1X1.10-60 AddRightFiberMorphismWithGivenObjects[101X
+  
+  [33X[1;0Y[29X[2XAddRightFiberMorphismWithGivenObjects[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddRightFiberMorphismWithGivenObjects[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given    function    [23XF[123X   to   the   category   for   the   basic   operation
+  [10XRightFiberMorphismWithGivenObjects[110X.  Optionally, a weight (default: 100) can
+  be specified which should roughly correspond to the computational complexity
+  of  the  function  (lower  weight  =  less complex = faster execution). [23XF: (
+  cxPbxc,           b,           c,           Pb           )           \mapsto
+  \mathtt{RightFiberMorphismWithGivenObjects}(cxPbxc, b, c, Pb)[123X.[133X
+  
+  [1X1.10-61 AddSingletonMorphism[101X
+  
+  [33X[1;0Y[29X[2XAddSingletonMorphism[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddSingletonMorphism[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given  function [23XF[123X to the category for the basic operation [10XSingletonMorphism[110X.
+  Optionally,  a  weight  (default: 100) can be specified which should roughly
+  correspond  to  the computational complexity of the function (lower weight =
+  less    complex    =    faster    execution).    [23XF:    (    a    )   \mapsto
+  \mathtt{SingletonMorphism}(a)[123X.[133X
+  
+  [1X1.10-62 AddSingletonMorphismWithGivenPowerObject[101X
+  
+  [33X[1;0Y[29X[2XAddSingletonMorphismWithGivenPowerObject[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddSingletonMorphismWithGivenPowerObject[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given    function    [23XF[123X   to   the   category   for   the   basic   operation
+  [10XSingletonMorphismWithGivenPowerObject[110X.  Optionally,  a weight (default: 100)
+  can  be  specified  which  should  roughly  correspond  to the computational
+  complexity of the function (lower weight = less complex = faster execution).
+  [23XF: ( a, Pa ) \mapsto \mathtt{SingletonMorphismWithGivenPowerObject}(a, Pa)[123X.[133X
+  
+  [1X1.10-63 AddSubobjectClassifier[101X
+  
+  [33X[1;0Y[29X[2XAddSubobjectClassifier[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddSubobjectClassifier[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given    function    [23XF[123X   to   the   category   for   the   basic   operation
+  [10XSubobjectClassifier[110X.  Optionally,  a  weight (default: 100) can be specified
+  which  should  roughly  correspond  to  the  computational complexity of the
+  function  (lower  weight  = less complex = faster execution). [23XF: ( ) \mapsto
+  \mathtt{SubobjectClassifier}()[123X.[133X
+  
+  [1X1.10-64 AddSubobjectOfClassifyingMorphism[101X
+  
+  [33X[1;0Y[29X[2XAddSubobjectOfClassifyingMorphism[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddSubobjectOfClassifyingMorphism[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given    function    [23XF[123X   to   the   category   for   the   basic   operation
+  [10XSubobjectOfClassifyingMorphism[110X.  Optionally,  a weight (default: 100) can be
+  specified which should roughly correspond to the computational complexity of
+  the  function (lower weight = less complex = faster execution). [23XF: ( alpha )
+  \mapsto \mathtt{SubobjectOfClassifyingMorphism}(alpha)[123X.[133X
+  
+  [1X1.10-65 AddTruthMorphismOfAnd[101X
+  
+  [33X[1;0Y[29X[2XAddTruthMorphismOfAnd[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddTruthMorphismOfAnd[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given function [23XF[123X to the category for the basic operation [10XTruthMorphismOfAnd[110X.
+  Optionally,  a  weight  (default: 100) can be specified which should roughly
+  correspond  to  the computational complexity of the function (lower weight =
+  less     complex     =     faster     execution).    [23XF:    (    )    \mapsto
+  \mathtt{TruthMorphismOfAnd}()[123X.[133X
+  
+  [1X1.10-66 AddTruthMorphismOfAndWithGivenObjects[101X
+  
+  [33X[1;0Y[29X[2XAddTruthMorphismOfAndWithGivenObjects[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddTruthMorphismOfAndWithGivenObjects[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given    function    [23XF[123X   to   the   category   for   the   basic   operation
+  [10XTruthMorphismOfAndWithGivenObjects[110X.  Optionally, a weight (default: 100) can
+  be specified which should roughly correspond to the computational complexity
+  of  the  function  (lower  weight  =  less complex = faster execution). [23XF: (
+  Omega2,  Omega ) \mapsto \mathtt{TruthMorphismOfAndWithGivenObjects}(Omega2,
+  Omega)[123X.[133X
+  
+  [1X1.10-67 AddTruthMorphismOfFalse[101X
+  
+  [33X[1;0Y[29X[2XAddTruthMorphismOfFalse[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddTruthMorphismOfFalse[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given    function    [23XF[123X   to   the   category   for   the   basic   operation
+  [10XTruthMorphismOfFalse[110X.  Optionally,  a weight (default: 100) can be specified
+  which  should  roughly  correspond  to  the  computational complexity of the
+  function  (lower  weight  = less complex = faster execution). [23XF: ( ) \mapsto
+  \mathtt{TruthMorphismOfFalse}()[123X.[133X
+  
+  [1X1.10-68 AddTruthMorphismOfFalseWithGivenObjects[101X
+  
+  [33X[1;0Y[29X[2XAddTruthMorphismOfFalseWithGivenObjects[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddTruthMorphismOfFalseWithGivenObjects[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given    function    [23XF[123X   to   the   category   for   the   basic   operation
+  [10XTruthMorphismOfFalseWithGivenObjects[110X.  Optionally,  a  weight (default: 100)
+  can  be  specified  which  should  roughly  correspond  to the computational
+  complexity of the function (lower weight = less complex = faster execution).
+  [23XF:  (  T,  Omega  ) \mapsto \mathtt{TruthMorphismOfFalseWithGivenObjects}(T,
+  Omega)[123X.[133X
+  
+  [1X1.10-69 AddTruthMorphismOfImplies[101X
+  
+  [33X[1;0Y[29X[2XAddTruthMorphismOfImplies[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddTruthMorphismOfImplies[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given    function    [23XF[123X   to   the   category   for   the   basic   operation
+  [10XTruthMorphismOfImplies[110X. Optionally, a weight (default: 100) can be specified
+  which  should  roughly  correspond  to  the  computational complexity of the
+  function  (lower  weight  = less complex = faster execution). [23XF: ( ) \mapsto
+  \mathtt{TruthMorphismOfImplies}()[123X.[133X
+  
+  [1X1.10-70 AddTruthMorphismOfImpliesWithGivenObjects[101X
+  
+  [33X[1;0Y[29X[2XAddTruthMorphismOfImpliesWithGivenObjects[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddTruthMorphismOfImpliesWithGivenObjects[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given    function    [23XF[123X   to   the   category   for   the   basic   operation
+  [10XTruthMorphismOfImpliesWithGivenObjects[110X.  Optionally, a weight (default: 100)
+  can  be  specified  which  should  roughly  correspond  to the computational
+  complexity of the function (lower weight = less complex = faster execution).
+  [23XF:           (           Omega2,           Omega          )          \mapsto
+  \mathtt{TruthMorphismOfImpliesWithGivenObjects}(Omega2, Omega)[123X.[133X
+  
+  [1X1.10-71 AddTruthMorphismOfNot[101X
+  
+  [33X[1;0Y[29X[2XAddTruthMorphismOfNot[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddTruthMorphismOfNot[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given function [23XF[123X to the category for the basic operation [10XTruthMorphismOfNot[110X.
+  Optionally,  a  weight  (default: 100) can be specified which should roughly
+  correspond  to  the computational complexity of the function (lower weight =
+  less     complex     =     faster     execution).    [23XF:    (    )    \mapsto
+  \mathtt{TruthMorphismOfNot}()[123X.[133X
+  
+  [1X1.10-72 AddTruthMorphismOfNotWithGivenObjects[101X
+  
+  [33X[1;0Y[29X[2XAddTruthMorphismOfNotWithGivenObjects[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddTruthMorphismOfNotWithGivenObjects[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given    function    [23XF[123X   to   the   category   for   the   basic   operation
+  [10XTruthMorphismOfNotWithGivenObjects[110X.  Optionally, a weight (default: 100) can
+  be specified which should roughly correspond to the computational complexity
+  of  the  function  (lower  weight  =  less complex = faster execution). [23XF: (
+  Omega,  Omega1  ) \mapsto \mathtt{TruthMorphismOfNotWithGivenObjects}(Omega,
+  Omega1)[123X.[133X
+  
+  [1X1.10-73 AddTruthMorphismOfOr[101X
+  
+  [33X[1;0Y[29X[2XAddTruthMorphismOfOr[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddTruthMorphismOfOr[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given  function [23XF[123X to the category for the basic operation [10XTruthMorphismOfOr[110X.
+  Optionally,  a  weight  (default: 100) can be specified which should roughly
+  correspond  to  the computational complexity of the function (lower weight =
+  less     complex     =     faster     execution).    [23XF:    (    )    \mapsto
+  \mathtt{TruthMorphismOfOr}()[123X.[133X
+  
+  [1X1.10-74 AddTruthMorphismOfOrWithGivenObjects[101X
+  
+  [33X[1;0Y[29X[2XAddTruthMorphismOfOrWithGivenObjects[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddTruthMorphismOfOrWithGivenObjects[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given    function    [23XF[123X   to   the   category   for   the   basic   operation
+  [10XTruthMorphismOfOrWithGivenObjects[110X.  Optionally,  a weight (default: 100) can
+  be specified which should roughly correspond to the computational complexity
+  of  the  function  (lower  weight  =  less complex = faster execution). [23XF: (
+  Omega2,  Omega  ) \mapsto \mathtt{TruthMorphismOfOrWithGivenObjects}(Omega2,
+  Omega)[123X.[133X
+  
+  [1X1.10-75 AddTruthMorphismOfTrue[101X
+  
+  [33X[1;0Y[29X[2XAddTruthMorphismOfTrue[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddTruthMorphismOfTrue[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given    function    [23XF[123X   to   the   category   for   the   basic   operation
+  [10XTruthMorphismOfTrue[110X.  Optionally,  a  weight (default: 100) can be specified
+  which  should  roughly  correspond  to  the  computational complexity of the
+  function  (lower  weight  = less complex = faster execution). [23XF: ( ) \mapsto
+  \mathtt{TruthMorphismOfTrue}()[123X.[133X
+  
+  [1X1.10-76 AddTruthMorphismOfTrueWithGivenObjects[101X
+  
+  [33X[1;0Y[29X[2XAddTruthMorphismOfTrueWithGivenObjects[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddTruthMorphismOfTrueWithGivenObjects[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given    function    [23XF[123X   to   the   category   for   the   basic   operation
+  [10XTruthMorphismOfTrueWithGivenObjects[110X. Optionally, a weight (default: 100) can
+  be specified which should roughly correspond to the computational complexity
+  of  the  function  (lower weight = less complex = faster execution). [23XF: ( T,
+  Omega ) \mapsto \mathtt{TruthMorphismOfTrueWithGivenObjects}(T, Omega)[123X.[133X
+  
+  [1X1.10-77 AddUnionSubobject[101X
+  
+  [33X[1;0Y[29X[2XAddUnionSubobject[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddUnionSubobject[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given  function  [23XF[123X  to  the category for the basic operation [10XUnionSubobject[110X.
+  Optionally,  a  weight  (default: 100) can be specified which should roughly
+  correspond  to  the computational complexity of the function (lower weight =
+  less   complex   =   faster   execution).   [23XF:   (   arg2,  arg3  )  \mapsto
+  \mathtt{UnionSubobject}(arg2, arg3)[123X.[133X
+  
+  [1X1.10-78 AddUpperSegmentOfRelation[101X
+  
+  [33X[1;0Y[29X[2XAddUpperSegmentOfRelation[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddUpperSegmentOfRelation[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given    function    [23XF[123X   to   the   category   for   the   basic   operation
+  [10XUpperSegmentOfRelation[110X. Optionally, a weight (default: 100) can be specified
+  which  should  roughly  correspond  to  the  computational complexity of the
+  function  (lower  weight = less complex = faster execution). [23XF: ( a, b, mu )
+  \mapsto \mathtt{UpperSegmentOfRelation}(a, b, mu)[123X.[133X
+  
+  [1X1.10-79 AddUpperSegmentOfRelationWithGivenRange[101X
+  
+  [33X[1;0Y[29X[2XAddUpperSegmentOfRelationWithGivenRange[102X( [3XC[103X, [3XF[103X ) [32X operation[133X
+  [33X[1;0Y[29X[2XAddUpperSegmentOfRelationWithGivenRange[102X( [3XC[103X, [3XF[103X, [3Xweight[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YThe  arguments  are  a  category [23XC[123X and a function [23XF[123X. This operation adds the
+  given    function    [23XF[123X   to   the   category   for   the   basic   operation
+  [10XUpperSegmentOfRelationWithGivenRange[110X.  Optionally,  a  weight (default: 100)
+  can  be  specified  which  should  roughly  correspond  to the computational
+  complexity of the function (lower weight = less complex = faster execution).
+  [23XF: ( a, b, mu, Pb ) \mapsto \mathtt{UpperSegmentOfRelationWithGivenRange}(a,
+  b, mu, Pb)[123X.[133X
+  
+  
+  [1X1.11 [33X[0;0YCoproduct and direct product complements[133X[101X
+  
+  [1X1.11-1 CoproductComplement[101X
+  
+  [33X[1;0Y[29X[2XCoproductComplement[102X( [3Xiota[103X ) [32X attribute[133X
+  [6XReturns:[106X  [33X[0;10Yan object[133X
+  
+  [33X[0;0YThe  argument  is a morphism [3Xiota[103X[23X: S \to T[123X which is a coproduct injection of
+  some  binary coproduct. The output is an object [23XC[123X such that [23XS \sqcup C \cong
+  T[123X.[133X
+  
+  [1X1.11-2 InjectionOfCoproductComplement[101X
+  
+  [33X[1;0Y[29X[2XInjectionOfCoproductComplement[102X( [3Xiota[103X ) [32X attribute[133X
+  [6XReturns:[106X  [33X[0;10Ya morphism in [23X\mathrm{Hom}( C, \mathrm{Target}( \iota ) )[123X[133X
+  
+  [33X[0;0YThe  argument  is a morphism [3Xiota[103X[23X: S \to T[123X which is a coproduct injection of
+  some  binary coproduct. The output is a coproduct injection [23X\iota_2: C \to T[123X
+  such  that [10XUniversalMorphismFromCoproduct[110X( [3Xiota[103X, [23X\iota_2[123X )[23X: S \sqcup C \to T[123X
+  is an isomorphism.[133X
+  
+  [1X1.11-3 InjectionOfCoproductComplementWithGivenCoproductComplement[101X
+  
+  [33X[1;0Y[29X[2XInjectionOfCoproductComplementWithGivenCoproductComplement[102X( [3Xiota[103X, [3XC[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ya morphism in [23X\mathrm{Hom}( C, \mathrm{Target}( \iota ) )[123X[133X
+  
+  [33X[0;0YThe  argument  is a morphism [3Xiota[103X[23X: S \to T[123X which is a coproduct injection of
+  some  binary  coproduct  and  a  coproduct  complement  [3XC[103X.  The  output is a
+  coproduct      injection      [23X\iota_2:[123X     [3XC[103X     [23X\to     T[123X     such     that
+  [10XUniversalMorphismFromCoproduct[110X(  [3Xiota[103X,  [23X\iota_2[123X  )[23X:  S  \sqcup C \to T[123X is an
+  isomorphism.[133X
+  
+  [1X1.11-4 DirectProductComplement[101X
+  
+  [33X[1;0Y[29X[2XDirectProductComplement[102X( [3Xpi[103X ) [32X attribute[133X
+  [6XReturns:[106X  [33X[0;10Yan object[133X
+  
+  [33X[0;0YThe argument is a morphism [3Xpi[103X[23X: S \to T[123X which is a product projection of some
+  binary  direct product. The output is an object [23XC[123X such that [23XS \times C \cong
+  T[123X.[133X
+  
+  [1X1.11-5 ProjectionInDirectProductComplement[101X
+  
+  [33X[1;0Y[29X[2XProjectionInDirectProductComplement[102X( [3Xpi[103X ) [32X attribute[133X
+  [6XReturns:[106X  [33X[0;10Ya morphism in [23X\mathrm{Hom}( C, \mathrm{Target}( \pi ) )[123X[133X
+  
+  [33X[0;0YThe  argument is a morphism [3Xpi[103X[23X: S \to T[123X which is a direct product projection
+  of  some  binary  direct  product. The output is a direct product projection
+  [23X\pi_2:  C \to T[123X such that [10XUniversalMorphismIntoDirectProduct[110X( [3Xpi[103X, [23X\pi_2[123X )[23X: T
+  \to S \times C[123X is an isomorphism.[133X
+  
+  [1X1.11-6 ProjectionInDirectProductComplementWithGivenDirectProductComplement[101X
+  
+  [33X[1;0Y[29X[2XProjectionInDirectProductComplementWithGivenDirectProductComplement[102X( [3Xpi[103X, [3XC[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ya morphism in [23X\mathrm{Hom}( C, \mathrm{Target}( \pi ) )[123X[133X
+  
+  [33X[0;0YThe  argument is a morphism [3Xpi[103X[23X: S \to T[123X which is a direct product projection
+  of  some binary direct product and a coproduct complement [3XC[103X. The output is a
+  direct     product     projection    [23X\pi_2:[123X    [3XC[103X    [23X\to    T[123X    such    that
+  [10XUniversalMorphismIntoDirectProduct[110X(  [3Xpi[103X,  [23X\pi_2[123X  )[23X:  T  \to S \times C[123X is an
+  isomorphism.[133X
+  

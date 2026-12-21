@@ -1,0 +1,34 @@
+  
+  [1X3 [33X[0;0YTools[133X[101X
+  
+  
+  [1X3.1 [33X[0;0YVisualizing posets of subobjects[133X[101X
+  
+  [1X3.1-1 DigraphOfSubobjects[101X
+  
+  [33X[1;0Y[29X[2XDigraphOfSubobjects[102X( [3XA[103X, [3Xsubobjs[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ya digraph[133X
+  
+  [33X[0;0YThe  argument  is  an  object  [3XA[103X  and a list [3Xsubobjs[103X of subobjects of [3XA[103X. The
+  output  is the reflexive transitive reduction of the poset of all subobjects
+  in [3Xsubobjs[103X.[133X
+  
+  [1X3.1-2 DigraphOfSubobjects[101X
+  
+  [33X[1;0Y[29X[2XDigraphOfSubobjects[102X( [3XA[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ya digraph[133X
+  
+  [33X[0;0YThe  argument  is  an  object  [3XA[103X.  The  output  is  the reflexive transitive
+  reduction of the poset of all subobjects of [3XA[103X.[133X
+  
+  [1X3.1-3 Visualize[101X
+  
+  [33X[1;0Y[29X[2XVisualize[102X( [3XD[103X ) [32X operation[133X
+  [6XReturns:[106X  [33X[0;10Ynothing[133X
+  
+  [33X[0;0YOpens a PDF with the graph of the digraph D of subobjects.[133X
+  
+  [1X3.1-4 SvgString[101X
+  
+  [33X[1;0Y[29X[2XSvgString[102X( [3Xdigraph[103X ) [32X attribute[133X
+  
