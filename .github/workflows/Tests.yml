@@ -55,10 +55,10 @@ jobs:
           if [ -d "CAP_project/CartesianCategories" ]; then make -C "CAP_project/CartesianCategories" doc; fi
           if [ -d "CAP_project/AdditiveClosuresForCAP" ]; then make -C "CAP_project/AdditiveClosuresForCAP" doc; fi
           if [ -d "CAP_project/FreydCategoriesForCAP" ]; then make -C "CAP_project/FreydCategoriesForCAP" doc; fi
+          if [ -d "CAP_project/Toposes" ]; then make -C "CAP_project/Toposes" doc; fi
           if [ -d "homalg_project/homalg" ]; then make -C "homalg_project/homalg" doc; fi
           if [ -d "homalg_project/Modules" ]; then make -C "homalg_project/Modules" doc; fi
           if [ -d "CategoricalTowers/ToolsForCategoricalTowers" ]; then make -C "CategoricalTowers/ToolsForCategoricalTowers" doc; fi
-          if [ -d "CategoricalTowers/Toposes" ]; then make -C "CategoricalTowers/Toposes" doc; fi
       - name: Package dependencies
         run: |
           tar cf /tmp/deps.tar --exclude='.git' \
@@ -69,7 +69,8 @@ jobs:
             CAP_project/MonoidalCategories/doc/ \
             CAP_project/CartesianCategories/doc/ \
             CAP_project/AdditiveClosuresForCAP/doc/ \
-            CAP_project/FreydCategoriesForCAP/doc/
+            CAP_project/FreydCategoriesForCAP/doc/ \
+            CAP_project/Toposes/doc/
       - name: Upload deps artifact
         uses: actions/upload-artifact@v4
         with:
@@ -86,6 +87,7 @@ jobs:
         config:
           - { packages: [CAP, ActionsForCAP, AttributeCategoryForCAP, GroupRepresentationsForCAP, GroupsAsCategoriesForCAP] }
           - { packages: [CartesianCategories, MonoidalCategories] }
+          - { packages: [Toposes] }
           - { packages: [ComplexesAndFilteredObjectsForCAP, InternalExteriorAlgebraForCAP, HomologicalAlgebraForCAP, GeneralizedMorphismsForCAP, ToricSheaves] }
           - { packages: [CompilerForCAP] }
           - { packages: [LinearAlgebraForCAP, LinearClosuresForCAP, AdditiveClosuresForCAP, FreydCategoriesForCAP] }
@@ -122,6 +124,10 @@ jobs:
         run: |
           tar xf /tmp/deps.tar
           cp ./CAP_project/dev/ci_gaprc /home/gap/.gap/gaprc
+      - name: Clone FinSetsForCAP only if Toposes is included (remove this step when FinSetsForCAP is moved to CAP_project)
+        if: contains(matrix.config.packages, 'Toposes')
+        run: |
+          git clone --depth 1 https://github.com/homalg-project/FinSetsForCAP.git
       - name: Test ${{ matrix.config.targets && format('{0}_{1}', matrix.config.package, join(matrix.config.targets, '_')) || matrix.config.package || join(matrix.config.packages, '_') }}
         run: |
           PACKAGES="${{ matrix.config.package || join(matrix.config.packages, ' ') }}"
