@@ -1,0 +1,249 @@
+@Chapter The skeletal category of finite sets
+
+@Section Attributes
+@Section Constructors
+@Section Random Methods
+@Section Tools
+@Section GAP Categories
+@Section Examples
+
+@Subsection SkeletalIsHomSetInhabited
+@InsertChunk SkeletalIsHomSetInhabited
+
+@Subsection Skeletal WellDefined
+@InsertChunk SkeletalWellDefined
+
+@Subsection Skeletal PreCompose
+@InsertChunk SkeletalPreCompose
+
+@Subsection Skeletal Monomophisms and Epimophisms
+@InsertChunk SkeletalMonoEpi
+
+@Subsection Skeletal Initial and Terminal Objects
+@InsertChunk SkeletalInitialTerminal
+
+@Subsection Projective and Injective Objects
+@InsertChunk SkeletalIsProjective
+@InsertChunk SkeletalIsInjective
+
+@Subsection Skeletal Product
+@InsertChunk SkeletalDirectProduct
+
+@Subsection Skeletal Coproduct
+@InsertChunk SkeletalCoproduct
+
+@Subsection Skeletal Image
+@InsertChunk SkeletalImageObject
+@InsertChunk SkeletalImageEmbedding
+@InsertChunk SkeletalCoastrictionToImage
+
+@Subsection Skeletal Coimage
+@InsertChunk SkeletalCoimageObject
+
+@Subsection Skeletal Preimage
+@InsertChunk SkeletalPreimage
+
+@Subsection Skeletal Equalizer
+@InsertChunk SkeletalEqualizer
+
+@Subsection Skeletal Pullback
+@InsertChunk SkeletalFiberProduct
+
+@Subsection Skeletal Coequalizer
+@InsertChunk SkeletalCoequalizer
+
+@Subsection Skeletal Pushout
+@InsertChunk SkeletalPushout
+
+@Subsection Skeletal Cartesian Lambda Introduction
+@InsertChunk SkeletalCartesianLambdaIntroduction
+
+@Subsection Skeletal Lift
+@InsertChunk SkeletalLift
+
+@Subsection Skeletal Colift
+@InsertChunk SkeletalColift
+
+@Subsection Skeletal singleton morphism
+@InsertChunk SkeletalSingletonMorphism
+
+@Subsection Skeletal topos properties
+@InsertChunk SkeletalTopos
+
+@Subsection Skeletal Subobject Classifier
+@InsertChunk SkeletalSubobjectClassifier
+@InsertChunk SkeletalHeytingAlgebraOfSubobjects
+
+@Subsection Skeletal Pushout Complement
+@InsertChunk SkeletalPushoutComplement
+
+@Subsection Morphisms of external Hom
+@InsertChunk SkeletalMorphismsOfExternalHom
+
+@Subsection Exact cover with global elements
+@InsertChunk SkeletalExactCoverWithGlobalElements
+
+@Subsection Random Methods
+@InsertChunk SkeletalRandomMethods
+
+@Chapter The skeletal category of finite sets with counting starting at 1
+
+@Section Attributes
+@Section Constructors
+@Section Tools
+@Section GAP Categories
+@Section Examples
+
+@Subsection SkeletalIsHomSetInhabited
+@InsertChunk Skeletal1IsHomSetInhabited
+
+@Subsection Skeletal WellDefined
+@InsertChunk Skeletal1WellDefined
+
+@Subsection Skeletal PreCompose
+@InsertChunk Skeletal1PreCompose
+
+@Subsection Skeletal Monomophisms and Epimophisms
+@InsertChunk Skeletal1MonoEpi
+
+@Subsection Skeletal Initial and Terminal Objects
+@InsertChunk Skeletal1InitialTerminal
+
+@Subsection Projective and Injective Objects
+@InsertChunk Skeletal1IsProjective
+@InsertChunk Skeletal1IsInjective
+
+@Subsection Skeletal Product
+@InsertChunk Skeletal1DirectProduct
+
+@Subsection Skeletal Coproduct
+@InsertChunk Skeletal1Coproduct
+
+@Subsection Skeletal Image
+@InsertChunk Skeletal1ImageObject
+@InsertChunk Skeletal1ImageEmbedding
+@InsertChunk Skeletal1CoastrictionToImage
+
+@Subsection Skeletal Coimage
+@InsertChunk Skeletal1CoimageObject
+
+@Subsection Skeletal Preimage
+@InsertChunk Skeletal1Preimage
+
+@Subsection Skeletal Equalizer
+@InsertChunk Skeletal1Equalizer
+
+@Subsection Skeletal Pullback
+@InsertChunk Skeletal1FiberProduct
+
+@Subsection Skeletal Coequalizer
+@InsertChunk Skeletal1Coequalizer
+
+@Subsection Skeletal Pushout
+@InsertChunk Skeletal1Pushout
+
+@Subsection Skeletal Cartesian Lambda Introduction
+@InsertChunk Skeletal1CartesianLambdaIntroduction
+
+@Subsection Skeletal Lift
+@InsertChunk Skeletal1Lift
+
+@Subsection Skeletal Colift
+@InsertChunk Skeletal1Colift
+
+@Subsection Skeletal singleton morphism
+@InsertChunk Skeletal1SingletonMorphism
+
+@Subsection Skeletal topos properties
+@InsertChunk Skeletal1Topos
+
+@Subsection Skeletal Subobject Classifier
+@InsertChunk Skeletal1SubobjectClassifier
+@InsertChunk Skeletal1HeytingAlgebraOfSubobjects
+
+@Subsection Skeletal Pushout Complement
+@InsertChunk Skeletal1PushoutComplement
+
+@Subsection Morphisms of external Hom
+@InsertChunk Skeletal1MorphismsOfExternalHom
+
+@Subsection Exact cover with global elements
+@InsertChunk Skeletal1ExactCoverWithGlobalElements
+
+@Chapter The category of finite sets
+
+@Section Attributes
+@Section Constructors
+@Section Tools
+@Section GAP Categories
+@Section Examples
+
+@Subsection IsHomSetInhabited
+@InsertChunk IsHomSetInhabited
+
+@Subsection PreCompose
+@InsertChunk PreCompose
+
+@Subsection IsEpimorphism and IsMonomorhism
+@InsertChunk IsEpiMono
+
+@Subsection Initial and Terminal Objects
+@InsertChunk InitialTerminal
+
+@Subsection Projective and Injective Objects
+@InsertChunk IsProjective
+@InsertChunk IsInjective
+
+@Subsection Product
+@InsertChunk DirectProduct
+
+@Subsection Coproduct
+@InsertChunk Coproduct
+
+@Subsection Image
+@InsertChunk ImageObject
+
+@Subsection Coimage
+@InsertChunk CoimageObject
+
+@Subsection Equalizer
+@InsertChunk Equalizer
+
+@Subsection Pullback
+@InsertChunk FiberProduct
+
+@Subsection Coequalizer
+@InsertChunk Coequalizer
+
+@Subsection Pushout
+@InsertChunk Pushout
+
+@Subsection Cartesian Lambda Introduction
+@InsertChunk CartesianLambdaIntroduction
+
+@Subsection Lift
+@InsertChunk Lift
+
+@Subsection Colift
+@InsertChunk Colift
+
+@Subsection Singleton morphism
+@InsertChunk SingletonMorphism
+
+@Subsection Topos properties
+@InsertChunk Topos
+
+@Subsection Subobject Classifier
+@InsertChunk SubobjectClassifier
+@InsertChunk HeytingAlgebraOfSubobjects
+
+@Subsection Pushout Complement
+@InsertChunk PushoutComplement
+
+@Chapter Precompilation
+
+@Section Precompiling ProjectionInFactorOfBinaryDirectProduct
+
+@Section Precompiling the skeletal category of finite sets
+
+@Section Precompiling the skeletal category of finite sets with counting starting at 1

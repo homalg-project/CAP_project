@@ -2,7 +2,7 @@ codecov:
   disable_default_path_fixes: true
   require_ci_to_pass: false
 comment:
-  after_n_builds: 21
+  after_n_builds: 22
 flags:
   CAP:
     paths:
@@ -25,6 +25,9 @@ flags:
   ComplexesAndFilteredObjectsForCAP:
     paths:
       - "ComplexesAndFilteredObjectsForCAP/"
+  FinSetsForCAP:
+    paths:
+      - "FinSetsForCAP/"
   FreydCategoriesForCAP:
     paths:
       - "FreydCategoriesForCAP/"
