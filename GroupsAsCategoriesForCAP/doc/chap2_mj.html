@@ -31,6 +31,8 @@
 
 
 <div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">LoadPackage( "GroupsAsCategoriesForCAP", false );</span>
+true
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">G := SymmetricGroup( 3 );;</span>
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">CG := GroupAsCategory( G );;</span>
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">u := GroupAsCategoryUniqueObject( CG );;</span>
@@ -59,7 +61,6 @@ true
 true
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">alpha * Colift( alpha, gamma ) = gamma;</span>
 true
-#@if IsPackageMarkedForLoading( "FinSetsForCAP", "&gt;= 2023.07-03" )
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Length( HomomorphismStructureOnObjects( u, u ) ) = Size( G );</span>
 true
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">InterpretMorphismFromDistinguishedObjectToHomomorphismStructureAsMorphism(</span>
@@ -70,12 +71,11 @@ true
 <span class="GAPprompt">&gt;</span> <span class="GAPinput">=</span>
 <span class="GAPprompt">&gt;</span> <span class="GAPinput">gamma * alpha * Inverse( gamma );</span>
 true
-#@fi
 </pre></div>
 
 
 <div class="example"><pre>
-<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">LoadPackage( "GroupsAsCategoriesForCAP" );</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">LoadPackage( "GroupsAsCategoriesForCAP", false );</span>
 true
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">S5 := SymmetricGroup( 5 );; SetName( S5, "S5" );;</span>
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">CS5 := GroupAsCategory( S5 );;</span>

@@ -10,8 +10,8 @@ SetPackageInfo( rec(
 
 PackageName := "GroupsAsCategoriesForCAP",
 Subtitle := "Groups as categories on one object",
-Version := "2026.12-03",
-Date := "2026-12-15",
+Version := "2026.12-04",
+Date := "2026-12-22",
 License := "GPL-2.0-or-later",
 
 Persons := [
@@ -85,18 +85,11 @@ PackageDoc := rec(
 Dependencies := rec(
   GAP := ">= 4.13.0",
   NeededOtherPackages := [ [ "CAP", ">= 2026.12-17" ],
+                           [ "FinSetsForCAP", ">= 2023.07-03" ],
                          ],
-  SuggestedOtherPackages := [ [ "FinSetsForCAP", ">= 2023.07-03" ],
-                            ],
+  SuggestedOtherPackages := [ ],
   ExternalConditions := [ ],
 ),
-
-Extensions := [
-  rec(
-    needed := [ [ "FinSetsForCAP", ">= 2023.07-03" ] ],
-    filename := "gap/HomomorphismStructure.gi",
-  ),
-],
 
 AvailabilityTest := function()
         return true;
