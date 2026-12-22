@@ -2,10 +2,9 @@
 
 #! @Section Linear closure of categories
 
-LoadPackage( "LinearClosuresForCAP" );;
-
 #! @Example
-#! #@if IsPackageMarkedForLoading( "FinSetsForCAP", ">= 2023.07-03" )
+LoadPackage( "LinearClosuresForCAP", false );
+#! true
 G := SymmetricGroup( 3 );;
 CG := GroupAsCategory( G );;
 compare_func := function( g, h ) return UnderlyingGroupElement( g ) < UnderlyingGroupElement( h ); end;;
@@ -29,18 +28,16 @@ Lift( a + b, a ) * a = a + b;
 #! true
 IsLiftable( a + b, -2*a ); ## over Q this is liftable
 #! false
-#! #@fi
 #! @EndExample
 
 #! @Example
-#! #@if IsPackageMarkedForLoading( "FinSetsForCAP", ">= 2023.07-03" )
 Q := HomalgFieldOfRationals( );;
 QSkeletalFinSets := LinearClosure( Q, SkeletalFinSets );
 #! LinearClosure( SkeletalFinSets )
 Display( QSkeletalFinSets );
 #! A CAP category with name LinearClosure( SkeletalFinSets ):
 #! 
-#! 22 primitive operations were used to derive 69 operations for this category which algorithmically
+#! 22 primitive operations were used to derive 70 operations for this category which algorithmically
 #! * IsEquippedWithHomomorphismStructure
 #! * IsLinearCategoryOverCommutativeRingWithFinitelyGeneratedFreeExternalHoms
 #! and furthermore mathematically
@@ -54,5 +51,4 @@ hom_UU := BasisOfExternalHom( U, U );;
 Length( hom_UU );
 #! 4
 Assert( 0, hom_UU[1] + hom_UU[2] = hom_UU[2] + hom_UU[1] );
-#! #@fi
 #! @EndExample

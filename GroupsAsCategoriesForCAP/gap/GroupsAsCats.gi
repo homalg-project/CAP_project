@@ -64,12 +64,8 @@ InstallMethod( GROUP_AS_CATEGORY,
         
         SetIsFiniteCategory( group_as_category, true );
         
-        if IsPackageMarkedForLoading( "FinSetsForCAP", ">= 2023.07-03" ) then
+        SET_HOMOMORPHISM_STRUCTURE_ATTRIBUTES_FOR_GROUP_AS_CATEGORY( group_as_category );
             
-            SET_HOMOMORPHISM_STRUCTURE_ATTRIBUTES_FOR_GROUP_AS_CATEGORY( group_as_category );
-            
-        fi;
-        
     fi;
     
     INSTALL_FUNCTIONS_FOR_GROUP_AS_CATEGORY( group_as_category, is_finite );
@@ -365,11 +361,7 @@ InstallGlobalFunction( INSTALL_FUNCTIONS_FOR_GROUP_AS_CATEGORY,
             
         end );
         
-        if IsPackageMarkedForLoading( "FinSetsForCAP", ">= 2023.07-03" ) then
-            
-            INSTALL_HOMOMORPHISM_STRUCTURE_FOR_GROUP_AS_CATEGORY( group_as_category );
-            
-        fi;
+        INSTALL_HOMOMORPHISM_STRUCTURE_FOR_GROUP_AS_CATEGORY( group_as_category );
         
     fi;
     

@@ -2,23 +2,20 @@
 
 #! @Section Matrices over ZG
 
-LoadPackage( "LinearClosuresForCAP" );;
-
 #! Construction of a tower of categories
 
 #! @Example
-#! #@if IsPackageMarkedForLoading( "FinSetsForCAP", ">= 2023.07-03" )
+LoadPackage( "LinearClosuresForCAP", false );
+#! true
 G := SymmetricGroup( 3 );;
 CG := GroupAsCategory( G );;
 ZZZ := HomalgRingOfIntegers( );;
 ZCG := LinearClosure( ZZZ, CG );;
 RowsG := AdditiveClosure( ZCG );;
-#! #@fi
 #! @EndExample
 
 #! Construction of elements
 #! @Example
-#! #@if IsPackageMarkedForLoading( "FinSetsForCAP", ">= 2023.07-03" )
 a := (1,2)/CG/ZCG;;
 b := (2,3)/CG/ZCG;;
 e := ()/CG/ZCG;;
@@ -27,12 +24,10 @@ u := GroupAsCategoryUniqueObject( CG );;
 v := LinearClosureObject( ZCG, u );;
 u := AsAdditiveClosureObject( v );;
 HomStructure( u, omega );;
-#! #@fi
 #! @EndExample
 
 #! A random lifting problem over ZG
 #! @Example
-#! #@if IsPackageMarkedForLoading( "FinSetsForCAP", ">= 2023.07-03" )
 elem := Elements( G );;
 elem := List( elem, x -> x/CG/ZCG );;
 rand_elem := function() local coeffs; coeffs := List( [ 1 .. 6 ], i -> Random( [ -20 .. 20 ] ) ); if ForAll( coeffs, IsZero ) then return ZeroMorphism( v, v ); fi; return Sum( List( [ 1 .. 6 ], i -> Random( [ -20 .. 20 ] ) * One( ZZZ ) * elem[i] ) ); end;;
@@ -52,5 +47,4 @@ gamma := PreCompose( alpha, beta );;
 lift := Lift( gamma, beta );;
 PreCompose( lift, beta ) = gamma;
 #! true
-#! #@fi
 #! @EndExample

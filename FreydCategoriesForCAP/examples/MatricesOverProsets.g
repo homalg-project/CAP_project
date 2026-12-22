@@ -2,10 +2,9 @@
 
 #! @Section Matrices over ZP_K
 
-LoadPackage( "FreydCategoriesForCAP" );;
-
 #! @Example
-#! #@if IsPackageMarkedForLoading( "FinSetsForCAP", ">= 2023.07-03" )
+LoadPackage( "FreydCategoriesForCAP", false );
+#! true
 #Incidence matrix of our proset
 K := [ [1, 1, 1], [0, 1, 1], [0, 1, 1] ];;
 #Construction of a tower of categories
@@ -53,5 +52,4 @@ gamma := PreCompose( alpha, beta );;
 lift := Lift( gamma, beta );;
 PreCompose(lift, beta) = gamma;
 #! true
-#! #@fi
 #! @EndExample

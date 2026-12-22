@@ -20,6 +20,8 @@ ReadPackage( "FreydCategoriesForCAP", "gap/AdelmanCategory.gi" );
 
 #= comment for Julia
 ReadPackage( "FreydCategoriesForCAP", "gap/GradedModulePresentationsByFreyd/GradedModulePresentationsByFreyd.gi" );
+
+ReadPackage( "FreydCategoriesForCAP", "gap/ProSetsAsCats.gi" );
 # =#
 
 ReadPackage( "FreydCategoriesForCAP", "gap/GradeFiltration.gi" );

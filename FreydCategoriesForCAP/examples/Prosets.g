@@ -2,16 +2,13 @@
 
 #! @Section Prosets
 
-LoadPackage( "FreydCategoriesForCAP" );;
-
 #! @Example
-#! #@if IsPackageMarkedForLoading( "FinSetsForCAP", ">= 2023.07-03" )
+LoadPackage( "FreydCategoriesForCAP", false );
+#! true
 K := [ [1, 1, 1], [0, 1, 1], [0, 1, 1] ];;
 L := [ [1, 1, 0], [0, 1, 1], [0, 0, 1] ];;
 
-
 P_K := ProSetAsCategory(K);;
-
 
 #ProSetAsCategory(L);
 
@@ -49,5 +46,4 @@ Colift(alpha, gamma) = beta;
 #! true
 alpha = HomStructure(a, b, HomStructure(alpha));
 #! true
-#! #@fi
 #! @EndExample

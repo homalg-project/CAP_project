@@ -1,7 +1,7 @@
 #! @Chapter Examples and Tests
 
 #! @Example
-LoadPackage( "GroupsAsCategoriesForCAP" );
+LoadPackage( "GroupsAsCategoriesForCAP", false );
 #! true
 S5 := SymmetricGroup( 5 );; SetName( S5, "S5" );;
 CS5 := GroupAsCategory( S5 );;
