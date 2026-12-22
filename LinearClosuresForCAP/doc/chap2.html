@@ -38,7 +38,8 @@
 
 
 <div class="example"><pre>
-#@if IsPackageMarkedForLoading( "FinSetsForCAP", "&gt;= 2023.07-03" )
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">LoadPackage( "LinearClosuresForCAP", false );</span>
+true
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">G := SymmetricGroup( 3 );;</span>
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">CG := GroupAsCategory( G );;</span>
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">compare_func := function( g, h ) return UnderlyingGroupElement( g ) &lt; UnderlyingGroupElement( h ); end;;</span>
@@ -62,19 +63,17 @@ false
 true
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsLiftable( a + b, -2*a ); ## over Q this is liftable</span>
 false
-#@fi
 </pre></div>
 
 
 <div class="example"><pre>
-#@if IsPackageMarkedForLoading( "FinSetsForCAP", "&gt;= 2023.07-03" )
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Q := HomalgFieldOfRationals( );;</span>
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">QSkeletalFinSets := LinearClosure( Q, SkeletalFinSets );</span>
 LinearClosure( SkeletalFinSets )
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( QSkeletalFinSets );</span>
 A CAP category with name LinearClosure( SkeletalFinSets ):
 
-22 primitive operations were used to derive 69 operations for this category which algorithmically
+22 primitive operations were used to derive 70 operations for this category which algorithmically
 * IsEquippedWithHomomorphismStructure
 * IsLinearCategoryOverCommutativeRingWithFinitelyGeneratedFreeExternalHoms
 and furthermore mathematically
@@ -88,7 +87,6 @@ LinearClosureObject(|2|)
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Length( hom_UU );</span>
 4
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Assert( 0, hom_UU[1] + hom_UU[2] = hom_UU[2] + hom_UU[1] );</span>
-#@fi
 </pre></div>
 
 <p><a id="X7F1E3F5A7EC538B6" name="X7F1E3F5A7EC538B6"></a></p>
@@ -99,20 +97,19 @@ LinearClosureObject(|2|)
 
 
 <div class="example"><pre>
-#@if IsPackageMarkedForLoading( "FinSetsForCAP", "&gt;= 2023.07-03" )
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">LoadPackage( "LinearClosuresForCAP", false );</span>
+true
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">G := SymmetricGroup( 3 );;</span>
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">CG := GroupAsCategory( G );;</span>
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">ZZZ := HomalgRingOfIntegers( );;</span>
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">ZCG := LinearClosure( ZZZ, CG );;</span>
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">RowsG := AdditiveClosure( ZCG );;</span>
-#@fi
 </pre></div>
 
 <p>Construction of elements</p>
 
 
 <div class="example"><pre>
-#@if IsPackageMarkedForLoading( "FinSetsForCAP", "&gt;= 2023.07-03" )
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">a := (1,2)/CG/ZCG;;</span>
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">b := (2,3)/CG/ZCG;;</span>
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">e := ()/CG/ZCG;;</span>
@@ -121,14 +118,12 @@ LinearClosureObject(|2|)
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">v := LinearClosureObject( ZCG, u );;</span>
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">u := AsAdditiveClosureObject( v );;</span>
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">HomStructure( u, omega );;</span>
-#@fi
 </pre></div>
 
 <p>A random lifting problem over ZG</p>
 
 
 <div class="example"><pre>
-#@if IsPackageMarkedForLoading( "FinSetsForCAP", "&gt;= 2023.07-03" )
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">elem := Elements( G );;</span>
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">elem := List( elem, x -&gt; x/CG/ZCG );;</span>
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">rand_elem := function() local coeffs; coeffs := List( [ 1 .. 6 ], i -&gt; Random( [ -20 .. 20 ] ) ); if ForAll( coeffs, IsZero ) then return ZeroMorphism( v, v ); fi; return Sum( List( [ 1 .. 6 ], i -&gt; Random( [ -20 .. 20 ] ) * One( ZZZ ) * elem[i] ) ); end;;</span>
@@ -148,7 +143,6 @@ LinearClosureObject(|2|)
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">lift := Lift( gamma, beta );;</span>
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">PreCompose( lift, beta ) = gamma;</span>
 true
-#@fi
 </pre></div>
 
 

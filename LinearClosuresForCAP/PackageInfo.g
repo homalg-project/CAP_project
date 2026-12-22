@@ -10,8 +10,8 @@ SetPackageInfo( rec(
 
 PackageName := "LinearClosuresForCAP",
 Subtitle := "Linear closures",
-Version := "2026.12-02",
-Date := "2026-12-15",
+Version := "2026.12-03",
+Date := "2026-12-22",
 License := "GPL-2.0-or-later",
 
 Persons := [
@@ -101,19 +101,11 @@ Dependencies := rec(
   NeededOtherPackages := [ [ "CAP", ">= 2026.04-01" ],
                            [ "GroupsAsCategoriesForCAP", ">= 2025.07-01" ],
                            [ "AdditiveClosuresForCAP", ">= 2026.04-01" ],
+                           [ "FinSetsForCAP", ">= 2023.07-03" ],
                          ],
-  SuggestedOtherPackages := [
-    [ "FinSetsForCAP", ">= 2023.07-03" ],
-   ],
+  SuggestedOtherPackages := [ ],
   ExternalConditions := [ ],
 ),
-
-Extensions := [
-  rec(
-    needed := [ [ "FinSetsForCAP", ">= 2023.07-03" ] ],
-    filename := "gap/HomomorphismStructure.gi",
-  ),
-],
 
 AvailabilityTest := function()
         return true;
