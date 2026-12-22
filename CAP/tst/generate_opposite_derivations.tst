@@ -1,5 +1,7 @@
 gap> START_TEST( "generate_opposite_derivations" );
 
+gap> # drop_example_in_Julia
+
 #
 gap> LoadPackage( "CompilerForCAP", false );
 true

@@ -5,3 +5,5 @@
 #
 
 ReadPackage( "GroupsAsCategoriesForCAP", "gap/GroupsAsCats.gi" );
+
+ReadPackage( "GroupsAsCategoriesForCAP", "gap/HomomorphismStructure.gi" );

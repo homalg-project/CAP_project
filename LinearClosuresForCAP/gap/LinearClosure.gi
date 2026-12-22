@@ -41,11 +41,7 @@ InstallGlobalFunction( LINEAR_CLOSURE_CONSTRUCTOR_USING_CategoryOfRows,
         
         if HasIsEquippedWithHomomorphismStructure( underlying_category ) and
             IsEquippedWithHomomorphismStructure( underlying_category ) and
-            CanCompute( underlying_category, "InterpretMorphismAsMorphismFromDistinguishedObjectToHomomorphismStructure" )
-            #= comment for Julia
-            and IsPackageMarkedForLoading( "FinSetsForCAP", ">= 2023.07-03" )
-            # =#
-        then
+            CanCompute( underlying_category, "InterpretMorphismAsMorphismFromDistinguishedObjectToHomomorphismStructure" ) then
             
             sorting_function := HOM_STRUCTURE_BASED_SORTING_FUNCTION_OR_FAIL_FOR_LINEAR_CLOSURE( underlying_category );
             
@@ -142,11 +138,7 @@ InstallGlobalFunction( LINEAR_CLOSURE_CONSTRUCTOR_USING_CategoryOfRows,
     
     if with_nf and
        HasIsEquippedWithHomomorphismStructure( underlying_category ) and
-       IsEquippedWithHomomorphismStructure( underlying_category )
-       #= comment for Julia
-       and IsPackageMarkedForLoading( "FinSetsForCAP", ">= 2023.07-03" )
-       # =#
-    then
+       IsEquippedWithHomomorphismStructure( underlying_category ) then
         
         SET_HOMOMORPHISM_STRUCTURE_ATTRIBUTES_FOR_LINEAR_CLOSURE( category, rows );
         
@@ -827,11 +819,7 @@ InstallGlobalFunction( INSTALL_FUNCTIONS_FOR_LINEAR_CLOSURE,
     
     if with_nf and
        HasIsEquippedWithHomomorphismStructure( underlying_category ) and
-       IsEquippedWithHomomorphismStructure( underlying_category )
-       #= comment for Julia
-       and IsPackageMarkedForLoading( "FinSetsForCAP", ">= 2023.07-03" )
-       # =#
-    then
+       IsEquippedWithHomomorphismStructure( underlying_category ) then
         
         INSTALL_HOMOMORPHISM_STRUCTURE_FOR_LINEAR_CLOSURE( category, rows );
         

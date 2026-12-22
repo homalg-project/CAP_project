@@ -1,8 +1,8 @@
 #! @Chapter Examples and Tests
 
-LoadPackage( "GroupsAsCategoriesForCAP" );;
-
 #! @Example
+LoadPackage( "GroupsAsCategoriesForCAP", false );
+#! true
 G := SymmetricGroup( 3 );;
 CG := GroupAsCategory( G );;
 u := GroupAsCategoryUniqueObject( CG );;
@@ -31,7 +31,6 @@ Lift( alpha, gamma ) * gamma = alpha;
 #! true
 alpha * Colift( alpha, gamma ) = gamma;
 #! true
-#! #@if IsPackageMarkedForLoading( "FinSetsForCAP", ">= 2023.07-03" )
 Length( HomomorphismStructureOnObjects( u, u ) ) = Size( G );
 #! true
 InterpretMorphismFromDistinguishedObjectToHomomorphismStructureAsMorphism(
@@ -42,5 +41,4 @@ InterpretMorphismFromDistinguishedObjectToHomomorphismStructureAsMorphism(
 =
 gamma * alpha * Inverse( gamma );
 #! true
-#! #@fi
 #! @EndExample

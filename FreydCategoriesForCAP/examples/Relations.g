@@ -2,12 +2,11 @@
 
 #! @Section Category of relations
 
-LoadPackage( "RingsForHomalg" );;
-LoadPackage( "LinearAlgebraForCAP" );;
-LoadPackage( "FreydCategoriesForCAP" );;
-LoadPackage( "GeneralizedMorphismsForCAP" );
-
 #! @Example
+LoadPackage( "RingsForHomalg", false );;
+LoadPackage( "LinearAlgebraForCAP", false );;
+LoadPackage( "FreydCategoriesForCAP", false );;
+LoadPackage( "GeneralizedMorphismsForCAP", false );;
 F := HomalgRingOfIntegers( 3 );;
 vec := CategoryOfRows( F );;
 rel := RelCategory( vec );;
@@ -26,7 +25,6 @@ IsEqualForMorphisms( beta, id );
 R := HomalgFieldOfRationalsInSingular() * "t";;
 t := IndeterminatesOfPolynomialRing( R )[1];;
 cocycle := function( a, b, c ) local e; e := CoastrictionToImage( UniversalMorphismIntoDirectSum( [ ReversedArrow( c ), Arrow( c ) ] ) ); return t^RankOfObject( KernelObject( e ) ); end;;
-#! #@if IsPackageMarkedForLoading( "FinSetsForCAP", ">= 2023.07-03" )
 T := TwistedLinearClosure( R, rel, cocycle );;
 gamma := beta/T;;
 delta := ZeroMorphism( 1/vec, 1/vec )/rel/T;;
@@ -39,5 +37,4 @@ IsZeroForMorphisms( beta - t * IdentityMorphism( Range( alpha_rel/T ) ) );
 #! true
 IsZeroForMorphisms( ( gamma * delta ) * gamma - gamma * ( delta * gamma ) );
 #! true
-#! #@fi
 #! @EndExample
