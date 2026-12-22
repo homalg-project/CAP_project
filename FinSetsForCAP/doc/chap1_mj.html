@@ -1,0 +1,1727 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+         "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
+<head>
+<script type="text/javascript"
+  src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js?config=TeX-AMS-MML_HTMLorMML">
+</script>
+<title>GAP (FinSetsForCAP) - Chapter 1: The skeletal category of finite sets</title>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+<meta name="generator" content="GAPDoc2HTML" />
+<link rel="stylesheet" type="text/css" href="manual.css" />
+<script src="manual.js" type="text/javascript"></script>
+<script type="text/javascript">overwriteStyle();</script>
+</head>
+<body class="chap1"  onload="jscontent()">
+
+
+<div class="chlinktop"><span class="chlink1">Goto Chapter: </span><a href="chap0_mj.html">Top</a>  <a href="chap1_mj.html">1</a>  <a href="chap2_mj.html">2</a>  <a href="chap3_mj.html">3</a>  <a href="chap4_mj.html">4</a>  <a href="chapInd_mj.html">Ind</a>  </div>
+
+<div class="chlinkprevnexttop">&nbsp;<a href="chap0_mj.html">[Top of Book]</a>&nbsp;  <a href="chap0_mj.html#contents">[Contents]</a>&nbsp;  &nbsp;<a href="chap0_mj.html">[Previous Chapter]</a>&nbsp;  &nbsp;<a href="chap2_mj.html">[Next Chapter]</a>&nbsp;  </div>
+
+<p id="mathjaxlink" class="pcenter"><a href="chap1.html">[MathJax off]</a></p>
+<p><a id="X83ADF30E83F3AF84" name="X83ADF30E83F3AF84"></a></p>
+<div class="ChapSects"><a href="chap1_mj.html#X83ADF30E83F3AF84">1 <span class="Heading">The skeletal category of finite sets</span></a>
+<div class="ContSect"><span class="tocline"><span class="nocss">&nbsp;</span><a href="chap1_mj.html#X7C701DBF7BAE649A">1.1 <span class="Heading">Attributes</span></a>
+</span>
+<div class="ContSSBlock">
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap1_mj.html#X7CB0E9B47F074A1C">1.1-1 Cardinality</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap1_mj.html#X858AF5FE78DFAC34">1.1-2 AsList</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap1_mj.html#X823BB1018386EF7A">1.1-3 AsList</a></span>
+</div></div>
+<div class="ContSect"><span class="tocline"><span class="nocss">&nbsp;</span><a href="chap1_mj.html#X86EC0F0A78ECBC10">1.2 <span class="Heading">Constructors</span></a>
+</span>
+<div class="ContSSBlock">
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap1_mj.html#X8765E89E7E513D9E">1.2-1 SkeletalCategoryOfFiniteSets</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap1_mj.html#X79D9465278E31286">1.2-2 SkeletalFinSets</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap1_mj.html#X82666A498565E7A9">1.2-3 FinSet</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap1_mj.html#X8281C803822F9E63">1.2-4 FinSet</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap1_mj.html#X7C1C883C841A9706">1.2-5 MapOfFinSets</a></span>
+</div></div>
+<div class="ContSect"><span class="tocline"><span class="nocss">&nbsp;</span><a href="chap1_mj.html#X7D7DE68778F94CA9">1.3 <span class="Heading">Random Methods</span></a>
+</span>
+<div class="ContSSBlock">
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap1_mj.html#X84BD884D7D5DA0E8">1.3-1 RandomObjectByList</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap1_mj.html#X873B18B386E034DE">1.3-2 RandomObjectByInteger</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap1_mj.html#X863738D37B8FCAE3">1.3-3 RandomMorphismWithFixedSourceAndRangeByInteger</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap1_mj.html#X795D89217879DD8E">1.3-4 RandomMorphismByList</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap1_mj.html#X85584066814AE29F">1.3-5 RandomMorphismByInteger</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap1_mj.html#X7DC3A4E0785A521A">1.3-6 RandomMorphismWithFixedSourceByInteger</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap1_mj.html#X7880FD0981EBB975">1.3-7 RandomMorphismWithFixedRangeByInteger</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap1_mj.html#X87A0AA4B83C1F91E">1.3-8 RandomMorphismWithFixedSourceByList</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap1_mj.html#X7BD876D77C2DFD72">1.3-9 RandomMorphismWithFixedRangeByList</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap1_mj.html#X78C504D785CF8727">1.3-10 RandomMorphismWithFixedSourceAndRangeByList</a></span>
+</div></div>
+<div class="ContSect"><span class="tocline"><span class="nocss">&nbsp;</span><a href="chap1_mj.html#X8508AEF8845565A1">1.4 <span class="Heading">Tools</span></a>
+</span>
+<div class="ContSSBlock">
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap1_mj.html#X7A0632CA85DEA809">1.4-1 ListOp</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap1_mj.html#X832C21448117BA7E">1.4-2 EmbeddingOfFinSets</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap1_mj.html#X7DD18D4D81CECABE">1.4-3 Preimage</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap1_mj.html#X872101957E3BAD82">1.4-4 ImageObject</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap1_mj.html#X7F80ECC97A67AAB1">1.4-5 CallFuncList</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap1_mj.html#X7A2AAAD77A625029">1.4-6 BoolToBigInt</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap1_mj.html#X828F68137946EB40">1.4-7 GeometricSum</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap1_mj.html#X86E3CD0982927451">1.4-8 GeometricSumDiff1</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap1_mj.html#X7DE869077F07213A">1.4-9 RemIntWithDomain</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap1_mj.html#X8680D7B38203D842">1.4-10 QuoIntWithDomain</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap1_mj.html#X86CB94B27BF991EB">1.4-11 DivIntWithGivenQuotient</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap1_mj.html#X8407993D79406AEB">1.4-12 DigitInPositionalNotation</a></span>
+</div></div>
+<div class="ContSect"><span class="tocline"><span class="nocss">&nbsp;</span><a href="chap1_mj.html#X7D03633A7D98026B">1.5 <span class="Heading">GAP Categories</span></a>
+</span>
+<div class="ContSSBlock">
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap1_mj.html#X80D7388A856F123C">1.5-1 IsSkeletalCategoryOfFiniteSets</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap1_mj.html#X83EB60EB869FE805">1.5-2 IsObjectInSkeletalCategoryOfFiniteSets</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap1_mj.html#X87B734A679E36BC4">1.5-3 IsMorphismInSkeletalCategoryOfFiniteSets</a></span>
+</div></div>
+<div class="ContSect"><span class="tocline"><span class="nocss">&nbsp;</span><a href="chap1_mj.html#X7A489A5D79DA9E5C">1.6 <span class="Heading">Examples</span></a>
+</span>
+<div class="ContSSBlock">
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap1_mj.html#X7A85BC8E7989EA03">1.6-1 <span class="Heading">SkeletalIsHomSetInhabited</span></a>
+</span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap1_mj.html#X786A58C886916831">1.6-2 <span class="Heading">Skeletal WellDefined</span></a>
+</span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap1_mj.html#X86100A35872E3E9F">1.6-3 <span class="Heading">Skeletal PreCompose</span></a>
+</span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap1_mj.html#X7CD5C95A8292CF34">1.6-4 <span class="Heading">Skeletal Monomophisms and Epimophisms</span></a>
+</span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap1_mj.html#X8671AA4181FFF519">1.6-5 <span class="Heading">Skeletal Initial and Terminal Objects</span></a>
+</span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap1_mj.html#X84F70EEE8189BD7B">1.6-6 <span class="Heading">Projective and Injective Objects</span></a>
+</span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap1_mj.html#X85D4C3CA80D98F0E">1.6-7 <span class="Heading">Skeletal Product</span></a>
+</span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap1_mj.html#X7ADD1E46831BEED2">1.6-8 <span class="Heading">Skeletal Coproduct</span></a>
+</span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap1_mj.html#X7CA82F40876ABC87">1.6-9 <span class="Heading">Skeletal Image</span></a>
+</span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap1_mj.html#X85389FFC871E695D">1.6-10 <span class="Heading">Skeletal Coimage</span></a>
+</span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap1_mj.html#X83B2F0BE7AB16026">1.6-11 <span class="Heading">Skeletal Preimage</span></a>
+</span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap1_mj.html#X8612F06E7F683F4C">1.6-12 <span class="Heading">Skeletal Equalizer</span></a>
+</span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap1_mj.html#X7CAD01387C12A9E8">1.6-13 <span class="Heading">Skeletal Pullback</span></a>
+</span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap1_mj.html#X83BC64A980FE2B98">1.6-14 <span class="Heading">Skeletal Coequalizer</span></a>
+</span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap1_mj.html#X7A2A65A58651651A">1.6-15 <span class="Heading">Skeletal Pushout</span></a>
+</span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap1_mj.html#X7A83E8CB7C42C0F1">1.6-16 <span class="Heading">Skeletal Cartesian Lambda Introduction</span></a>
+</span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap1_mj.html#X7C31E02684CC5BE8">1.6-17 <span class="Heading">Skeletal Lift</span></a>
+</span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap1_mj.html#X7C14474680DFE214">1.6-18 <span class="Heading">Skeletal Colift</span></a>
+</span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap1_mj.html#X7A8B43D87F7CCA60">1.6-19 <span class="Heading">Skeletal singleton morphism</span></a>
+</span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap1_mj.html#X874FC170817287FF">1.6-20 <span class="Heading">Skeletal topos properties</span></a>
+</span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap1_mj.html#X855F57B6818322EB">1.6-21 <span class="Heading">Skeletal Subobject Classifier</span></a>
+</span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap1_mj.html#X7A714DD6853DF4FB">1.6-22 <span class="Heading">Skeletal Pushout Complement</span></a>
+</span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap1_mj.html#X87F287CE873DF50E">1.6-23 <span class="Heading">Morphisms of external Hom</span></a>
+</span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap1_mj.html#X80B4B4D781D153B6">1.6-24 <span class="Heading">Exact cover with global elements</span></a>
+</span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap1_mj.html#X7D7DE68778F94CA9">1.6-25 <span class="Heading">Random Methods</span></a>
+</span>
+</div></div>
+</div>
+
+<h3>1 <span class="Heading">The skeletal category of finite sets</span></h3>
+
+<p><a id="X7C701DBF7BAE649A" name="X7C701DBF7BAE649A"></a></p>
+
+<h4>1.1 <span class="Heading">Attributes</span></h4>
+
+<p><a id="X7CB0E9B47F074A1C" name="X7CB0E9B47F074A1C"></a></p>
+
+<h5>1.1-1 Cardinality</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; Cardinality</code>( <var class="Arg">M</var> )</td><td class="tdright">(&nbsp;attribute&nbsp;)</td></tr></table></div>
+<p>Returns: an integer</p>
+
+<p>The integer defining the skeletal finite set <var class="Arg">M</var>, i.e., <code class="code">Cardinality( FinSet( n ) ) = n</code>.</p>
+
+<p><a id="X858AF5FE78DFAC34" name="X858AF5FE78DFAC34"></a></p>
+
+<h5>1.1-2 AsList</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; AsList</code>( <var class="Arg">M</var> )</td><td class="tdright">(&nbsp;attribute&nbsp;)</td></tr></table></div>
+<p>Returns: a list</p>
+
+<p>The list associated to a skeletal finite set, i.e., <code class="code">AsList( FinSet( n ) ) = [ 0 .. n - 1 ]</code>.</p>
+
+<p><a id="X823BB1018386EF7A" name="X823BB1018386EF7A"></a></p>
+
+<h5>1.1-3 AsList</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; AsList</code>( <var class="Arg">phi</var> )</td><td class="tdright">(&nbsp;attribute&nbsp;)</td></tr></table></div>
+<p>Returns: a list</p>
+
+<p>The graph defining the skeletal finite set morphism <var class="Arg">phi</var>, see <code class="func">MapOfFinSets</code> (<a href="chap1_mj.html#X7C1C883C841A9706"><span class="RefLink">1.2-5</span></a>).</p>
+
+<p><a id="X86EC0F0A78ECBC10" name="X86EC0F0A78ECBC10"></a></p>
+
+<h4>1.2 <span class="Heading">Constructors</span></h4>
+
+<p><a id="X8765E89E7E513D9E" name="X8765E89E7E513D9E"></a></p>
+
+<h5>1.2-1 SkeletalCategoryOfFiniteSets</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; SkeletalCategoryOfFiniteSets</code>(  )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Returns: a CAP category</p>
+
+<p>Construct a skeletal category of finite sets.</p>
+
+<p><a id="X79D9465278E31286" name="X79D9465278E31286"></a></p>
+
+<h5>1.2-2 SkeletalFinSets</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; SkeletalFinSets</code></td><td class="tdright">(&nbsp;global variable&nbsp;)</td></tr></table></div>
+<p>The default instance of the skeletal category of finite sets. It is automatically created while loading this package.</p>
+
+<p><a id="X82666A498565E7A9" name="X82666A498565E7A9"></a></p>
+
+<h5>1.2-3 FinSet</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; FinSet</code>( <var class="Arg">n</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Returns: a CAP object</p>
+
+<p>Construct a skeletal finite set residing in the default instance of the skeletal category of finite sets <code class="code">SkeletalFinSets</code> of order given by the nonnegative integer <var class="Arg">n</var>.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">LoadPackage( "FinSetsForCAP", false );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">m := FinSet( 7 );</span>
+|7|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( m );</span>
+{ 0,..., 6 }
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsWellDefined( m );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">String( m );</span>
+"FinSet( SkeletalFinSets, 7 )"
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( List( m, x -&gt; x^2 ) );</span>
+[ 0, 1, 4, 9, 16, 25, 36 ]
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">L := ObjectDatum( m );</span>
+7
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">mm := ObjectConstructor( SkeletalFinSets, BigInt( 7 ) );</span>
+|7|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">m = mm;</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">n := FinSet( -2 );</span>
+|-2|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsWellDefined( n );</span>
+false
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">n := FinSet( 3 );</span>
+|3|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsWellDefined( n );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">p := FinSet( 4 );</span>
+|4|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsWellDefined( p );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsEqualForObjects( m, n );</span>
+false
+</pre></div>
+
+<p><a id="X8281C803822F9E63" name="X8281C803822F9E63"></a></p>
+
+<h5>1.2-4 FinSet</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; FinSet</code>( <var class="Arg">C</var>, <var class="Arg">n</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Returns: a CAP object</p>
+
+<p>Construct a skeletal finite set residing in the given skeletal category of finite sets <var class="Arg">C</var> of order given by the nonnegative integer <var class="Arg">n</var>.</p>
+
+<p><a id="X7C1C883C841A9706" name="X7C1C883C841A9706"></a></p>
+
+<h5>1.2-5 MapOfFinSets</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; MapOfFinSets</code>( <var class="Arg">s</var>, <var class="Arg">G</var>, <var class="Arg">t</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Returns: a CAP morphism</p>
+
+<p>Construct a map <span class="SimpleMath">\(\phi:\)</span><var class="Arg">s</var><span class="SimpleMath">\(\to\)</span><var class="Arg">t</var> of the skeletal finite sets <var class="Arg">s</var> and <var class="Arg">t</var>, i.e., a morphism in the CAP category of <var class="Arg">s</var>, where <var class="Arg">G</var> is a list of integers in <var class="Arg">t</var> describing the graph of <span class="SimpleMath">\(\phi\)</span>.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">LoadPackage( "FinSetsForCAP", false );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">s := FinSet( 3 );</span>
+|3|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">t := FinSet( 7 );</span>
+|7|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">phi := MapOfFinSets( s, [ 6, 4, 4 ], t );</span>
+|3| → |7|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( AsList( phi ) );</span>
+[ 6, 4, 4 ]
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsWellDefined( phi );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( phi );</span>
+{ 0, 1, 2 } ⱶ[ 6, 4, 4 ]→ { 0,..., 6 }
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">String( phi );</span>
+"MapOfFinSets( SkeletalFinSets, FinSet( SkeletalFinSets, 3 ), [ 6, 4, 4 ], Fin\
+Set( SkeletalFinSets, 7 ) )"
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">s := ObjectConstructor( SkeletalFinSets, BigInt( 3 ) );</span>
+|3|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">t := ObjectConstructor( SkeletalFinSets, BigInt( 7 ) );</span>
+|7|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">phi := MorphismConstructor(</span>
+<span class="GAPprompt">&gt;</span> <span class="GAPinput">    s,</span>
+<span class="GAPprompt">&gt;</span> <span class="GAPinput">    [ BigInt( 6 ), BigInt( 4 ), BigInt( 4 ) ],</span>
+<span class="GAPprompt">&gt;</span> <span class="GAPinput">    t</span>
+<span class="GAPprompt">&gt;</span> <span class="GAPinput">);</span>
+|3| → |7|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( MorphismDatum( phi ) );</span>
+[ 6, 4, 4 ]
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsWellDefined( phi );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( phi );</span>
+{ 0, 1, 2 } ⱶ[ 6, 4, 4 ]→ { 0,..., 6 }
+</pre></div>
+
+<p><a id="X7D7DE68778F94CA9" name="X7D7DE68778F94CA9"></a></p>
+
+<h4>1.3 <span class="Heading">Random Methods</span></h4>
+
+<p><a id="X84BD884D7D5DA0E8" name="X84BD884D7D5DA0E8"></a></p>
+
+<h5>1.3-1 RandomObjectByList</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; RandomObjectByList</code>( <var class="Arg">C</var>, <var class="Arg">L</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Returns: an object in a category of skeletal finite sets</p>
+
+<p>The arguments are a category <var class="Arg">C</var> of skeletal finite sets and a non-empty list <var class="Arg">L</var> of non-negative integers. The output is an object whose cardinality is a random element in <var class="Arg">L</var>.</p>
+
+<p><a id="X873B18B386E034DE" name="X873B18B386E034DE"></a></p>
+
+<h5>1.3-2 RandomObjectByInteger</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; RandomObjectByInteger</code>( <var class="Arg">C</var>, <var class="Arg">n</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Returns: an object in a category of skeletal finite sets</p>
+
+<p>The arguments are a category of skeletal finite sets <var class="Arg">C</var> and a non-negative integer <var class="Arg">n</var>. The output is an object whose cardinality is at most <var class="Arg">n</var>.</p>
+
+<p><a id="X863738D37B8FCAE3" name="X863738D37B8FCAE3"></a></p>
+
+<h5>1.3-3 RandomMorphismWithFixedSourceAndRangeByInteger</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; RandomMorphismWithFixedSourceAndRangeByInteger</code>( <var class="Arg">C</var>, <var class="Arg">S</var>, <var class="Arg">R</var>, <var class="Arg">n</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Returns: a morphism in a category of skeletal finite sets</p>
+
+<p>The arguments are a category <var class="Arg">C</var> of skeletal finite sets, two objects <var class="Arg">S</var>, <var class="Arg">R</var> and an integer <var class="Arg">n</var>. The output is a morphism from <var class="Arg">S</var> to <var class="Arg">R</var> defined by a random function of sets. In particular, the argument <var class="Arg">n</var> will be disregarded.</p>
+
+<p><a id="X795D89217879DD8E" name="X795D89217879DD8E"></a></p>
+
+<h5>1.3-4 RandomMorphismByList</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; RandomMorphismByList</code>( <var class="Arg">C</var>, <var class="Arg">L</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Returns: a morphism in a category of skeletal finite sets</p>
+
+<p>The arguments are a category of skeletal finite sets <var class="Arg">C</var> and a non-empty list <var class="Arg">L</var>, containing two non-empty lists <var class="Arg">L1</var> and <var class="Arg">L2</var> of positive integers. The output is a morphism from an object <var class="Arg">S</var> to an object <var class="Arg">R</var> whose cardinalities are random elements in <var class="Arg">L1</var> and <var class="Arg">L2</var> respectively.</p>
+
+<p><a id="X85584066814AE29F" name="X85584066814AE29F"></a></p>
+
+<h5>1.3-5 RandomMorphismByInteger</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; RandomMorphismByInteger</code>( <var class="Arg">C</var>, <var class="Arg">n</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Returns: a morphism in a category of skeletal finite sets</p>
+
+<p>The arguments are a category of skeletal finite sets <var class="Arg">C</var> and a non-negative integer <var class="Arg">n</var>. The output is a morphism whose source and range cardinalities are at most <var class="Arg">n</var>.</p>
+
+<p><a id="X7DC3A4E0785A521A" name="X7DC3A4E0785A521A"></a></p>
+
+<h5>1.3-6 RandomMorphismWithFixedSourceByInteger</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; RandomMorphismWithFixedSourceByInteger</code>( <var class="Arg">C</var>, <var class="Arg">S</var>, <var class="Arg">n</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Returns: a morphism in a category of skeletal finite sets</p>
+
+<p>The arguments are a category of skeletal finite sets <var class="Arg">C</var>, an object <var class="Arg">S</var> and a positive integer <var class="Arg">n</var>. The output is a morphism from <var class="Arg">S</var> to a random object <var class="Arg">R</var> whose cardinality is at most <var class="Arg">n</var> and at least <var class="Arg">1</var>.</p>
+
+<p><a id="X7880FD0981EBB975" name="X7880FD0981EBB975"></a></p>
+
+<h5>1.3-7 RandomMorphismWithFixedRangeByInteger</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; RandomMorphismWithFixedRangeByInteger</code>( <var class="Arg">C</var>, <var class="Arg">R</var>, <var class="Arg">n</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Returns: a morphism in a category of skeletal finite sets</p>
+
+<p>The arguments are a category of skeletal finite sets <var class="Arg">C</var>, an object <var class="Arg">R</var> and a non-negative integer <var class="Arg">n</var>. The output is a morphism to <var class="Arg">R</var> from an random object <var class="Arg">S</var> whose cardinality is at most <var class="Arg">n</var>.</p>
+
+<p><a id="X87A0AA4B83C1F91E" name="X87A0AA4B83C1F91E"></a></p>
+
+<h5>1.3-8 RandomMorphismWithFixedSourceByList</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; RandomMorphismWithFixedSourceByList</code>( <var class="Arg">C</var>, <var class="Arg">S</var>, <var class="Arg">L</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Returns: a morphism in a category of skeletal finite sets</p>
+
+<p>The arguments are a category of skeletal finite sets <var class="Arg">C</var>, an object <var class="Arg">S</var> and a list <var class="Arg">L</var> of positive integers. The output is a morphism from <var class="Arg">S</var> to a random object <var class="Arg">R</var> whose cardinality is a random element of <var class="Arg">L</var>.</p>
+
+<p><a id="X7BD876D77C2DFD72" name="X7BD876D77C2DFD72"></a></p>
+
+<h5>1.3-9 RandomMorphismWithFixedRangeByList</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; RandomMorphismWithFixedRangeByList</code>( <var class="Arg">C</var>, <var class="Arg">R</var>, <var class="Arg">L</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Returns: a morphism in a category of skeletal finite sets</p>
+
+<p>The arguments are a category of skeletal finite sets <var class="Arg">C</var>, a object <var class="Arg">R</var> and a list of positive integers. The list must contain <var class="Arg">0</var> in case <var class="Arg">R</var> is the empty set. The output is a morphism to <var class="Arg">R</var> from an random object <var class="Arg">S</var> whose cardinality is an element of <var class="Arg">L</var>.</p>
+
+<p><a id="X78C504D785CF8727" name="X78C504D785CF8727"></a></p>
+
+<h5>1.3-10 RandomMorphismWithFixedSourceAndRangeByList</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; RandomMorphismWithFixedSourceAndRangeByList</code>( <var class="Arg">C</var>, <var class="Arg">S</var>, <var class="Arg">R</var>, <var class="Arg">L</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Returns: a morphism in a category of skeletal finite sets</p>
+
+<p>The arguments are a category <var class="Arg">C</var> of skeletal finite sets, two objects <var class="Arg">S</var>, <var class="Arg">R</var> and a list <var class="Arg">L</var>. The output is a morphism from <var class="Arg">S</var> to <var class="Arg">R</var> defined by a random function of sets. In particular, the argument <var class="Arg">L</var> will be disregarded.</p>
+
+<p><a id="X8508AEF8845565A1" name="X8508AEF8845565A1"></a></p>
+
+<h4>1.4 <span class="Heading">Tools</span></h4>
+
+<p><a id="X7A0632CA85DEA809" name="X7A0632CA85DEA809"></a></p>
+
+<h5>1.4-1 ListOp</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; ListOp</code>( <var class="Arg">s</var>, <var class="Arg">f</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Returns: a list</p>
+
+<p>Returns <code class="code">List( AsList( <var class="Arg">s</var> ), <var class="Arg">f</var> )</code>.</p>
+
+<p><a id="X832C21448117BA7E" name="X832C21448117BA7E"></a></p>
+
+<h5>1.4-2 EmbeddingOfFinSets</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; EmbeddingOfFinSets</code>( <var class="Arg">s</var>, <var class="Arg">t</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Returns: a CAP morphism</p>
+
+<p>Construct the embedding <span class="SimpleMath">\(\iota:\)</span><var class="Arg">s</var><span class="SimpleMath">\(\to\)</span><var class="Arg">t</var> of the finite sets <var class="Arg">s</var> and <var class="Arg">t</var>, where <var class="Arg">s</var> must be subset of <var class="Arg">t</var>.</p>
+
+<p><a id="X7DD18D4D81CECABE" name="X7DD18D4D81CECABE"></a></p>
+
+<h5>1.4-3 Preimage</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; Preimage</code>( <var class="Arg">phi</var>, <var class="Arg">t</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Returns: a list</p>
+
+<p>Compute the preimage of the list <var class="Arg">t</var> of numbers under the morphism <var class="Arg">phi</var>.</p>
+
+<p><a id="X872101957E3BAD82" name="X872101957E3BAD82"></a></p>
+
+<h5>1.4-4 ImageObject</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; ImageObject</code>( <var class="Arg">phi</var>, <var class="Arg">s_</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Returns: a CAP object</p>
+
+<p>Compute the image of <var class="Arg">s_</var> under the morphism <var class="Arg">phi</var>.</p>
+
+<p><a id="X7F80ECC97A67AAB1" name="X7F80ECC97A67AAB1"></a></p>
+
+<h5>1.4-5 CallFuncList</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; CallFuncList</code>( <var class="Arg">phi</var>, <var class="Arg">L</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Returns: a list</p>
+
+<p>Returns the image of <code class="code"><var class="Arg">L</var>[1]</code> under the map <var class="Arg">phi</var> assuming <code class="code"><var class="Arg">L</var>[1]</code> is a nonnegative integer smaller than <code class="code">Cardinality( Source( <var class="Arg">phi</var> ) )</code>.</p>
+
+<p><a id="X7A2AAAD77A625029" name="X7A2AAAD77A625029"></a></p>
+
+<h5>1.4-6 BoolToBigInt</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; BoolToBigInt</code>( <var class="Arg">b</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Returns: an integer</p>
+
+<p>The input <var class="Arg">b</var> is a boolean. The output is <span class="SimpleMath">\(0\)</span> if <var class="Arg">b</var> = <code class="code">false</code> and <span class="SimpleMath">\(1\)</span> if <var class="Arg">b</var> = <code class="code">true</code>.</p>
+
+<p><a id="X828F68137946EB40" name="X828F68137946EB40"></a></p>
+
+<h5>1.4-7 GeometricSum</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; GeometricSum</code>( <var class="Arg">q</var>, <var class="Arg">n</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Returns: an integer</p>
+
+<p>Returns <span class="SimpleMath">\((q^n-1)/(q-1)\)</span> = <code class="code">Sum</code>( [ 0 .. <var class="Arg">n</var> - 1 ], i -&gt; <var class="Arg">q</var>^i ), taking the corner case <var class="Arg">q</var><span class="SimpleMath">\(= 1\)</span> into account.</p>
+
+<p><a id="X86E3CD0982927451" name="X86E3CD0982927451"></a></p>
+
+<h5>1.4-8 GeometricSumDiff1</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; GeometricSumDiff1</code>( <var class="Arg">q</var>, <var class="Arg">n</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Returns: an integer</p>
+
+<p>Returns <span class="SimpleMath">\((1+((n-1)*q-n)*q^(n-1))/(q-1)^2\)</span> = <code class="code">Sum</code>( [ 0 .. <var class="Arg">n</var> - 1 ], i -&gt; i * <var class="Arg">q</var>^(i - 1) ), taking the corner case <var class="Arg">q</var><span class="SimpleMath">\(= 1\)</span> into account.</p>
+
+<p><a id="X7DE869077F07213A" name="X7DE869077F07213A"></a></p>
+
+<h5>1.4-9 RemIntWithDomain</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; RemIntWithDomain</code>( <var class="Arg">v</var>, <var class="Arg">a</var>, <var class="Arg">ab</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Returns: an integer</p>
+
+<p>Return the remainder of the natural number <var class="Arg">v</var> less than <var class="Arg">ab</var> modulo <var class="Arg">a</var>, where <var class="Arg">ab</var> is a multiple of <var class="Arg">a</var>.</p>
+
+<p><a id="X8680D7B38203D842" name="X8680D7B38203D842"></a></p>
+
+<h5>1.4-10 QuoIntWithDomain</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; QuoIntWithDomain</code>( <var class="Arg">v</var>, <var class="Arg">a</var>, <var class="Arg">ab</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Returns: an integer</p>
+
+<p>Return the quotient of the natural number <var class="Arg">v</var> less than <var class="Arg">ab</var> modulo <var class="Arg">a</var>, where <var class="Arg">ab</var> is a multiple of <var class="Arg">a</var>.</p>
+
+<p><a id="X86CB94B27BF991EB" name="X86CB94B27BF991EB"></a></p>
+
+<h5>1.4-11 DivIntWithGivenQuotient</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; DivIntWithGivenQuotient</code>( <var class="Arg">a</var>, <var class="Arg">d</var>, <var class="Arg">q</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Returns: an integer</p>
+
+<p>Return the quotient <var class="Arg">q</var> of the natural number <var class="Arg">a</var> by the divior <var class="Arg">d</var>.</p>
+
+<p><a id="X8407993D79406AEB" name="X8407993D79406AEB"></a></p>
+
+<h5>1.4-12 DigitInPositionalNotation</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; DigitInPositionalNotation</code>( <var class="Arg">v</var>, <var class="Arg">i</var>, <var class="Arg">l</var>, <var class="Arg">b</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Returns: an integer</p>
+
+<p>Return the digit of index <var class="Arg">i</var> in the <var class="Arg">b</var>-adic expansion of length <var class="Arg">l</var> of the natural number <var class="Arg">v</var>.</p>
+
+<p><a id="X7D03633A7D98026B" name="X7D03633A7D98026B"></a></p>
+
+<h4>1.5 <span class="Heading">GAP Categories</span></h4>
+
+<p><a id="X80D7388A856F123C" name="X80D7388A856F123C"></a></p>
+
+<h5>1.5-1 IsSkeletalCategoryOfFiniteSets</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; IsSkeletalCategoryOfFiniteSets</code>( <var class="Arg">object</var> )</td><td class="tdright">(&nbsp;category&nbsp;)</td></tr></table></div>
+<p>Returns: <code class="keyw">true</code> or <code class="keyw">false</code></p>
+
+<p>The GAP category of a skeletal category of finite sets.</p>
+
+<p><a id="X83EB60EB869FE805" name="X83EB60EB869FE805"></a></p>
+
+<h5>1.5-2 IsObjectInSkeletalCategoryOfFiniteSets</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; IsObjectInSkeletalCategoryOfFiniteSets</code>( <var class="Arg">object</var> )</td><td class="tdright">(&nbsp;category&nbsp;)</td></tr></table></div>
+<p>Returns: <code class="keyw">true</code> or <code class="keyw">false</code></p>
+
+<p>The GAP category of objects in the skeletal category of finite sets.</p>
+
+<p><a id="X87B734A679E36BC4" name="X87B734A679E36BC4"></a></p>
+
+<h5>1.5-3 IsMorphismInSkeletalCategoryOfFiniteSets</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; IsMorphismInSkeletalCategoryOfFiniteSets</code>( <var class="Arg">object</var> )</td><td class="tdright">(&nbsp;category&nbsp;)</td></tr></table></div>
+<p>Returns: <code class="keyw">true</code> or <code class="keyw">false</code></p>
+
+<p>The GAP category of morphisms in the skeletal category of finite sets.</p>
+
+<p><a id="X7A489A5D79DA9E5C" name="X7A489A5D79DA9E5C"></a></p>
+
+<h4>1.6 <span class="Heading">Examples</span></h4>
+
+<p><a id="X7A85BC8E7989EA03" name="X7A85BC8E7989EA03"></a></p>
+
+<h5>1.6-1 <span class="Heading">SkeletalIsHomSetInhabited</span></h5>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">LoadPackage( "FinSetsForCAP", false );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">L := FinSet( 0 );</span>
+|0|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">M := FinSet( 2 );</span>
+|2|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">N := FinSet( 3 );</span>
+|3|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsHomSetInhabited( L, L );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsHomSetInhabited( M, L );</span>
+false
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsHomSetInhabited( L, M );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsHomSetInhabited( M, N );</span>
+true
+</pre></div>
+
+<p><a id="X786A58C886916831" name="X786A58C886916831"></a></p>
+
+<h5>1.6-2 <span class="Heading">Skeletal WellDefined</span></h5>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">LoadPackage( "FinSetsForCAP", false );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">s := FinSet( 7 );</span>
+|7|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">t := FinSet( 4 );</span>
+|4|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">psi := MapOfFinSets( s, [ 0, 2, 1, 2, 1, 3 ], t );</span>
+|7| → |4|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsWellDefined( psi );</span>
+false
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">psi := MapOfFinSets( s, [ 0, 2, 1, 2, 1, 3, -2 ], t );</span>
+|7| → |4|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsWellDefined( psi );</span>
+false
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">psi := MapOfFinSets( s, [ 1, 2, 1, 4, 2, 1, 3 ], t );</span>
+|7| → |4|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsWellDefined( psi );</span>
+false
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">psi := MapOfFinSets( s, [ 0, 2, 1, 3, 2, 1, 3 ], t );</span>
+|7| → |4|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsWellDefined( psi );</span>
+true
+</pre></div>
+
+<p><a id="X86100A35872E3E9F" name="X86100A35872E3E9F"></a></p>
+
+<h5>1.6-3 <span class="Heading">Skeletal PreCompose</span></h5>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">LoadPackage( "FinSetsForCAP", false );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">m := FinSet( 3 );</span>
+|3|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">n := FinSet( 5 );</span>
+|5|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">p := FinSet( 7 );</span>
+|7|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">psi := MapOfFinSets( m, [ 1, 4, 2 ], n );</span>
+|3| → |5|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">phi := MapOfFinSets( n, [ 0, 3, 5, 5, 2 ], p );</span>
+|5| → |7|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">alpha := PreCompose( psi, phi );</span>
+|3| → |7|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( alpha );</span>
+{ 0, 1, 2 } ⱶ[ 3, 2, 5 ]→ { 0,..., 6 }
+</pre></div>
+
+<p><a id="X7CD5C95A8292CF34" name="X7CD5C95A8292CF34"></a></p>
+
+<h5>1.6-4 <span class="Heading">Skeletal Monomophisms and Epimophisms</span></h5>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">LoadPackage( "FinSetsForCAP", false );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">m := FinSet( 3 );</span>
+|3|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">n := FinSet( 5 );</span>
+|5|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">p := FinSet( 7 );</span>
+|7|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">psi := MapOfFinSets( m, [ 0, 2, 4 ], n );</span>
+|3| → |5|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsEpimorphism( psi );</span>
+false
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsSplitEpimorphism( psi );</span>
+false
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsMonomorphism( psi );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsSplitMonomorphism( psi );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">psi;</span>
+|3| ↪ |5|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">psi := MapOfFinSets( p, [ 0, 2, 1, 2, 2, 1, 0 ], m );</span>
+|7| → |3|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsEpimorphism( psi );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsSplitEpimorphism( psi );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsMonomorphism( psi );</span>
+false
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsSplitMonomorphism( psi );</span>
+false
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">psi;</span>
+|7| ↠ |3|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">id := IdentityMorphism( m );</span>
+|3| → |3|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsIsomorphism( id );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">id;</span>
+|3| ⭇ |3|
+</pre></div>
+
+<p><a id="X8671AA4181FFF519" name="X8671AA4181FFF519"></a></p>
+
+<h5>1.6-5 <span class="Heading">Skeletal Initial and Terminal Objects</span></h5>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">LoadPackage( "FinSetsForCAP", false );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">m := FinSet( 8 );</span>
+|8|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsInitial( m );</span>
+false
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsTerminal( m );</span>
+false
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">i := InitialObject( SkeletalFinSets );</span>
+|0|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( i );</span>
+∅
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsInitial( i );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsTerminal( i );</span>
+false
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">iota := UniversalMorphismFromInitialObject( m );</span>
+|0| → |8|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( AsList( i ) );</span>
+[  ]
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">t := TerminalObject( SkeletalFinSets );</span>
+|1|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( AsList( t ) );</span>
+[ 0 ]
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsInitial( t );</span>
+false
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsTerminal( t );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">pi := UniversalMorphismIntoTerminalObject( m );</span>
+|8| → |1|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsIdenticalObj( Range( pi ), t );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">pi_t := UniversalMorphismIntoTerminalObjectWithGivenTerminalObject( m, t );</span>
+|8| → |1|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( AsList( pi_t ) );</span>
+[ 0, 0, 0, 0, 0, 0, 0, 0 ]
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">pi = pi_t;</span>
+true
+</pre></div>
+
+<p><a id="X84F70EEE8189BD7B" name="X84F70EEE8189BD7B"></a></p>
+
+<h5>1.6-6 <span class="Heading">Projective and Injective Objects</span></h5>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">LoadPackage( "FinSetsForCAP", false );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">I := FinSet( 0 );</span>
+|0|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">T := FinSet( 1 );</span>
+|1|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">M := FinSet( 2 );</span>
+|2|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsProjective( I );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsProjective( T );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsProjective( M );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsOne( EpimorphismFromSomeProjectiveObject( I ) );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsOne( EpimorphismFromSomeProjectiveObject( M ) );</span>
+true
+</pre></div>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">LoadPackage( "FinSetsForCAP", false );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">I := FinSet( 0 );</span>
+|0|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">T := FinSet( 1 );</span>
+|1|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">M := FinSet( 2 );</span>
+|2|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsInjective( I );</span>
+false
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsInjective( T );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsInjective( M );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsIsomorphism( MonomorphismIntoSomeInjectiveObject( I ) );</span>
+false
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsMonomorphism( MonomorphismIntoSomeInjectiveObject( I ) );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsOne( MonomorphismIntoSomeInjectiveObject( M ) );</span>
+true
+</pre></div>
+
+<p><a id="X85D4C3CA80D98F0E" name="X85D4C3CA80D98F0E"></a></p>
+
+<h5>1.6-7 <span class="Heading">Skeletal Product</span></h5>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">LoadPackage( "FinSetsForCAP", false );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">m := FinSet( 7 );</span>
+|7|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">n := FinSet( 3 );</span>
+|3|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">p := FinSet( 4 );</span>
+|4|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">d := DirectProduct( [ m, n, p ] );</span>
+|84|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( AsList( d ) );</span>
+[ 0 .. 83 ]
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">pi1 := ProjectionInFactorOfDirectProduct( [ m, n, p ], 1 );</span>
+|84| → |7|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( pi1 );</span>
+{ 0,..., 83 } ⱶ[ 0, 1, 2, 3, 4, 5, 6, 0, 1, 2, 3, 4, 5, 6,\
+ 0, 1, 2, 3, 4, 5, 6, 0, 1, 2, 3, 4, 5, 6,\
+ 0, 1, 2, 3, 4, 5, 6, 0, 1, 2, 3, 4, 5, 6,\
+ 0, 1, 2, 3, 4, 5, 6, 0, 1, 2, 3, 4, 5, 6,\
+ 0, 1, 2, 3, 4, 5, 6, 0, 1, 2, 3, 4, 5, 6,\
+ 0, 1, 2, 3, 4, 5, 6, 0, 1, 2, 3, 4, 5, 6 ]→ { 0,..., 6 }
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">pi2 := ProjectionInFactorOfDirectProduct( [ m, n, p ], 2 );</span>
+|84| → |3|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( pi2 );</span>
+{ 0,..., 83 } ⱶ[ 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1,\
+ 2, 2, 2, 2, 2, 2, 2, 0, 0, 0, 0, 0, 0, 0,\
+ 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2,\
+ 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1,\
+ 2, 2, 2, 2, 2, 2, 2, 0, 0, 0, 0, 0, 0, 0,\
+ 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2 ]→ { 0, 1, 2 }
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">pi3 := ProjectionInFactorOfDirectProduct( [ m, n, p ], 3 );</span>
+|84| → |4|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( pi3 );</span>
+{ 0,..., 83 } ⱶ[ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,\
+ 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1,\
+ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,\
+ 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2,\
+ 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3,\
+ 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3 ]→ { 0,..., 3 }
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">psi := UniversalMorphismIntoDirectProduct( [ m, n, p ], [ pi1, pi2, pi3 ] );</span>
+|84| → |84|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">psi = IdentityMorphism( d );</span>
+true
+</pre></div>
+
+<p><a id="X7ADD1E46831BEED2" name="X7ADD1E46831BEED2"></a></p>
+
+<h5>1.6-8 <span class="Heading">Skeletal Coproduct</span></h5>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">LoadPackage( "FinSetsForCAP", false );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">m := FinSet( 7 );</span>
+|7|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">n := FinSet( 3 );</span>
+|3|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">p := FinSet( 4 );</span>
+|4|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">c := Coproduct( m, n, p );</span>
+|14|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( AsList( c ) );</span>
+[ 0 .. 13 ]
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">iota1 := InjectionOfCofactorOfCoproduct( [ m, n, p ], 1 );</span>
+|7| → |14|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsWellDefined( iota1 );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( iota1 );</span>
+{ 0,..., 6 } ⱶ[ 0 .. 6 ]→ { 0,..., 13 }
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">iota2 := InjectionOfCofactorOfCoproduct( [ m, n, p ], 2 );</span>
+|3| → |14|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsWellDefined( iota2 );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( iota2 );</span>
+{ 0, 1, 2 } ⱶ[ 7 .. 9 ]→ { 0,..., 13 }
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">iota3 := InjectionOfCofactorOfCoproduct( [ m, n, p ], 3 );</span>
+|4| → |14|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsWellDefined( iota3 );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( iota3 );</span>
+{ 0,..., 3 } ⱶ[ 10 .. 13 ]→ { 0,..., 13 }
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">psi := UniversalMorphismFromCoproduct(</span>
+<span class="GAPprompt">&gt;</span> <span class="GAPinput">               [ m, n, p ], [ iota1, iota2, iota3 ] );</span>
+|14| → |14|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">id := IdentityMorphism( Coproduct( [ m, n, p ] ) );</span>
+|14| → |14|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">psi = id;</span>
+true
+</pre></div>
+
+<p><a id="X7CA82F40876ABC87" name="X7CA82F40876ABC87"></a></p>
+
+<h5>1.6-9 <span class="Heading">Skeletal Image</span></h5>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">LoadPackage( "FinSetsForCAP", false );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">m := FinSet( 7 );</span>
+|7|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">n := FinSet( 3 );</span>
+|3|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">phi := MapOfFinSets( n, [ 6, 4, 4 ], m );</span>
+|3| → |7|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsWellDefined( phi );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">ImageObject( phi );</span>
+|2|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Cardinality( ImageObject( phi ) );</span>
+2
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">s := FinSet( 2 );</span>
+|2|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">I := ImageObject( phi, s );</span>
+|2|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Cardinality( I );</span>
+2
+</pre></div>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">LoadPackage( "FinSetsForCAP", false );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">m := FinSet( 7 );</span>
+|7|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">n := FinSet( 3 );</span>
+|3|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">phi := MapOfFinSets( n, [ 6, 4, 4 ], m );</span>
+|3| → |7|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">pi := ImageEmbedding( phi );</span>
+|2| → |7|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( pi );</span>
+{ 0, 1 } ⱶ[ 4, 6 ]→ { 0,..., 6 }
+</pre></div>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">LoadPackage( "FinSetsForCAP", false );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">m := FinSet( 7 );</span>
+|7|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">n := FinSet( 3 );</span>
+|3|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">phi := MapOfFinSets( n, [ 6, 4, 4 ], m );</span>
+|3| → |7|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsWellDefined( phi );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">f := CoastrictionToImage( phi );</span>
+|3| → |2|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( f );</span>
+{ 0, 1, 2 } ⱶ[ 1, 0, 0 ]→ { 0, 1 }
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsWellDefined( f );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsEpimorphism( f );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsSplitEpimorphism( f );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">m := FinSet( 77 );</span>
+|77|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">n := FinSet( 4 );</span>
+|4|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">phi := MapOfFinSets( n, [ 76, 1, 24, 1 ], m );</span>
+|4| → |77|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsWellDefined( phi );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">iota := ImageEmbedding( phi );</span>
+|3| → |77|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">pi := CoastrictionToImage( phi );</span>
+|4| → |3|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( pi );</span>
+{ 0,..., 3 } ⱶ[ 2, 0, 1, 0 ]→ { 0, 1, 2 }
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsWellDefined( pi );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsEpimorphism( pi );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsSplitEpimorphism( pi );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">PreCompose( pi, iota ) = phi;</span>
+true
+</pre></div>
+
+<p><a id="X85389FFC871E695D" name="X85389FFC871E695D"></a></p>
+
+<h5>1.6-10 <span class="Heading">Skeletal Coimage</span></h5>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">LoadPackage( "FinSetsForCAP", false );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">m := FinSet( 3 );</span>
+|3|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">n := FinSet( 3 );</span>
+|3|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">phi := MapOfFinSets( m, [ 1, 0, 1 ], n );</span>
+|3| → |3|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">I := CoimageObject( phi );</span>
+|2|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsMonomorphism( phi );</span>
+false
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsSplitMonomorphism( phi );</span>
+false
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsEpimorphism( phi );</span>
+false
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsSplitEpimorphism( phi );</span>
+false
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">pi := CoimageProjection( phi );</span>
+|3| → |2|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">iota := AstrictionToCoimage( phi );</span>
+|2| → |3|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">PreCompose( pi, iota ) = phi;</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( iota );</span>
+{ 0, 1 } ⱶ[ 1, 0 ]→ { 0, 1, 2 }
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( ImageEmbedding( phi ) );</span>
+{ 0, 1 } ⱶ[ 0, 1 ]→ { 0, 1, 2 }
+</pre></div>
+
+<p><a id="X83B2F0BE7AB16026" name="X83B2F0BE7AB16026"></a></p>
+
+<h5>1.6-11 <span class="Heading">Skeletal Preimage</span></h5>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">LoadPackage( "FinSetsForCAP", false );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">m := FinSet( 7 );</span>
+|7|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">n := FinSet( 3 );</span>
+|3|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">phi := MapOfFinSets( n, [ 6, 4, 4 ], m );</span>
+|3| → |7|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">P := Preimage( phi, [ 2 ] );;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( P );</span>
+[  ]
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">P := Preimage( phi, AsList( FinSet( 5 ) ) );;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( P );</span>
+[ 1, 2 ]
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">List( P, phi ) = [ 4, 4 ];</span>
+true
+</pre></div>
+
+<p><a id="X8612F06E7F683F4C" name="X8612F06E7F683F4C"></a></p>
+
+<h5>1.6-12 <span class="Heading">Skeletal Equalizer</span></h5>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">LoadPackage( "FinSetsForCAP", false );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">S := FinSet( 5 );</span>
+|5|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">T := FinSet( 3 );</span>
+|3|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">f1 := MapOfFinSets( S, [ 2, 2, 0, 1, 1 ], T );</span>
+|5| → |3|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">f2 := MapOfFinSets( S, [ 2, 1, 2, 0, 1 ], T );</span>
+|5| → |3|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">f3 := MapOfFinSets( S, [ 2, 0, 1, 0, 1 ], T );</span>
+|5| → |3|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">D := [ f1, f2, f3 ];;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Eq := Equalizer( D );</span>
+|2|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">iota := EmbeddingOfEqualizer( D );</span>
+|2| → |5|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( iota );</span>
+{ 0, 1 } ⱶ[ 0, 4 ]→ { 0,..., 4 }
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">phi := MapOfFinSets( FinSet( 2 ), [ 4, 0 ], S );;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsWellDefined( phi );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">psi := UniversalMorphismIntoEqualizer( D, phi );</span>
+|2| → |2|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsWellDefined( psi );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( psi );</span>
+{ 0, 1 } ⱶ[ 1, 0 ]→ { 0, 1 }
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">PreCompose( psi, iota ) = phi;</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">D := [ f2, f3 ];;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Eq := Equalizer( D );</span>
+|3|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">psi := EmbeddingOfEqualizer( D );</span>
+|3| → |5|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( psi );</span>
+{ 0, 1, 2 } ⱶ[ 0, 3, 4 ]→ { 0,..., 4 }
+</pre></div>
+
+<p><a id="X7CAD01387C12A9E8" name="X7CAD01387C12A9E8"></a></p>
+
+<h5>1.6-13 <span class="Heading">Skeletal Pullback</span></h5>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">LoadPackage( "FinSetsForCAP", false );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">m := FinSet( 5 );</span>
+|5|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">n1 := FinSet( 3 );</span>
+|3|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">iota1 := EmbeddingOfFinSets( n1, m );</span>
+|3| ↪ |5|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( iota1 );</span>
+{ 0, 1, 2 } ⱶ[ 0 .. 2 ]→ { 0,..., 4 }
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">n2 := FinSet( 4 );</span>
+|4|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">iota2 := EmbeddingOfFinSets( n2, m );</span>
+|4| ↪ |5|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( iota2 );</span>
+{ 0,..., 3 } ⱶ[ 0 .. 3 ]→ { 0,..., 4 }
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">D := [ iota1, iota2 ];;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Fib := FiberProduct( D );</span>
+|3|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">pi1 := ProjectionInFactorOfFiberProduct( D, 1 );</span>
+|3| → |3|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( pi1 );</span>
+{ 0, 1, 2 } ⱶ[ 0, 1, 2 ]→ { 0, 1, 2 }
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">int1 := ImageObject( pi1 );</span>
+|3|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">pi2 := ProjectionInFactorOfFiberProduct( D, 2 );</span>
+|3| → |4|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( pi2 );</span>
+{ 0, 1, 2 } ⱶ[ 0, 1, 2 ]→ { 0,..., 3 }
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">int2 := ImageObject( pi2 );</span>
+|3|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">omega1 := PreCompose( pi1, iota1 );</span>
+|3| → |5|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">omega2 := PreCompose( pi2, iota2 );</span>
+|3| → |5|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">omega1 = omega2;</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( omega1 );</span>
+{ 0, 1, 2 } ⱶ[ 0, 1, 2 ]→ { 0,..., 4 }
+</pre></div>
+
+<p><a id="X83BC64A980FE2B98" name="X83BC64A980FE2B98"></a></p>
+
+<h5>1.6-14 <span class="Heading">Skeletal Coequalizer</span></h5>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">LoadPackage( "FinSetsForCAP", false );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">s := FinSet( 5 );</span>
+|5|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">t := FinSet( 4 );</span>
+|4|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">f := MapOfFinSets( s, [ 2, 3, 3, 1, 3 ], t );</span>
+|5| → |4|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">g := MapOfFinSets( s, [ 2, 2, 3, 1, 3 ], t );</span>
+|5| → |4|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">D := [ f, g ];;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">C := Coequalizer( D );</span>
+|3|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">pi := ProjectionOntoCoequalizer( D );</span>
+|4| → |3|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( pi );</span>
+{ 0,..., 3 } ⱶ[ 0, 1, 2, 2 ]→ { 0, 1, 2 }
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">tau := MapOfFinSets( t, [ 1, 0, 1, 1 ], FinSet( 2 ) );</span>
+|4| → |2|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">phi := UniversalMorphismFromCoequalizer( D, tau );</span>
+|3| → |2|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( phi );</span>
+{ 0, 1, 2 } ⱶ[ 1, 0, 1 ]→ { 0, 1 }
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">PreCompose( pi, phi ) = tau;</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">s := FinSet( 5 );</span>
+|5|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">t := FinSet( 4 );</span>
+|4|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">f := MapOfFinSets( s, [ 1, 2, 2, 1, 3 ], t );</span>
+|5| → |4|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">g := MapOfFinSets( s, [ 1, 2, 1, 1, 3 ], t );</span>
+|5| → |4|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">D := [ f, g ];;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">C := Coequalizer( D );</span>
+|3|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">pi := ProjectionOntoCoequalizer( D );</span>
+|4| → |3|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( pi );</span>
+{ 0,..., 3 } ⱶ[ 0, 1, 1, 2 ]→ { 0, 1, 2 }
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">PreCompose( f, pi ) = PreCompose( g, pi );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">tau := MapOfFinSets( t, [ 0, 1, 1, 0 ], FinSet( 2 ) );</span>
+|4| → |2|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">phi := UniversalMorphismFromCoequalizer( D, tau );</span>
+|3| → |2|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( phi );</span>
+{ 0, 1, 2 } ⱶ[ 0, 1, 0 ]→ { 0, 1 }
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">PreCompose( pi, phi ) = tau;</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">s := FinSet( 2 );;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">t := FinSet( 3 );;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">f := MapOfFinSets( s, [ 0, 1 ], t );;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsWellDefined( f );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">g := MapOfFinSets( s, [ 1, 2 ], t );;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsWellDefined( g );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">C := Coequalizer( [ f, g ] );</span>
+|1|
+</pre></div>
+
+<p><a id="X7A2A65A58651651A" name="X7A2A65A58651651A"></a></p>
+
+<h5>1.6-15 <span class="Heading">Skeletal Pushout</span></h5>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">LoadPackage( "FinSetsForCAP", false );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">M := FinSet( 5 );</span>
+|5|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">N1 := FinSet( 3 );</span>
+|3|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">iota1 := EmbeddingOfFinSets( N1, M );</span>
+|3| ↪ |5|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( iota1 );</span>
+{ 0, 1, 2 } ⱶ[ 0 .. 2 ]→ { 0,..., 4 }
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">N2 := FinSet( 2 );</span>
+|2|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">iota2 := EmbeddingOfFinSets( N2, M );</span>
+|2| ↪ |5|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( iota2 );</span>
+{ 0, 1 } ⱶ[ 0 .. 1 ]→ { 0,..., 4 }
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">D := [ iota1, iota2 ];;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Fib := FiberProduct( D );</span>
+|2|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">pi1 := ProjectionInFactorOfFiberProduct( D, 1 );</span>
+|2| → |3|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( pi1 );</span>
+{ 0, 1 } ⱶ[ 0, 1 ]→ { 0, 1, 2 }
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">pi2 := ProjectionInFactorOfFiberProduct( D, 2 );</span>
+|2| → |2|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( pi2 );</span>
+{ 0, 1 } ⱶ[ 0, 1 ]→ { 0, 1 }
+</pre></div>
+
+<p>The easy way</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">LoadPackage( "FinSetsForCAP", false );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">D := [ pi1, pi2 ];;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">UU := Pushout( D );</span>
+|3|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">kappa1 := InjectionOfCofactorOfPushout( D, 1 );</span>
+|3| → |3|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( kappa1 );</span>
+{ 0, 1, 2 } ⱶ[ 0, 1, 2 ]→ { 0, 1, 2 }
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">kappa2 := InjectionOfCofactorOfPushout( D, 2 );</span>
+|2| → |3|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( kappa2 );</span>
+{ 0, 1 } ⱶ[ 0, 1 ]→ { 0, 1, 2 }
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">PreCompose( pi1, kappa1 ) = PreCompose( pi2, kappa2 );</span>
+true
+</pre></div>
+
+<p>The long way</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">LoadPackage( "FinSetsForCAP", false );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Co := Coproduct( N1, N2 );</span>
+|5|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( Co );</span>
+{ 0,..., 4 }
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">iota_1 := InjectionOfCofactorOfCoproduct( [ N1, N2 ], 1 );</span>
+|3| → |5|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( iota_1 );</span>
+{ 0, 1, 2 } ⱶ[ 0 .. 2 ]→ { 0,..., 4 }
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">iota_2 := InjectionOfCofactorOfCoproduct( [ N1, N2 ], 2 );</span>
+|2| → |5|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( iota_2 );</span>
+{ 0, 1 } ⱶ[ 3 .. 4 ]→ { 0,..., 4 }
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">alpha := PreCompose( pi1, iota_1 );</span>
+|2| → |5|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( alpha );</span>
+{ 0, 1 } ⱶ[ 0, 1 ]→ { 0,..., 4 }
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">beta := PreCompose( pi2, iota_2 );</span>
+|2| → |5|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( beta );</span>
+{ 0, 1 } ⱶ[ 3, 4 ]→ { 0,..., 4 }
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Cq := Coequalizer( [ alpha, beta ] );</span>
+|3|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">psi := ProjectionOntoCoequalizer( [ alpha, beta ] );</span>
+|5| → |3|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( psi );</span>
+{ 0,..., 4 } ⱶ[ 0, 1, 2, 0, 1 ]→ { 0, 1, 2 }
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( PreCompose( iota_1, psi ) );</span>
+{ 0, 1, 2 } ⱶ[ 0, 1, 2 ]→ { 0, 1, 2 }
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( PreCompose( iota_2, psi ) );</span>
+{ 0, 1 } ⱶ[ 0, 1 ]→ { 0, 1, 2 }
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">PreCompose( alpha, psi ) = PreCompose( beta, psi );</span>
+true
+</pre></div>
+
+<p><a id="X7A83E8CB7C42C0F1" name="X7A83E8CB7C42C0F1"></a></p>
+
+<h5>1.6-16 <span class="Heading">Skeletal Cartesian Lambda Introduction</span></h5>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">LoadPackage( "FinSetsForCAP", false );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">S := FinSet( 3 );</span>
+|3|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">R := FinSet( 2 );</span>
+|2|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">f := MapOfFinSets( S, [ 1, 1, 0 ], R );</span>
+|3| → |2|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsWellDefined( f );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">T := TerminalObject( SkeletalFinSets );</span>
+|1|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsTerminal( T );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsOne( CartesianLambdaIntroduction( IdentityMorphism( T ) ) );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">lf := CartesianLambdaIntroduction( f );</span>
+|1| → |8|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Source( lf ) = T;</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( Range( lf ) );</span>
+{ 0,..., 7 }
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( lf );</span>
+{ 0 } ⱶ[ 3 ]→ { 0,..., 7 }
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">elf := CartesianLambdaElimination( S, R, lf );</span>
+|3| → |2|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">elf = f;</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">L := MorphismsOfExternalHom( S, R );;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( L );</span>
+[ { 0, 1, 2 } ⱶ[ 0, 0, 0 ]→ { 0, 1 },\
+ { 0, 1, 2 } ⱶ[ 1, 0, 0 ]→ { 0, 1 },\
+ { 0, 1, 2 } ⱶ[ 0, 1, 0 ]→ { 0, 1 },\
+ { 0, 1, 2 } ⱶ[ 1, 1, 0 ]→ { 0, 1 },\
+ { 0, 1, 2 } ⱶ[ 0, 0, 1 ]→ { 0, 1 },\
+ { 0, 1, 2 } ⱶ[ 1, 0, 1 ]→ { 0, 1 },\
+ { 0, 1, 2 } ⱶ[ 0, 1, 1 ]→ { 0, 1 },\
+ { 0, 1, 2 } ⱶ[ 1, 1, 1 ]→ { 0, 1 } ]
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Li := List( L, phi -&gt; CartesianLambdaIntroduction( phi ) );;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( Li );</span>
+[ { 0 } ⱶ[ 0 ]→ { 0,..., 7 }, { 0 } ⱶ[ 1 ]→ { 0,..., 7 },\
+ { 0 } ⱶ[ 2 ]→ { 0,..., 7 }, { 0 } ⱶ[ 3 ]→ { 0,..., 7 },\
+ { 0 } ⱶ[ 4 ]→ { 0,..., 7 }, { 0 } ⱶ[ 5 ]→ { 0,..., 7 },\
+ { 0 } ⱶ[ 6 ]→ { 0,..., 7 }, { 0 } ⱶ[ 7 ]→ { 0,..., 7 } ]
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">List( L, phi -&gt;</span>
+<span class="GAPprompt">&gt;</span> <span class="GAPinput">      DirectProductToExponentialLeftAdjunctMorphism( T, S, phi ) ) = Li;</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">List( Li, psi -&gt; CartesianLambdaElimination( S, R, psi ) ) = L;</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">List( Li, psi -&gt;</span>
+<span class="GAPprompt">&gt;</span> <span class="GAPinput">      ExponentialToDirectProductLeftAdjunctMorphism( S, R, psi ) ) = L;</span>
+true
+</pre></div>
+
+<p><a id="X7C31E02684CC5BE8" name="X7C31E02684CC5BE8"></a></p>
+
+<h5>1.6-17 <span class="Heading">Skeletal Lift</span></h5>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">LoadPackage( "FinSetsForCAP", false );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">m := FinSet( 3 );</span>
+|3|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">n := FinSet( 4 );</span>
+|4|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">f := MapOfFinSets( m, [ 1, 1, 0 ], m );</span>
+|3| → |3|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">g := MapOfFinSets( n, [ 2, 1, 0, 1 ], m );</span>
+|4| → |3|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsLiftable( f, g );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">chi := Lift( f, g );</span>
+|3| → |4|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( chi );</span>
+{ 0, 1, 2 } ⱶ[ 1, 1, 2 ]→ { 0,..., 3 }
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">PreCompose( Lift( f, g ), g ) = f;</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsLiftable( g, f );</span>
+false
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">k := FinSet( 100000 );</span>
+|100000|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">h := ListWithIdenticalEntries( Cardinality( k ) - 3, 2 );;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">h := Concatenation( h, [ 1, 0, 1 ] );;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">h := MapOfFinSets( k, h, m );</span>
+|100000| → |3|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsLiftable( f, h );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsLiftable( h, f );</span>
+false
+</pre></div>
+
+<p><a id="X7C14474680DFE214" name="X7C14474680DFE214"></a></p>
+
+<h5>1.6-18 <span class="Heading">Skeletal Colift</span></h5>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">LoadPackage( "FinSetsForCAP", false );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">I := InitialObject( SkeletalFinSets );</span>
+|0|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">iota := UniversalMorphismIntoTerminalObject( I );</span>
+|0| → |1|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">id := IdentityMorphism( I );</span>
+|0| → |0|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsColiftable( iota, id );</span>
+false
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">m := FinSet( 5 );</span>
+|5|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">n := FinSet( 4 );</span>
+|4|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">f := MapOfFinSets( m, [ 1, 1, 0, 0, 2 ], n );</span>
+|5| → |4|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">g := MapOfFinSets( m, [ 4, 4, 3, 3, 4 ], m );</span>
+|5| → |5|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsColiftable( f, g );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">chi := Colift( f, g );</span>
+|4| → |5|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( chi );</span>
+{ 0,..., 3 } ⱶ[ 3, 4, 4, 0 ]→ { 0,..., 4 }
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">PreCompose( f, Colift( f, g ) ) = g;</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsColiftable( g, f );</span>
+false
+</pre></div>
+
+<p><a id="X7A8B43D87F7CCA60" name="X7A8B43D87F7CCA60"></a></p>
+
+<h5>1.6-19 <span class="Heading">Skeletal singleton morphism</span></h5>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">LoadPackage( "FinSetsForCAP" );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">a := FinSet( 3 );</span>
+|3|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">sa := SingletonMorphism( a );;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( sa );</span>
+{ 0, 1, 2 } ⱶ[ 1, 2, 4 ]→ { 0,..., 7 }
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">sa = LowerSegmentOfRelation( a, a, CartesianDiagonal( a, 2 ) );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">sa = UpperSegmentOfRelation( a, a, CartesianDiagonal( a, 2 ) );</span>
+true
+</pre></div>
+
+<p><a id="X874FC170817287FF" name="X874FC170817287FF"></a></p>
+
+<h5>1.6-20 <span class="Heading">Skeletal topos properties</span></h5>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">LoadPackage( "FinSetsForCAP", false );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">T := TerminalObject( SkeletalFinSets );;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">M := FinSet( 4 );;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">N := FinSet( 3 );;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">P := FinSet( 4 );;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">G_f := [ 0, 1, 0, 2 ];;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">f := MapOfFinSets( M, G_f, N );;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsWellDefined( f );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">G_g := [ 2, 2, 1, 0 ];;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">g := MapOfFinSets( M, G_g, N );;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsWellDefined( g );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">DirectProduct( M, N );;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">DirectProductOnMorphisms( f, g );;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">CartesianAssociatorLeftToRight( M, N, P );;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">CartesianAssociatorRightToLeft( M, N, P );;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">TerminalObject( FinSets );;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">CartesianLeftUnitor( M );;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">CartesianLeftUnitorInverse( M );;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">CartesianRightUnitor( M );;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">CartesianRightUnitorInverse( M );;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">CartesianBraiding( M, N );;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">CartesianBraidingInverse( M, N );;</span>
+#@if ValueOption( "no_precompiled_code" ) &lt;&gt; true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">SkeletalFinSets!.cached_precompiled_functions.</span>
+<span class="GAPprompt">&gt;</span> <span class="GAPinput">    CartesianBraidingWithGivenDirectProducts( SkeletalFinSets,</span>
+<span class="GAPprompt">&gt;</span> <span class="GAPinput">        DirectProduct( M, N ),</span>
+<span class="GAPprompt">&gt;</span> <span class="GAPinput">        M, N,</span>
+<span class="GAPprompt">&gt;</span> <span class="GAPinput">        DirectProduct( N, M )</span>
+<span class="GAPprompt">&gt;</span> <span class="GAPinput">);;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">SkeletalFinSets!.cached_precompiled_functions.</span>
+<span class="GAPprompt">&gt;</span> <span class="GAPinput">    CartesianBraidingInverseWithGivenDirectProducts( SkeletalFinSets,</span>
+<span class="GAPprompt">&gt;</span> <span class="GAPinput">        DirectProduct( N, M ),</span>
+<span class="GAPprompt">&gt;</span> <span class="GAPinput">        M, N,</span>
+<span class="GAPprompt">&gt;</span> <span class="GAPinput">        DirectProduct( M, N )</span>
+<span class="GAPprompt">&gt;</span> <span class="GAPinput">);;</span>
+#@fi
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">ExponentialOnObjects( M, N );;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">ExponentialOnMorphisms( f, g );;</span>
+#@if ValueOption( "no_precompiled_code" ) &lt;&gt; true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">SkeletalFinSets!.cached_precompiled_functions.</span>
+<span class="GAPprompt">&gt;</span> <span class="GAPinput">    ExponentialOnMorphismsWithGivenExponentials( SkeletalFinSets,</span>
+<span class="GAPprompt">&gt;</span> <span class="GAPinput">        ExponentialOnObjects( Range( f ), Source( g ) ),</span>
+<span class="GAPprompt">&gt;</span> <span class="GAPinput">        f, g,</span>
+<span class="GAPprompt">&gt;</span> <span class="GAPinput">        ExponentialOnObjects( Source( f ), Range( g ) )</span>
+<span class="GAPprompt">&gt;</span> <span class="GAPinput">);;</span>
+#@fi
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">CartesianRightEvaluationMorphism( M, N );;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">ExponentialToDirectProductRightAdjunctMorphism( M, N,</span>
+<span class="GAPprompt">&gt;</span> <span class="GAPinput">    UniversalMorphismFromInitialObject( ExponentialOnObjects( M, N ) )</span>
+<span class="GAPprompt">&gt;</span> <span class="GAPinput">);;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">CartesianLeftEvaluationMorphism( M, N );;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">CartesianLeftCoevaluationMorphism( N, M );;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">CartesianLeftCoevaluationMorphism( T, T );;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">DirectProductToExponentialLeftAdjunctMorphism( M, N,</span>
+<span class="GAPprompt">&gt;</span> <span class="GAPinput">    UniversalMorphismIntoTerminalObject( DirectProduct( M, N ) )</span>
+<span class="GAPprompt">&gt;</span> <span class="GAPinput">);;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">ExponentialToDirectProductLeftAdjunctMorphism( M, N,</span>
+<span class="GAPprompt">&gt;</span> <span class="GAPinput">    UniversalMorphismFromInitialObject( ExponentialOnObjects( M, N ) )</span>
+<span class="GAPprompt">&gt;</span> <span class="GAPinput">);;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">M := FinSet( 2 );;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">N := FinSet( 2 );;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">P := FinSet( 1 );;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Q := FinSet( 2 );;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">CartesianPreComposeMorphism( M, N, P );;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">CartesianPostComposeMorphism( M, N, P );;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">DirectProductExponentialCompatibilityMorphism( [ M, N, P, Q ] );;</span>
+</pre></div>
+
+<p><a id="X855F57B6818322EB" name="X855F57B6818322EB"></a></p>
+
+<h5>1.6-21 <span class="Heading">Skeletal Subobject Classifier</span></h5>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">LoadPackage( "FinSetsForCAP", false );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">SubobjectClassifier( SkeletalFinSets );</span>
+|2|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( TruthMorphismOfFalse( SkeletalFinSets ) );</span>
+{ 0 } ⱶ[ 0 ]→ { 0, 1 }
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( TruthMorphismOfTrue( SkeletalFinSets ) );</span>
+{ 0 } ⱶ[ 1 ]→ { 0, 1 }
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( TruthMorphismOfNot( SkeletalFinSets ) );</span>
+{ 0, 1 } ⱶ[ 1, 0 ]→ { 0, 1 }
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">CartesianSquareOfSubobjectClassifier( SkeletalFinSets );</span>
+|4|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( TruthMorphismOfAnd( SkeletalFinSets ) );</span>
+{ 0,..., 3 } ⱶ[ 0, 0, 0, 1 ]→ { 0, 1 }
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( TruthMorphismOfOr( SkeletalFinSets ) );</span>
+{ 0,..., 3 } ⱶ[ 0, 1, 1, 1 ]→ { 0, 1 }
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( TruthMorphismOfImplies( SkeletalFinSets ) );</span>
+{ 0,..., 3 } ⱶ[ 1, 0, 1, 1 ]→ { 0, 1 }
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">S := FinSet( 5 );</span>
+|5|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">A := FinSet( 2 );</span>
+|2|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">m := MapOfFinSets( A, [ 0, 4 ], S );</span>
+|2| → |5|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( ClassifyingMorphismOfSubobject( m ) );</span>
+{ 0,..., 4 } ⱶ[ 1, 0, 0, 0, 1 ]→ { 0, 1 }
+</pre></div>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">LoadPackage( "FinSetsForCAP", false );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">M := FinSet( 7 );</span>
+|7|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">N := FinSet( 3 );</span>
+|3|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">iotaN := MapOfFinSets( N, [ 1, 2, 4 ], M );</span>
+|3| → |7|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">NC := PseudoComplementSubobject( iotaN );</span>
+|4|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">tauN := EmbeddingOfPseudoComplementSubobject( iotaN );</span>
+|4| ↪ |7|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( tauN );</span>
+{ 0,..., 3 } ⱶ[ 0, 3, 5, 6 ]→ { 0,..., 6 }
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">L := FinSet( 4 );</span>
+|4|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">iotaL := MapOfFinSets( L, [ 1, 3, 4, 6 ], M );</span>
+|4| → |7|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">NIL := IntersectionSubobject( iotaN, iotaL );</span>
+|2|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">iotaNiL := EmbeddingOfIntersectionSubobject( iotaN, iotaL );</span>
+|2| ↪ |7|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( iotaNiL );</span>
+{ 0, 1 } ⱶ[ 1, 4 ]→ { 0,..., 6 }
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">NUL := UnionSubobject( iotaN, iotaL );</span>
+|5|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">iotaNuL := EmbeddingOfUnionSubobject( iotaN, iotaL );</span>
+|5| → |7|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( iotaNuL );</span>
+{ 0,..., 4 } ⱶ[ 1, 2, 3, 4, 6 ]→ { 0,..., 6 }
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">NPL := RelativePseudoComplementSubobject( iotaN, iotaL );</span>
+|6|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">iotaNpL := EmbeddingOfRelativePseudoComplementSubobject( iotaN, iotaL );</span>
+|6| ↪ |7|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( iotaNpL );</span>
+{ 0,..., 5 } ⱶ[ 0, 1, 3, 4, 5, 6 ]→ { 0,..., 6 }
+</pre></div>
+
+<p><a id="X7A714DD6853DF4FB" name="X7A714DD6853DF4FB"></a></p>
+
+<h5>1.6-22 <span class="Heading">Skeletal Pushout Complement</span></h5>
+
+<p>Define two composable monos <span class="SimpleMath">\(K \stackrel{l}{\hookrightarrow} L \stackrel{m}{\hookrightarrow} G\)</span> in <code class="code">SkeletalFinSets</code>:</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">LoadPackage( "FinSetsForCAP", false );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">K := FinSet( 3 );</span>
+|3|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">L := FinSet( 6 );</span>
+|6|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">l := MapOfFinSets( K, [ 2 .. 4 ], L );; IsMonomorphism( l );; l;</span>
+|3| ↪ |6|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( l );</span>
+{ 0, 1, 2 } ⱶ[ 2 .. 4 ]→ { 0,..., 5 }
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">G := FinSet( 8 );</span>
+|8|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( G );</span>
+{ 0,..., 7 }
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">m := MapOfFinSets( L, [ 0, 1, 2, 3, 5, 6 ], G );</span>
+|6| → |8|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( m );</span>
+{ 0,..., 5 } ⱶ[ 0, 1, 2, 3, 5, 6 ]→ { 0,..., 7 }
+</pre></div>
+
+<p>Now we compute the pushout complement <span class="SimpleMath">\(D \stackrel{c}{\hookrightarrow} G\)</span> of <span class="SimpleMath">\(K \stackrel{l}{\hookrightarrow} L \stackrel{m}{\hookrightarrow} G\)</span>:</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">LoadPackage( "FinSetsForCAP", false );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">HasPushoutComplement( l, m );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">c := PushoutComplement( l, m );</span>
+|5| → |8|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( c );</span>
+{ 0,..., 4 } ⱶ[ 2, 3, 4, 5, 7 ]→ { 0,..., 7 }
+</pre></div>
+
+<p><a id="X87F287CE873DF50E" name="X87F287CE873DF50E"></a></p>
+
+<h5>1.6-23 <span class="Heading">Morphisms of external Hom</span></h5>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">LoadPackage( "FinSetsForCAP", false );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">L := FinSet( 0 );</span>
+|0|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">M := FinSet( 2 );</span>
+|2|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">N := FinSet( 3 );</span>
+|3|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( MorphismsOfExternalHom( L, L ) );</span>
+[ ∅ ⱶ[  ]→ ∅ ]
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( MorphismsOfExternalHom( M, L ) );</span>
+[  ]
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( MorphismsOfExternalHom( L, M ) );</span>
+[ ∅ ⱶ[  ]→ { 0, 1 } ]
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( MorphismsOfExternalHom( M, N ) );</span>
+[ { 0, 1 } ⱶ[ 0, 0 ]→ { 0, 1, 2 }, { 0, 1 } ⱶ[ 1, 0 ]→ { 0, 1, 2 },\
+ { 0, 1 } ⱶ[ 2, 0 ]→ { 0, 1, 2 }, { 0, 1 } ⱶ[ 0, 1 ]→ { 0, 1, 2 },\
+ { 0, 1 } ⱶ[ 1, 1 ]→ { 0, 1, 2 }, { 0, 1 } ⱶ[ 2, 1 ]→ { 0, 1, 2 },\
+ { 0, 1 } ⱶ[ 0, 2 ]→ { 0, 1, 2 }, { 0, 1 } ⱶ[ 1, 2 ]→ { 0, 1, 2 },\
+ { 0, 1 } ⱶ[ 2, 2 ]→ { 0, 1, 2 } ]
+</pre></div>
+
+<p><a id="X80B4B4D781D153B6" name="X80B4B4D781D153B6"></a></p>
+
+<h5>1.6-24 <span class="Heading">Exact cover with global elements</span></h5>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">LoadPackage( "FinSetsForCAP", false );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">L := FinSet( 0 );</span>
+|0|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">M := FinSet( 2 );</span>
+|2|
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( ExactCoverWithGlobalElements( L ) );</span>
+[  ]
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">g := ExactCoverWithGlobalElements( M );;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( g );</span>
+[ { 0 } ⱶ[ 0 ]→ { 0, 1 }, { 0 } ⱶ[ 1 ]→ { 0, 1 } ]
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsOne( UniversalMorphismFromCoproduct( g ) );</span>
+true
+</pre></div>
+
+<p><a id="X7D7DE68778F94CA9" name="X7D7DE68778F94CA9"></a></p>
+
+<h5>1.6-25 <span class="Heading">Random Methods</span></h5>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">LoadPackage( "FinSetsForCAP", false );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">L := [ 10, 20, 50, 100, 500 ];;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">obj0 := RandomObjectByInteger( SkeletalFinSets, 0 );;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsWellDefined( obj0 );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">obj1 := RandomObjectByList( SkeletalFinSets, L );;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsWellDefined( obj1 );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Cardinality( obj1 ) in L;</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">obj2 := RandomObjectByInteger( SkeletalFinSets, 10 );;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsWellDefined( obj2 );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">mor0 := RandomMorphismWithFixedSourceAndRangeByInteger( </span>
+<span class="GAPprompt">&gt;</span> <span class="GAPinput">                SkeletalFinSets, obj0, obj0, 10 );;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsWellDefined( mor0 );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">mor1 := RandomMorphismWithFixedSourceAndRangeByInteger( </span>
+<span class="GAPprompt">&gt;</span> <span class="GAPinput">                SkeletalFinSets, obj1, obj1, 10 );;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsWellDefined( mor1 );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">mor2 := RandomMorphismByList( SkeletalFinSets, [ L, L ] );;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsWellDefined( mor2 );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Cardinality( Source( mor2 ) ) in L  and</span>
+<span class="GAPprompt">&gt;</span> <span class="GAPinput">    Cardinality( Range( mor2 ) ) in L ;</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">mor03 := RandomMorphismByInteger( SkeletalFinSets, 0 );;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsWellDefined( mor03 );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">mor4 := RandomMorphismByInteger( SkeletalFinSets, 10 );;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsWellDefined( mor4 );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">mor5 := RandomMorphismWithFixedSourceByInteger( </span>
+<span class="GAPprompt">&gt;</span> <span class="GAPinput">                SkeletalFinSets, obj1, 10 );;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsWellDefined( mor5 );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">mor06 := RandomMorphismWithFixedRangeByInteger( </span>
+<span class="GAPprompt">&gt;</span> <span class="GAPinput">                 SkeletalFinSets, obj0, 10 );;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsWellDefined( mor06 );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">mor7 := RandomMorphismWithFixedRangeByInteger( </span>
+<span class="GAPprompt">&gt;</span> <span class="GAPinput">                SkeletalFinSets, obj1, 10 );;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsWellDefined( mor7 );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">mor8 := RandomMorphismWithFixedSourceByList( </span>
+<span class="GAPprompt">&gt;</span> <span class="GAPinput">                SkeletalFinSets, obj1, [ 10 ] );;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsWellDefined( mor8 );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">mor09 := RandomMorphismWithFixedRangeByList( </span>
+<span class="GAPprompt">&gt;</span> <span class="GAPinput">                 SkeletalFinSets, obj0, [ 0 ] );;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsWellDefined( mor09 );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">mor10 := RandomMorphismWithFixedRangeByList( </span>
+<span class="GAPprompt">&gt;</span> <span class="GAPinput">                 SkeletalFinSets, obj1, [ 10 ] );;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsWellDefined( mor10 );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">mor11 := RandomMorphismWithFixedSourceAndRangeByList( </span>
+<span class="GAPprompt">&gt;</span> <span class="GAPinput">                 SkeletalFinSets, obj2, obj2, [ 10 ] );;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsWellDefined( mor11 );</span>
+true
+</pre></div>
+
+
+<div class="chlinkprevnextbot">&nbsp;<a href="chap0_mj.html">[Top of Book]</a>&nbsp;  <a href="chap0_mj.html#contents">[Contents]</a>&nbsp;  &nbsp;<a href="chap0_mj.html">[Previous Chapter]</a>&nbsp;  &nbsp;<a href="chap2_mj.html">[Next Chapter]</a>&nbsp;  </div>
+
+
+<div class="chlinkbot"><span class="chlink1">Goto Chapter: </span><a href="chap0_mj.html">Top</a>  <a href="chap1_mj.html">1</a>  <a href="chap2_mj.html">2</a>  <a href="chap3_mj.html">3</a>  <a href="chap4_mj.html">4</a>  <a href="chapInd_mj.html">Ind</a>  </div>
+
+<hr />
+<p class="foot">generated by <a href="https://www.math.rwth-aachen.de/~Frank.Luebeck/GAPDoc">GAPDoc2HTML</a></p>
+</body>
+</html>

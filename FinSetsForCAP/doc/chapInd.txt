@@ -1,0 +1,83 @@
+  
+  
+  [1XIndex[101X
+  
+  [2X[][102X, for IsObjectInCategoryOfFiniteSets, IsBigInt 3.3-3 
+  [2X\in[102X, for IsObject, IsObjectInCategoryOfFiniteSets 3.3-2 
+  [2XAsList[102X, for IsMorphismInCategoryOfFiniteSets 3.1-3 
+      for IsMorphismInSkeletalCategoryOfFiniteSets 1.1-3 
+      for IsMorphismInSkeletalCategoryOfFiniteSetsWithCountingStartingAt1 2.1-3 
+      for IsObjectInCategoryOfFiniteSets 3.1-1 
+      for IsObjectInSkeletalCategoryOfFiniteSets 1.1-2 
+      for IsObjectInSkeletalCategoryOfFiniteSetsWithCountingStartingAt1 2.1-2 
+  [2XBoolToBigInt[102X, for IsBool 1.4-6 
+  [2XCallFuncList[102X, for IsMorphismInCategoryOfFiniteSets, IsDenseList 3.3-13 
+      for IsMorphismInSkeletalCategoryOfFiniteSets, IsList 1.4-5 
+  [2XCardinality[102X, for IsObjectInSkeletalCategoryOfFiniteSets 1.1-1 
+      for IsObjectInSkeletalCategoryOfFiniteSetsWithCountingStartingAt1 2.1-1 
+  [2XCategoryOfFiniteSets[102X 3.2-1 
+  [2XDigitInPositionalNotation[102X, for IsBigInt, IsBigInt, IsBigInt, IsBigInt 1.4-12 
+  [2XDivIntWithGivenQuotient[102X, for IsBigInt, IsObject, IsBigInt 1.4-11 
+  [2XEmbeddingOfFinSets[102X, for IsObjectInCategoryOfFiniteSets, IsObjectInCategoryOfFiniteSets 3.3-9 
+      for IsObjectInSkeletalCategoryOfFiniteSets, IsObjectInSkeletalCategoryOfFiniteSets 1.4-2 
+      for IsObjectInSkeletalCategoryOfFiniteSetsWithCountingStartingAt1, IsObjectInSkeletalCategoryOfFiniteSetsWithCountingStartingAt1 2.3-2 
+  [2XFilteredOp[102X, for IsObjectInCategoryOfFiniteSets, IsFunction 3.3-7 
+  [2XFinSet[102X, for IsBigInt 1.2-3 
+      for IsCategoryOfFiniteSets, IsDenseList 3.2-3 
+      for IsDenseList 3.2-4 
+      for IsSkeletalCategoryOfFiniteSets, IsBigInt 1.2-4 
+      for IsSkeletalCategoryOfFiniteSetsWithCountingStartingAt1, IsBigInt 2.2-4 
+  [2XFinSet1[102X, for IsBigInt 2.2-3 
+  [2XFinSetNC[102X, for IsCategoryOfFiniteSets, IsDenseList 3.2-5 
+      for IsDenseList 3.2-6 
+  [2XFinSets[102X 3.2-2 
+  [2XFirst[102X, for IsObjectInCategoryOfFiniteSets, IsFunction 3.3-8 
+  [2XGeometricSum[102X, for IsRingElement, IsBigInt 1.4-7 
+  [2XGeometricSumDiff1[102X, for IsRingElement, IsBigInt 1.4-8 
+  [2XImageObject[102X, for IsMorphismInCategoryOfFiniteSets, IsObjectInCategoryOfFiniteSets 3.3-12 
+      for IsMorphismInSkeletalCategoryOfFiniteSets, IsObjectInSkeletalCategoryOfFiniteSets 1.4-4 
+      for IsMorphismInSkeletalCategoryOfFiniteSetsWithCountingStartingAt1, IsObjectInSkeletalCategoryOfFiniteSetsWithCountingStartingAt1 2.3-4 
+  [2XIsCategoryOfFiniteSets[102X, for IsCapCategory 3.4-1 
+  [2XIsEqualForElementsOfFinSets[102X, for IsObject, IsObject 3.3-1 
+  [2XIsMorphismInCategoryOfFiniteSets[102X, for IsCapCategoryMorphism 3.4-3 
+  [2XIsMorphismInSkeletalCategoryOfFiniteSets[102X, for IsCapCategoryMorphism 1.5-3 
+  [2XIsMorphismInSkeletalCategoryOfFiniteSetsWithCountingStartingAt1[102X, for IsCapCategoryMorphism 2.4-3 
+  [2XIsObjectInCategoryOfFiniteSets[102X, for IsCapCategoryObject 3.4-2 
+  [2XIsObjectInSkeletalCategoryOfFiniteSets[102X, for IsCapCategoryObject 1.5-2 
+  [2XIsObjectInSkeletalCategoryOfFiniteSetsWithCountingStartingAt1[102X, for IsCapCategoryObject 2.4-2 
+  [2XIsSkeletalCategoryOfFiniteSets[102X, for IsCapCategory 1.5-1 
+  [2XIsSkeletalCategoryOfFiniteSetsWithCountingStartingAt1[102X, for IsCapCategory 2.4-1 
+  [2XIterator[102X, for IsObjectInCategoryOfFiniteSets 3.3-4 
+  [2XLength[102X, for IsObjectInCategoryOfFiniteSets 3.1-2 
+  [2XListOp[102X, for IsObjectInCategoryOfFiniteSets, IsFunction 3.3-6 
+      for IsObjectInCategoryOfFiniteSets, IsMorphismInCategoryOfFiniteSets 3.3-14 
+      for IsObjectInSkeletalCategoryOfFiniteSets, IsFunction 1.4-1 
+      for IsObjectInSkeletalCategoryOfFiniteSetsWithCountingStartingAt1, IsFunction 2.3-1 
+  [2XMapOfFinSets[102X, for IsObjectInCategoryOfFiniteSets, IsDenseList, IsObjectInCategoryOfFiniteSets 3.2-7 
+      for IsObjectInSkeletalCategoryOfFiniteSets, IsList, IsObjectInSkeletalCategoryOfFiniteSets 1.2-5 
+      for IsObjectInSkeletalCategoryOfFiniteSetsWithCountingStartingAt1, IsList, IsObjectInSkeletalCategoryOfFiniteSetsWithCountingStartingAt1 2.2-5 
+  [2XMapOfFinSetsNC[102X, for IsObjectInCategoryOfFiniteSets, IsDenseList, IsObjectInCategoryOfFiniteSets 3.2-8 
+  [2XPreimage[102X, for IsMorphismInCategoryOfFiniteSets, IsObjectInCategoryOfFiniteSets 3.3-11 
+      for IsMorphismInSkeletalCategoryOfFiniteSets, IsList 1.4-3 
+      for IsMorphismInSkeletalCategoryOfFiniteSetsWithCountingStartingAt1, IsList 2.3-3 
+  [2XProjectionOfFinSets[102X, for IsObjectInCategoryOfFiniteSets, IsObjectInCategoryOfFiniteSets 3.3-10 
+  [2XQuoIntWithDomain[102X, for IsBigInt, IsObject, IsBigInt 1.4-10 
+  [2XRandomMorphismByInteger[102X, for IsCategoryOfSkeletalFinSets, IsInt 1.3-5 
+  [2XRandomMorphismByList[102X, for IsCategoryOfSkeletalFinSets, IsList 1.3-4 
+  [2XRandomMorphismWithFixedRangeByInteger[102X, for IsCategoryOfSkeletalFinSets, IsCategoryOfSkeletalFinSetsObject, IsInt 1.3-7 
+  [2XRandomMorphismWithFixedRangeByList[102X, for IsCategoryOfSkeletalFinSets, IsCategoryOfSkeletalFinSetsObject, IsList 1.3-9 
+  [2XRandomMorphismWithFixedSourceAndRangeByInteger[102X, for IsCategoryOfSkeletalFinSets, IsCategoryOfSkeletalFinSetsObject, IsCategoryOfSkeletalFinSetsObject, IsInt 1.3-3 
+  [2XRandomMorphismWithFixedSourceAndRangeByList[102X, for IsCategoryOfSkeletalFinSets, IsCategoryOfSkeletalFinSetsObject, IsCategoryOfSkeletalFinSetsObject, IsList 1.3-10 
+  [2XRandomMorphismWithFixedSourceByInteger[102X, for IsCategoryOfSkeletalFinSets, IsCategoryOfSkeletalFinSetsObject, IsInt 1.3-6 
+  [2XRandomMorphismWithFixedSourceByList[102X, for IsCategoryOfSkeletalFinSets, IsCategoryOfSkeletalFinSetsObject, IsList 1.3-8 
+  [2XRandomObjectByInteger[102X, for IsCategoryOfSkeletalFinSets, IsInt 1.3-2 
+  [2XRandomObjectByList[102X, for IsCategoryOfSkeletalFinSets, IsList 1.3-1 
+  [2XRemIntWithDomain[102X, for IsBigInt, IsObject, IsBigInt 1.4-9 
+  [2XSkeletalCategoryOfFiniteSets[102X 1.2-1 
+  [2XSkeletalCategoryOfFiniteSetsWithCountingStartingAt1[102X, for IsSkeletalCategoryOfFiniteSets 2.2-1 
+  [2XSkeletalFinSets[102X 1.2-2 
+  [2XSkeletalFinSets1[102X 2.2-2 
+  [2XUnionOfFinSets[102X, for IsCategoryOfFiniteSets, IsDenseList 3.3-5 
+  
+  
+  -------------------------------------------------------
