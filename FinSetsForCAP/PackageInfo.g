@@ -10,7 +10,7 @@ SetPackageInfo( rec(
 
 PackageName := "FinSetsForCAP",
 Subtitle := "The (skeletal) elementary topos of finite sets",
-Version := "2026.12-04",
+Version := "2026.12-05",
 
 Date := "2026-12-22",
 License := "GPL-2.0-or-later",
