@@ -37,6 +37,13 @@ echo "Release ComplexesAndFilteredObjectsForCAP"
 GAP_PKG_RELEASE_DATE=$(date -I) ./dev/release-gap-package --skip-existing-release --srcdir "$PWD/ComplexesAndFilteredObjectsForCAP" --webdir "$PWD/gh-pages/ComplexesAndFilteredObjectsForCAP" --update-script "$PWD/gh-pages/update.g" --release-script "$PWD/dev/.release"
 echo ""
 
+# FinSetsForCAP
+echo "Release FinSetsForCAP"
+GAP_PKG_RELEASE_DATE=$(date -I) ./dev/release-gap-package --skip-existing-release --srcdir "$PWD/FinSetsForCAP" --webdir "$PWD/gh-pages/FinSetsForCAP" --update-script "$PWD/gh-pages/update.g" --release-script "$PWD/dev/.release"
+git subtree split --prefix=FinSetsForCAP -b FinSetsForCAP-split
+git push https://homalg-project:$SUBSPLIT_PUSH_SECRET@github.com/homalg-project/FinSetsForCAP FinSetsForCAP-split:master
+echo ""
+
 # FreydCategoriesForCAP
 echo "Release FreydCategoriesForCAP"
 GAP_PKG_RELEASE_DATE=$(date -I) ./dev/release-gap-package --skip-existing-release --srcdir "$PWD/FreydCategoriesForCAP" --webdir "$PWD/gh-pages/FreydCategoriesForCAP" --update-script "$PWD/gh-pages/update.g" --release-script "$PWD/dev/.release"

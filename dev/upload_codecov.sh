@@ -53,6 +53,7 @@ for pkg in \
   CartesianCategories \
   CompilerForCAP \
   ComplexesAndFilteredObjectsForCAP \
+  FinSetsForCAP \
   FreydCategoriesForCAP \
   GeneralizedMorphismsForCAP \
   GradedModulePresentationsForCAP \

@@ -80,4 +80,4 @@ test-gap_to_julia:
 			julia -e "using Pkg; Pkg.test(\"$${pkg}\")"; \
 		done'
 
-ci-test: test-basic-spacing test-spacing test-doc test-with-coverage test-with-coverage-without-precompiled-code test-gap_to_julia
+ci-test: test-basic-spacing test-spacing test-doc test-with-coverage test-with-coverage-without-precompiled-code

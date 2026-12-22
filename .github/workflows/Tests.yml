@@ -86,10 +86,10 @@ jobs:
         image: ["ghcr.io/homalg-project/gap-docker:latest", "ghcr.io/homalg-project/gap-docker-master:latest"]
         config:
           - { packages: [CAP, ActionsForCAP, AttributeCategoryForCAP, GroupRepresentationsForCAP, GroupsAsCategoriesForCAP] }
-          - { packages: [CartesianCategories, MonoidalCategories] }
-          - { packages: [Toposes] }
+          - { packages: [CartesianCategories, MonoidalCategories, Toposes] }
           - { packages: [ComplexesAndFilteredObjectsForCAP, InternalExteriorAlgebraForCAP, HomologicalAlgebraForCAP, GeneralizedMorphismsForCAP, ToricSheaves] }
           - { packages: [CompilerForCAP] }
+          - { packages: [FinSetsForCAP] }
           - { packages: [LinearAlgebraForCAP, LinearClosuresForCAP, AdditiveClosuresForCAP, FreydCategoriesForCAP] }
           - { packages: [ModulesOverLocalRingsForCAP, ModulePresentationsForCAP, GradedModulePresentationsForCAP] }
       fail-fast: false
@@ -124,10 +124,6 @@ jobs:
         run: |
           tar xf /tmp/deps.tar
           cp ./CAP_project/dev/ci_gaprc /home/gap/.gap/gaprc
-      - name: Clone FinSetsForCAP only if Toposes is included (remove this step when FinSetsForCAP is moved to CAP_project)
-        if: contains(matrix.config.packages, 'Toposes')
-        run: |
-          git clone --depth 1 https://github.com/homalg-project/FinSetsForCAP.git
       - name: Test ${{ matrix.config.targets && format('{0}_{1}', matrix.config.package, join(matrix.config.targets, '_')) || matrix.config.package || join(matrix.config.packages, '_') }}
         run: |
           PACKAGES="${{ matrix.config.package || join(matrix.config.packages, ' ') }}"
