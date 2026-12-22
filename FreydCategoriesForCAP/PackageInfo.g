@@ -10,8 +10,8 @@ SetPackageInfo( rec(
 
 PackageName := "FreydCategoriesForCAP",
 Subtitle := "Freyd categories - Formal (co)kernels for additive categories",
-Version := "2026.12-02",
-Date := "2026-12-15",
+Version := "2026.12-03",
+Date := "2026-12-22",
 License := "GPL-2.0-or-later",
 
 Persons := [
@@ -108,19 +108,11 @@ Dependencies := rec(
                            [ "LinearClosuresForCAP", ">= 2026.04-01" ],
                            [ "MonoidalCategories", ">= 2025.08-01" ],
                            [ "GeneralizedMorphismsForCAP", ">= 2018.06.15" ],
+                           [ "FinSetsForCAP", ">= 2023.07-03" ],
                          ],
-  SuggestedOtherPackages := [
-    [ "FinSetsForCAP", ">= 2023.07-03" ],
-   ],
+  SuggestedOtherPackages := [ ],
   ExternalConditions := [ ],
 ),
-
-Extensions := [
-  rec(
-    needed := [ [ "FinSetsForCAP", ">= 2023.07-03" ] ],
-    filename := "gap/ProSetsAsCats.gi",
-  ),
-],
 
 AvailabilityTest := function()
         return true;

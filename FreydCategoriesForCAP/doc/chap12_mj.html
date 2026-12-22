@@ -846,7 +846,8 @@ false
 
 
 <div class="example"><pre>
-#@if IsPackageMarkedForLoading( "FinSetsForCAP", "&gt;= 2023.07-03" )
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">LoadPackage( "FreydCategoriesForCAP", false );</span>
+true
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">#Incidence matrix of our proset</span>
 <span class="GAPprompt">&gt;</span> <span class="GAPinput">K := [ [1, 1, 1], [0, 1, 1], [0, 1, 1] ];;</span>
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">#Construction of a tower of categories</span>
@@ -884,7 +885,6 @@ false
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">lift := Lift( gamma, beta );;</span>
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">PreCompose(lift, beta) = gamma;</span>
 true
-#@fi
 </pre></div>
 
 <p><a id="X820CD9B28165BF9F" name="X820CD9B28165BF9F"></a></p>
@@ -936,7 +936,8 @@ true
 
 
 <div class="example"><pre>
-#@if IsPackageMarkedForLoading( "FinSetsForCAP", "&gt;= 2023.07-03" )
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">LoadPackage( "FreydCategoriesForCAP", false );</span>
+true
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">K := [ [1, 1, 1], [0, 1, 1], [0, 1, 1] ];;</span>
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">L := [ [1, 1, 0], [0, 1, 1], [0, 0, 1] ];;</span>
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">P_K := ProSetAsCategory(K);;</span>
@@ -970,7 +971,6 @@ false
 true
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">alpha = HomStructure(a, b, HomStructure(alpha));</span>
 true
-#@fi
 </pre></div>
 
 <p><a id="X789E61CF843CF960" name="X789E61CF843CF960"></a></p>
@@ -979,6 +979,10 @@ true
 
 
 <div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">LoadPackage( "RingsForHomalg", false );;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">LoadPackage( "LinearAlgebraForCAP", false );;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">LoadPackage( "FreydCategoriesForCAP", false );;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">LoadPackage( "GeneralizedMorphismsForCAP", false );;</span>
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">F := HomalgRingOfIntegers( 3 );;</span>
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">vec := CategoryOfRows( F );;</span>
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">rel := RelCategory( vec );;</span>
@@ -997,7 +1001,6 @@ false
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">R := HomalgFieldOfRationalsInSingular() * "t";;</span>
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">t := IndeterminatesOfPolynomialRing( R )[1];;</span>
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">cocycle := function( a, b, c ) local e; e := CoastrictionToImage( UniversalMorphismIntoDirectSum( [ ReversedArrow( c ), Arrow( c ) ] ) ); return t^RankOfObject( KernelObject( e ) ); end;;</span>
-#@if IsPackageMarkedForLoading( "FinSetsForCAP", "&gt;= 2023.07-03" )
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">T := TwistedLinearClosure( R, rel, cocycle );;</span>
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">gamma := beta/T;;</span>
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">delta := ZeroMorphism( 1/vec, 1/vec )/rel/T;;</span>
@@ -1010,7 +1013,6 @@ false
 true
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsZeroForMorphisms( ( gamma * delta ) * gamma - gamma * ( delta * gamma ) );</span>
 true
-#@fi
 </pre></div>
 
 

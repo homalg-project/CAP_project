@@ -749,7 +749,8 @@
   [1X12.12 [33X[0;0YMatrices over ZP K[133X[101X
   
   [4X[32X  Example  [32X[104X
-    [4X[28X#@if IsPackageMarkedForLoading( "FinSetsForCAP", ">= 2023.07-03" )[128X[104X
+    [4X[25Xgap>[125X [27XLoadPackage( "FreydCategoriesForCAP", false );[127X[104X
+    [4X[28Xtrue[128X[104X
     [4X[25Xgap>[125X [27X#Incidence matrix of our proset[127X[104X
     [4X[25X>[125X [27XK := [ [1, 1, 1], [0, 1, 1], [0, 1, 1] ];;[127X[104X
     [4X[25Xgap>[125X [27X#Construction of a tower of categories[127X[104X
@@ -787,7 +788,6 @@
     [4X[25Xgap>[125X [27Xlift := Lift( gamma, beta );;[127X[104X
     [4X[25Xgap>[125X [27XPreCompose(lift, beta) = gamma;[127X[104X
     [4X[28Xtrue[128X[104X
-    [4X[28X#@fi[128X[104X
   [4X[32X[104X
   
   
@@ -836,7 +836,8 @@
   [1X12.14 [33X[0;0YProsets[133X[101X
   
   [4X[32X  Example  [32X[104X
-    [4X[28X#@if IsPackageMarkedForLoading( "FinSetsForCAP", ">= 2023.07-03" )[128X[104X
+    [4X[25Xgap>[125X [27XLoadPackage( "FreydCategoriesForCAP", false );[127X[104X
+    [4X[28Xtrue[128X[104X
     [4X[25Xgap>[125X [27XK := [ [1, 1, 1], [0, 1, 1], [0, 1, 1] ];;[127X[104X
     [4X[25Xgap>[125X [27XL := [ [1, 1, 0], [0, 1, 1], [0, 0, 1] ];;[127X[104X
     [4X[25Xgap>[125X [27XP_K := ProSetAsCategory(K);;[127X[104X
@@ -870,13 +871,16 @@
     [4X[28Xtrue[128X[104X
     [4X[25Xgap>[125X [27Xalpha = HomStructure(a, b, HomStructure(alpha));[127X[104X
     [4X[28Xtrue[128X[104X
-    [4X[28X#@fi[128X[104X
   [4X[32X[104X
   
   
   [1X12.15 [33X[0;0YCategory of relations[133X[101X
   
   [4X[32X  Example  [32X[104X
+    [4X[25Xgap>[125X [27XLoadPackage( "RingsForHomalg", false );;[127X[104X
+    [4X[25Xgap>[125X [27XLoadPackage( "LinearAlgebraForCAP", false );;[127X[104X
+    [4X[25Xgap>[125X [27XLoadPackage( "FreydCategoriesForCAP", false );;[127X[104X
+    [4X[25Xgap>[125X [27XLoadPackage( "GeneralizedMorphismsForCAP", false );;[127X[104X
     [4X[25Xgap>[125X [27XF := HomalgRingOfIntegers( 3 );;[127X[104X
     [4X[25Xgap>[125X [27Xvec := CategoryOfRows( F );;[127X[104X
     [4X[25Xgap>[125X [27Xrel := RelCategory( vec );;[127X[104X
@@ -895,7 +899,6 @@
     [4X[25Xgap>[125X [27XR := HomalgFieldOfRationalsInSingular() * "t";;[127X[104X
     [4X[25Xgap>[125X [27Xt := IndeterminatesOfPolynomialRing( R )[1];;[127X[104X
     [4X[25Xgap>[125X [27Xcocycle := function( a, b, c ) local e; e := CoastrictionToImage( UniversalMorphismIntoDirectSum( [ ReversedArrow( c ), Arrow( c ) ] ) ); return t^RankOfObject( KernelObject( e ) ); end;;[127X[104X
-    [4X[28X#@if IsPackageMarkedForLoading( "FinSetsForCAP", ">= 2023.07-03" )[128X[104X
     [4X[25Xgap>[125X [27XT := TwistedLinearClosure( R, rel, cocycle );;[127X[104X
     [4X[25Xgap>[125X [27Xgamma := beta/T;;[127X[104X
     [4X[25Xgap>[125X [27Xdelta := ZeroMorphism( 1/vec, 1/vec )/rel/T;;[127X[104X
@@ -908,6 +911,5 @@
     [4X[28Xtrue[128X[104X
     [4X[25Xgap>[125X [27XIsZeroForMorphisms( ( gamma * delta ) * gamma - gamma * ( delta * gamma ) );[127X[104X
     [4X[28Xtrue[128X[104X
-    [4X[28X#@fi[128X[104X
   [4X[32X[104X
   
