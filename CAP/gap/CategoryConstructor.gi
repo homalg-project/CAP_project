@@ -13,7 +13,7 @@ InstallMethod( CategoryConstructor,
     [ "overhead", true ],
   ],
   function( CAP_NAMED_ARGUMENTS, options )
-    local known_options_with_filters, name, object_datum_type, morphism_datum_type, is_computable, filter, CC, underlying_category, default_func_strings, info, unknown_filters, create_func_name, create_func, func_string, weight, func_string_and_weight, underlying_arguments, add, func, option_name, prop;
+    local known_options_with_filters, name, object_datum_type, morphism_datum_type, is_computable, filter, CC, underlying_category, default_func_strings, info, unknown_filters, is_morphism_list, create_func_name, create_func, func_string, weight, func_string_and_weight, underlying_arguments, add, func, option_name, prop;
     
     ## check given options
     known_options_with_filters := rec(
@@ -45,6 +45,8 @@ InstallMethod( CategoryConstructor,
         create_func_object := IsObject,
         create_func_morphism := IsObject,
         create_func_list_of_objects := IsObject,
+        create_func_list_of_morphisms := IsObject,
+        create_func_list_of_lists_of_morphisms := IsObject,
     );
     
     for option_name in RecNames( options ) do
@@ -245,6 +247,26 @@ InstallMethod( CategoryConstructor,
                 
             end
         """,
+        list_of_morphisms := """
+            function( input_arguments... )
+              local underlying_result;
+
+              underlying_result := operation_name( underlying_arguments... );
+
+              return List( underlying_result, mor -> top_morphism_getter( cat, top_source, mor, top_range ) );
+
+            end
+        """,
+        list_of_lists_of_morphisms := """
+            function( input_arguments... )
+              local underlying_result;
+
+              underlying_result := operation_name( underlying_arguments... );
+
+              return List( underlying_result, row -> List( row, mor -> top_morphism_getter( cat, top_source, mor, top_range ) ) );
+
+            end
+        """,
         list_of_objects := """
             function( input_arguments... )
               local underlying_result;
@@ -282,6 +304,13 @@ InstallMethod( CategoryConstructor,
         
         create_func_name := Concatenation( "create_func_", info.return_type );
         
+        is_morphism_list := info.return_type in [ "list_of_morphisms", "list_of_lists_of_morphisms" ];
+
+        # Older constructors do not supply a handler for morphism lists.
+        if is_morphism_list and not IsBound( options.(create_func_name) ) then
+            continue;
+        fi;
+
         # check if we have a suitable create_func_*
         if not IsBound( options.(create_func_name) ) then
             
@@ -301,7 +330,7 @@ InstallMethod( CategoryConstructor,
             fi;
             
             func_string := default_func_strings.(info.return_type);
-            
+
             # the default strings simply apply the operation in the underlying category
             weight := OperationWeight( options.underlying_category, info.function_name );
             
@@ -407,27 +436,7 @@ InstallMethod( CategoryConstructor,
             
         fi;
         
-        if PositionSublist( info.return_type, "object" ) <> fail then
-            
-            if PositionSublist( func_string, "top_object_getter" ) <> fail then
-            
-                if IsBound( options.top_object_getter_string ) then
-                    
-                    func_string := ReplacedStringViaRecord( func_string, rec(
-                        top_object_getter := options.top_object_getter_string,
-                    ) );
-                    
-                else
-                    
-                    Error( "option `top_object_getter_string` must be set in a call to `CategoryConstructor`" );
-                    
-                fi;
-                
-            fi;
-            
-        fi;
-        
-        if StartsWith( info.return_type, "morphism" ) then
+        if StartsWith( info.return_type, "morphism" ) or is_morphism_list then
             
             if IsBound( info.output_source_getter_string ) and IsBound( info.can_always_compute_output_source_getter ) and info.can_always_compute_output_source_getter then
                 
@@ -435,6 +444,12 @@ InstallMethod( CategoryConstructor,
                     top_source := info.output_source_getter_string,
                 ) );
                 
+            elif is_morphism_list then
+
+                func_string := ReplacedStringViaRecord( func_string, rec(
+                    top_source := "top_object_getter( cat, Source( mor ) )",
+                ) );
+
             elif IsBound( options.generic_output_source_getter_string ) then
                 
                 func_string := ReplacedStringViaRecord( func_string, rec(
@@ -460,6 +475,12 @@ InstallMethod( CategoryConstructor,
                     top_range := info.output_range_getter_string,
                 ) );
                 
+            elif is_morphism_list then
+
+                func_string := ReplacedStringViaRecord( func_string, rec(
+                    top_range := "top_object_getter( cat, Range( mor ) )",
+                ) );
+
             elif IsBound( options.generic_output_range_getter_string ) then
                 
                 func_string := ReplacedStringViaRecord( func_string, rec(
@@ -487,6 +508,30 @@ InstallMethod( CategoryConstructor,
                 
             fi;
             
+        fi;
+
+        if PositionSublist( info.return_type, "object" ) <> fail or is_morphism_list then
+
+            if PositionSublist( func_string, "top_object_getter" ) <> fail then
+
+                if IsBound( options.top_object_getter_string ) then
+
+                    func_string := ReplacedStringViaRecord( func_string, rec(
+                        top_object_getter := options.top_object_getter_string,
+                    ) );
+
+                else
+
+                    Error( "option `top_object_getter_string` must be set in a call to `CategoryConstructor`" );
+
+                fi;
+
+            fi;
+
+        fi;
+
+        if StartsWith( info.return_type, "morphism" ) or is_morphism_list then
+
             if PositionSublist( func_string, "top_morphism_getter" ) <> fail then
             
                 if IsBound( options.top_morphism_getter_string ) then
