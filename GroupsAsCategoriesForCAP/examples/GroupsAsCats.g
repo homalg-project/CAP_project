@@ -42,3 +42,12 @@ InterpretMorphismFromDistinguishedObjectToHomomorphismStructureAsMorphism(
 gamma * alpha * Inverse( gamma );
 #! true
 #! @EndExample
+
+#! Reinterpretation preserves the order of the generating morphisms.
+#! @Example
+W := WrapperCategory( CG, rec( ) : FinalizeCategory := false );;
+Finalize( W : disable_derivations := true );;
+gens := SetOfGeneratingMorphismsOfCategory( W );;
+Length( gens ) = 2 and List( gens, UnderlyingCell ) = SetOfGeneratingMorphismsOfCategory( CG );
+#! true
+#! @EndExample

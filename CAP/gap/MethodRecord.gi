@@ -3827,6 +3827,8 @@ BasisOfSolutionsOfHomogeneousDoubleLinearSystemInLinearCategory := rec(
 ),
 
 MorphismsOfExternalHom := rec(
+  output_source_getter_string := "arg2",
+  output_range_getter_string := "arg3",
   filter_list := [ "category", "object", "object" ],
   return_type := "list_of_morphisms",
   dual_operation := "MorphismsOfExternalHom",
@@ -3834,6 +3836,8 @@ MorphismsOfExternalHom := rec(
 ),
 
 BasisOfExternalHom := rec(
+  output_source_getter_string := "arg2",
+  output_range_getter_string := "arg3",
   filter_list := [ "category", "object", "object" ],
   return_type := "list_of_morphisms",
   dual_operation := "BasisOfExternalHom",

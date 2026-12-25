@@ -97,6 +97,8 @@ InstallMethod( ReinterpretationOfCategory,
         create_func_object := "default",
         create_func_morphism := "default",
         create_func_list_of_objects := "default",
+        create_func_list_of_morphisms := "default",
+        create_func_list_of_lists_of_morphisms := "default",
         name := options.name,
         category_filter := options.category_filter,
         category_object_filter := options.category_object_filter,
@@ -212,21 +214,6 @@ InstallMethod( ReinterpretationOfCategory,
         
     end );
     
-    if "SetOfGeneratingMorphismsOfCategory" in list_of_operations_to_install then
-        
-        AddSetOfGeneratingMorphismsOfCategory( D,
-          function( D )
-            
-            return List( SetOfGeneratingMorphismsOfCategory( ModelingCategory( D ) ), mor ->
-                         ReinterpretationOfMorphism( D,
-                                 ReinterpretationOfObject( D, Source( mor ) ),
-                                 mor,
-                                 ReinterpretationOfObject( D, Target( mor ) ) ) );
-            
-        end, OperationWeight( C, "SetOfGeneratingMorphismsOfCategory" ) );
-        
-    fi;
-    
     ## the i-th generating morphism of D is the reinterpretation of the i-th generating morphism of the modeling category
     if "DecompositionOfMorphismInFinitelyGeneratedCategory" in list_of_operations_to_install then
         
@@ -269,30 +256,6 @@ InstallMethod( ReinterpretationOfCategory,
             return SetOfDefiningLinearRelationsOfLinearCategory( ModelingCategory( D ) );
             
         end, OperationWeight( C, "SetOfDefiningLinearRelationsOfLinearCategory" ) );
-        
-    fi;
-    
-    if "MorphismsOfExternalHom" in list_of_operations_to_install then
-        
-        AddMorphismsOfExternalHom( D,
-          function( D, a, b )
-            
-            return List( MorphismsOfExternalHom( ModelingCategory( D ), ModelingObject( D, a ), ModelingObject( D, b ) ),
-                         mor -> ReinterpretationOfMorphism( D, a, mor, b ) );
-            
-        end, OperationWeight( C, "MorphismsOfExternalHom" ) );
-        
-    fi;
-    
-    if "BasisOfExternalHom" in list_of_operations_to_install then
-        
-        AddBasisOfExternalHom( D,
-          function( D, a, b )
-            
-            return List( BasisOfExternalHom( ModelingCategory( D ), ModelingObject( D, a ), ModelingObject( D, b ) ),
-                         mor -> ReinterpretationOfMorphism( D, a, mor, b ) );
-            
-        end, OperationWeight( C, "BasisOfExternalHom" ) );
         
     fi;
     

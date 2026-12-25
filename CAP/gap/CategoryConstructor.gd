@@ -50,9 +50,16 @@ DeclareInfoClass( "InfoCategoryConstructor" );
 #!  * `create_func_object`: see below
 #!  * `create_func_morphism`: see below
 #!  * `create_func_list_of_objects`: see below
+#!  * `create_func_list_of_morphisms`: see below
+#!  * `create_func_list_of_lists_of_morphisms`: see below
 #!
 #!  The values of the keys `create_func_*` should be either the string `"default`" or functions which accept the category and the name of a &CAP; operation
-#!  of the corresponding `return_type`. Values for return types occuring for operations in `list_of_operations_to_install` are mandatory.
+#!  of the corresponding `return_type`. The two morphism list handlers are optional. Operations with either return type
+#!  are skipped unless the corresponding handler is supplied. Other supported return types require a handler.
+#!  Use the default list handlers only when transporting every entry preserves the operation,
+#!  for example when reinterpreting a category. An ambient Hom basis can become dependent in a quotient.
+#!  For morphism lists the default handlers reuse any always computable output getters common to all entries.
+#!  Otherwise they reconstruct each missing endpoint from the individual morphism.
 #!  The functions must return either strings or pairs of a string and an integer:
 #!  The strings (after some replacements described below) will be evaluated and added as installations of the corresponding operations to the category with weights given by the integer (if provided).
 #!  The value `"default"` chooses a suitable default string (see the implementation for details) and gets the weights from `underlying_category`.
