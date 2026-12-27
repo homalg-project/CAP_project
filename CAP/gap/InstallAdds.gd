@@ -6,7 +6,7 @@
 
 #! @Chapter Add Functions
 
-#! @Section InstallAdd Function
+## @Section InstallAdd Function
 
 DeclareInfoClass( "CapOperationInstallationInfo" );
 

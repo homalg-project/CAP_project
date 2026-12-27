@@ -2794,7 +2794,7 @@ DeclareOperation( "MonomorphismIntoInjectiveEnvelopeObjectWithGivenInjectiveEnve
 
 ####################################
 ##
-#! @Section Convenience Methods
+## @Section Convenience Methods
 ##
 ####################################
 

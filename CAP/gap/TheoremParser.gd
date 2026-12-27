@@ -3,7 +3,7 @@
 #
 # Declarations
 #
-#! @Chapter Theorem parsers
+## @Chapter Theorem parsers
 
 DeclareGlobalFunction( "STRING_REPRESENTS_INTEGER" );
 

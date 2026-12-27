@@ -3,7 +3,7 @@
 #
 # Declarations
 #
-#! @Chapter Pretty print methods
+## @Chapter Pretty print methods
 
 DeclareGlobalFunction( "InfoStringOfInstalledOperationsOfCategory" );
 

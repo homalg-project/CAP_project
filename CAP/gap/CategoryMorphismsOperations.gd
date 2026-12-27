@@ -882,7 +882,7 @@ DeclareOperation( "IsEqualForCacheForMorphisms",
 
 ###################################
 ##
-#! @Section Transport Operations
+## @Section Transport Operations
 ##
 ###################################
 

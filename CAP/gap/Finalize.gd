@@ -3,7 +3,7 @@
 #
 # Declarations
 #
-#! @Chapter Finalize
+## @Chapter Finalize
 
 DeclareAttribute( "IsFinalized",
                   IsCapCategory,
