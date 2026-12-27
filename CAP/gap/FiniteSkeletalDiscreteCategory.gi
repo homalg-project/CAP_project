@@ -16,9 +16,10 @@ InstallTrueMethod( IsDiscreteCategory, IsTerminalCategory );
 InstallGlobalFunction( FiniteSkeletalDiscreteCategory,
                        
   FunctionWithNamedArguments(
-  [
+  [ 
+    [ "range_cat", fail ],
     [ "FinalizeCategory", true ],
-  ],
+    ],
   function( CAP_NAMED_ARGUMENTS, list_of_gap_objects )
     local name, D;
     
@@ -187,6 +188,12 @@ InstallGlobalFunction( FiniteSkeletalDiscreteCategory,
         return CapJitTypedExpression( [ ], {} -> CAP_INTERNAL_GET_DATA_TYPE_FROM_STRING( "list_for_defining_relations", D ) );
         
     end, 1 );
+    
+    if IsCapCategory( CAP_NAMED_ARGUMENTS.range_cat ) then
+        
+        SET_RANGE_CATEGORY_Of_HOMOMORPHISM_STRUCTURE( D, CAP_NAMED_ARGUMENTS.range_cat );
+        
+    fi;
     
     ##
     AddMorphismsOfExternalHom( D,
