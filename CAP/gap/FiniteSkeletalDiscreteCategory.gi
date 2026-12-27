@@ -22,6 +22,16 @@ InstallGlobalFunction( FiniteSkeletalDiscreteCategory,
   function( CAP_NAMED_ARGUMENTS, list_of_gap_objects )
     local name, D;
     
+    if IsInt( list_of_gap_objects ) then
+        
+        list_of_gap_objects := [ 0 .. list_of_gap_objects - 1 ];
+        
+    elif not IsList( list_of_gap_objects ) then
+        
+        Error( "the argument `list_of_gap_objects` must either be a list of GAP objects or an integer\n" );
+        
+    fi;
+    
     name := Concatenation( "FiniteSkeletalDiscreteCategory( ", String( list_of_gap_objects ), " )" );
     
     D := CreateCapCategoryWithDataTypes( name,
