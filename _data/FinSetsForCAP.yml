@@ -1,7 +1,7 @@
 name: FinSetsForCAP
-version: "2026.12-05"
+version: "2026.12-06"
 license: "GPL-2.0-or-later"
-date: 2026-12-22
+date: 2026-12-27
 description: |
     The (skeletal) elementary topos of finite sets
 
@@ -21,7 +21,7 @@ GAP: ">= 4.13.0"
 
 needed-pkgs:
     - name: "CAP"
-      version: ">= 2026.12-03"
+      version: ">= 2026.12-26"
       url: "https://homalg-project.github.io/pkg/CAP"
     - name: "MonoidalCategories"
       version: ">= 2026.06-01"
@@ -39,11 +39,11 @@ packageinfo: https://homalg-project.github.io/CAP_project/FinSetsForCAP/PackageI
 
 downloads:
     - name: .tar.gz
-      url: https://github.com/homalg-project/CAP_project/releases/download/FinSetsForCAP-2026.12-05/FinSetsForCAP-2026.12-05.tar.gz
+      url: https://github.com/homalg-project/CAP_project/releases/download/FinSetsForCAP-2026.12-06/FinSetsForCAP-2026.12-06.tar.gz
     - name: .zip
-      url: https://github.com/homalg-project/CAP_project/releases/download/FinSetsForCAP-2026.12-05/FinSetsForCAP-2026.12-05.zip
+      url: https://github.com/homalg-project/CAP_project/releases/download/FinSetsForCAP-2026.12-06/FinSetsForCAP-2026.12-06.zip
 
-pdf: https://github.com/homalg-project/CAP_project/releases/download/FinSetsForCAP-2026.12-05/FinSetsForCAP-2026.12-05-manual.pdf
+pdf: https://github.com/homalg-project/CAP_project/releases/download/FinSetsForCAP-2026.12-06/FinSetsForCAP-2026.12-06-manual.pdf
 
 abstract: |
 
@@ -52,10 +52,10 @@ doc-html: doc/chap0.html
 doc-pdf: doc/manual.pdf
 citeas: |
     <p class='BibEntry'>
-    [<span class='BibKey'>BMZ22</span>]   <b class='BibAuthor'>Barakat, M., Mickisch, J. and Zickgraf, F.</b>,
+    [<span class='BibKey'>BMZ27</span>]   <b class='BibAuthor'>Barakat, M., Mickisch, J. and Zickgraf, F.</b>,
      <i class='BibTitle'>FinSetsForCAP, The (skeletal) elementary topos of finite sets,
-             Version 2026.12-05</i>
-     (<span class='BibYear'>2-22</span>)<br />
+             Version 2026.12-06</i>
+     (<span class='BibYear'>2-27</span>)<br />
     (<span class='BibNote'>GAP package</span>),
     <span class='BibHowpublished'><a href="https://homalg-project.github.io/pkg/FinSetsForCAP">https://homalg-project.github.io/pkg/FinSetsForCAP</a></span>.
     </p>
@@ -65,15 +65,15 @@ bibtex: |
     @misc{ FinSetsForCAP,
       author =           {Barakat, M. and Mickisch, J. and Zickgraf, F.},
       title =            {{FinSetsForCAP},  {The  (skeletal) elementary topos of
-                          finite sets}, {V}ersion 2026.12\texttt{\symbol{45}}05},
+                          finite sets}, {V}ersion 2026.12\texttt{\symbol{45}}06},
       month =            {6\texttt{\symbol{45}}},
-      year =             {2\texttt{\symbol{45}}22},
+      year =             {2\texttt{\symbol{45}}27},
       note =             {GAP package},
       howpublished =     {\href
                           {https://homalg-project.github.io/pkg/FinSetsForCAP}
                           {\texttt{https://homalg\texttt{\symbol{45}}project.github.io/}\discretionary
                           {}{}{}\texttt{pkg/}\discretionary
                           {}{}{}\texttt{FinSetsForCAP}}},
-      printedkey =       {BMZ22}
+      printedkey =       {BMZ27}
     }
 
