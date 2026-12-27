@@ -53,7 +53,7 @@ DeclareAttribute( "Target",
 
 ###################################
 ##
-#! @Section Technical stuff
+## @Section Technical stuff
 ##
 ###################################
 

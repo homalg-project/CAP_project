@@ -32,7 +32,7 @@ DeclareAttribute( "CapCategory",
 
 ###################################
 ##
-#! @Section Technical stuff
+## @Section Technical stuff
 ##
 ###################################
 
