@@ -3,11 +3,11 @@
 #
 # Declarations
 #
-#! @Chapter Groups as categories
+## @Chapter Groups as categories
 
 ####################################
 ##
-#! @Section GAP Categories
+## @Section GAP Categories
 ##
 ####################################
 
@@ -25,7 +25,7 @@ DeclareGlobalFunction( "INSTALL_FUNCTIONS_FOR_GROUP_AS_CATEGORY" );
 
 ####################################
 ##
-#! @Section Constructors
+## @Section Constructors
 ##
 ####################################
 
@@ -59,7 +59,7 @@ end );
 
 ####################################
 ##
-#! @Section Attributes
+## @Section Attributes
 ##
 ####################################
 
@@ -85,7 +85,7 @@ DeclareAttribute( "PositionWithinElements",
 
 ####################################
 ##
-#! @Section Operations
+## @Section Operations
 ##
 ####################################
 
@@ -100,6 +100,16 @@ CapJitAddTypeSignature( "MultiplyGroupElements", [ IsMultiplicativeElementWithIn
     return input_types[1];
     
 end );
+
+# @Description
+#  The input is a group <A>G<A> and a group element <A>g</A> in <A>G</A>.
+#  The output is a list of positions in the list of generators and their inverses of the decomposition of <A>g</A>.
+# @Arguments G, g
+# @Returns a list integers
+DeclareOperation( "DecomposeMorphismInGroupAsCategory",
+        [ IsGroup, IsMultiplicativeElementWithInverse ] );
+
+CapJitAddTypeSignature( "DecomposeMorphismInGroupAsCategory", [ IsGroup, IsMultiplicativeElementWithInverse ], input_types -> CapJitDataTypeOfListOf( IsInt ) );
 
 ##
 DeclareOperation( "*",

@@ -164,6 +164,39 @@ InstallMethod( PositionWithinElements,
     
 end );
 
+##
+InstallMethod( DecomposeMorphismInGroupAsCategory,
+        [ IsGroup, IsMultiplicativeElementWithInverse ],
+        
+  function( G, g )
+    local expr, list, l, r, func;
+    
+    expr := Factorization( G, g );
+    
+    list := ExtRepOfObj( expr );
+    
+    l := Length( list );
+    
+    Assert( 0, IsEvenInt( l ) );
+    
+    l := l / 2;
+    
+    list := List( [ 1 .. l ], i -> list{[ 2 * i - 1 .. 2 * i ]} );
+    
+    r := Length( GeneratorsOfMagmaWithInverses( G ) );
+    
+    func :=
+      function ( pair )
+        if not IsPosInt( pair[2] ) then
+            pair := [ pair[1] + r, -pair[2] ];
+        fi;
+        return ListWithIdenticalEntries( pair[2], -1 + pair[1] );
+    end;
+    
+    return Concatenation( List( list, func ) );
+    
+end );
+
 ####################################
 ##
 ## Basic operations
@@ -367,16 +400,29 @@ InstallGlobalFunction( INSTALL_FUNCTIONS_FOR_GROUP_AS_CATEGORY,
     
     if HasGeneratorsOfMagmaWithInverses( group ) then
         
-        SetIsFinitelyPresentedCategory( group_as_category, true );
+        SetIsFinitelyGeneratedCategory( group_as_category, true );
         
         ##
         AddSetOfGeneratingMorphismsOfCategory( group_as_category,
           function( group_as_category )
+            local gens;
             
-            return List( GeneratorsOfMagmaWithInverses( UnderlyingGroup( group_as_category ) ), el -> GroupAsCategoryMorphism( group_as_category, el ) );
+            gens := GeneratorsOfMagmaWithInverses( UnderlyingGroup( group_as_category ) );
+            
+            gens := Concatenation( gens, List( gens, Inverse ) );
+            
+            return List( gens, el -> GroupAsCategoryMorphism( group_as_category, el ) );
             
         end );
         
+        ##
+        AddDecompositionOfMorphismInFinitelyGeneratedCategory( group_as_category,
+          function( group_as_category, mor )
+            
+            return DecomposeMorphismInGroupAsCategory( UnderlyingGroup( group_as_category ), UnderlyingGroupElement( mor ) );
+            
+        end );
+
     fi;
     
 end );
