@@ -6,10 +6,10 @@
                       [1X Groups as categories on one object [101X
   
   
-                                   2026.12-04
+                                   2026.12-05
   
   
-                                22 December 2026
+                                28 December 2026
   
   
                                 Sebastian Posur
@@ -42,8 +42,7 @@
   
   [1XContents (GroupsAsCategoriesForCAP)[101X
   
-  1 [33X[0;0YGroups as categories[133X
-  2 [33X[0;0YExamples and Tests[133X
+  1 [33X[0;0YExamples and Tests[133X
   
   
   [32X
