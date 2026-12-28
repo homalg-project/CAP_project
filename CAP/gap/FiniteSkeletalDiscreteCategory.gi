@@ -49,6 +49,10 @@ InstallGlobalFunction( FiniteSkeletalDiscreteCategory,
     
     SetUnderlyingListOfGapObjects( D, list_of_gap_objects );
     
+    SetIsCategoryWithDecidableLifts( D, true );
+    
+    SetIsCategoryWithDecidableColifts( D, true );
+    
     SetIsFiniteCategory( D, true );
     
     SetIsFinitelyPresentedCategory( D, true );
@@ -146,6 +150,70 @@ InstallGlobalFunction( FiniteSkeletalDiscreteCategory,
       function( D, morphism_1, morphism_2 )
         
         return morphism_1;
+        
+    end );
+    
+    ##
+    AddIsMonomorphism( D,
+      function( D, mor )
+        
+        return true;
+        
+    end );
+    
+    ##
+    AddIsEpimorphism( D,
+      function( D, mor )
+        
+        return true;
+        
+    end );
+    
+    ##
+    AddIsIsomorphism( D,
+      function( D, mor )
+        
+        return true;
+        
+    end );
+    
+    ##
+    AddInverseForMorphisms( D,
+      function( D, alpha )
+        
+        return IdentityMorphism( D, Source( alpha ) );
+        
+    end );
+    
+    ##
+    AddIsLiftable( D,
+      function( D, mor1, mor2 )
+        
+        return true;
+        
+    end );
+    
+    ##
+    AddLift( D,
+      function( D, alpha, beta )
+        
+        return IdentityMorphism( D, Source( alpha ) );
+        
+    end );
+    
+    ##
+    AddIsColiftable( D,
+      function( D, mor1, mor2 )
+        
+        return true;
+        
+    end );
+    
+    ##
+    AddColift( D,
+      function( D, alpha, beta )
+        
+        return IdentityMorphism( D, Range( alpha ) );
         
     end );
     

@@ -56,6 +56,10 @@ InstallMethod( GROUP_AS_CATEGORY,
     
     SetUnderlyingGroup( group_as_category, group );
     
+    SetIsCategoryWithDecidableLifts( group_as_category, true );
+    
+    SetIsCategoryWithDecidableColifts( group_as_category, true );
+    
     SetIsObjectFiniteCategory( group_as_category, true );
     
     is_finite := HasIsFinite( group ) and IsFinite( group );
@@ -304,7 +308,7 @@ InstallGlobalFunction( INSTALL_FUNCTIONS_FOR_GROUP_AS_CATEGORY,
     end );
     
     ##
-    AddIsIsomorphism( group_as_category,
+    AddIsMonomorphism( group_as_category,
       function( group_as_category, mor )
         
         return true;
@@ -320,7 +324,7 @@ InstallGlobalFunction( INSTALL_FUNCTIONS_FOR_GROUP_AS_CATEGORY,
     end );
     
     ##
-    AddIsMonomorphism( group_as_category,
+    AddIsIsomorphism( group_as_category,
       function( group_as_category, mor )
         
         return true;
