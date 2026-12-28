@@ -3,11 +3,11 @@
 #
 # Declarations
 #
-#! @Chapter Groups as categories
+## @Chapter Groups as categories
 
 ####################################
 ##
-#! @Section GAP Categories
+## @Section GAP Categories
 ##
 ####################################
 
@@ -25,7 +25,7 @@ DeclareGlobalFunction( "INSTALL_FUNCTIONS_FOR_GROUP_AS_CATEGORY" );
 
 ####################################
 ##
-#! @Section Constructors
+## @Section Constructors
 ##
 ####################################
 
@@ -59,7 +59,7 @@ end );
 
 ####################################
 ##
-#! @Section Attributes
+## @Section Attributes
 ##
 ####################################
 
@@ -85,7 +85,7 @@ DeclareAttribute( "PositionWithinElements",
 
 ####################################
 ##
-#! @Section Operations
+## @Section Operations
 ##
 ####################################
 

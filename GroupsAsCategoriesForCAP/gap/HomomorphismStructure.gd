@@ -3,13 +3,7 @@
 #
 # Declarations
 #
-#! @Chapter Groups as categories
-
-####################################
-##
-#! @Section GAP Categories
-##
-####################################
+## @Chapter Groups as categories
 
 DeclareGlobalFunction( "SET_HOMOMORPHISM_STRUCTURE_ATTRIBUTES_FOR_GROUP_AS_CATEGORY" );
 
