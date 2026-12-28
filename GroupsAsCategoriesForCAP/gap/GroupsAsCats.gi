@@ -56,6 +56,10 @@ InstallMethod( GROUP_AS_CATEGORY,
     
     SetUnderlyingGroup( group_as_category, group );
     
+    SetIsCategoryWithDecidableLifts( group_as_category, true );
+    
+    SetIsCategoryWithDecidableColifts( group_as_category, true );
+    
     SetIsObjectFiniteCategory( group_as_category, true );
     
     is_finite := HasIsFinite( group ) and IsFinite( group );

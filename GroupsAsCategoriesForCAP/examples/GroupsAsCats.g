@@ -8,6 +8,16 @@ StructureDescription( G );
 #! "S3"
 CG := GroupAsCategory( G );
 #! GroupAsCategory( S3 )
+Display( CG );
+#! A CAP category with name GroupAsCategory( S3 ):
+#! 
+#! 29 primitive operations were used to derive 66 operations for this category \
+#! which algorithmically
+#! * IsCategoryWithDecidableColifts
+#! * IsCategoryWithDecidableLifts
+#! * IsFiniteCategory
+#! * IsFinitelyGeneratedCategory
+#! * IsEquippedWithHomomorphismStructure
 u := GroupAsCategoryUniqueObject( CG );;
 SetOfObjects( CG ) = [ u ];
 #! true
