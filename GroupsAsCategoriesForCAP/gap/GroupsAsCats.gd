@@ -101,6 +101,16 @@ CapJitAddTypeSignature( "MultiplyGroupElements", [ IsMultiplicativeElementWithIn
     
 end );
 
+# @Description
+#  The input is a group <A>G<A> and a group element <A>g</A> in <A>G</A>.
+#  The output is a list of positions in the list of generators and their inverses of the decomposition of <A>g</A>.
+# @Arguments G, g
+# @Returns a list integers
+DeclareOperation( "DecomposeMorphismInGroupAsCategory",
+        [ IsGroup, IsMultiplicativeElementWithInverse ] );
+
+CapJitAddTypeSignature( "DecomposeMorphismInGroupAsCategory", [ IsGroup, IsMultiplicativeElementWithInverse ], input_types -> CapJitDataTypeOfListOf( IsInt ) );
+
 ##
 DeclareOperation( "*",
                   [ IsMorphismInGroupAsCategory, IsMorphismInGroupAsCategory ] );

@@ -9,7 +9,7 @@ u := GroupAsCategoryUniqueObject( CG );;
 SetOfObjects( CG ) = [ u ];
 #! true
 SetOfGeneratingMorphisms( CG );
-#! [ <(1,2,3)>, <(1,2)> ]
+#! [ <(1,2,3)>, <(1,2)>, <(1,3,2)>, <(1,2)> ]
 Length( SetOfMorphismsOfFiniteCategory( CG ) ) = Size( G );
 #! true
 x := (2,3) / CG;;
@@ -18,15 +18,22 @@ x * x = id;
 #! true
 IsIdenticalObj( x * x, id );
 #! false
-alpha := GroupAsCategoryMorphism( CG, (1,2,3) );;
+alpha := GroupAsCategoryMorphism( CG, (1,2,3) );
+#! <(1,2,3)>
 alpha * Inverse( alpha ) = IdentityMorphism( u );
 #! true
-beta := GroupAsCategoryMorphism( CG, (1,2,3,5) );;
+DecompositionOfMorphismInFinitelyGeneratedCategory( Inverse( alpha ) );
+#! [ 2 ]
+beta := GroupAsCategoryMorphism( CG, (1,2,3,5) );
+#! <(1,2,3,5)>
 IsWellDefined( beta );
 #! false
-gamma := GroupAsCategoryMorphism( CG, (1,3) );;
+gamma := GroupAsCategoryMorphism( CG, (1,3) );
+#! <(1,3)>
 IsWellDefined( gamma );
 #! true
+DecompositionOfMorphismInFinitelyGeneratedCategory( gamma );
+#! [ 1, 0 ]
 Lift( alpha, gamma ) * gamma = alpha;
 #! true
 alpha * Colift( alpha, gamma ) = gamma;
@@ -38,7 +45,6 @@ InterpretMorphismFromDistinguishedObjectToHomomorphismStructureAsMorphism(
         PreCompose(
                 InterpretMorphismAsMorphismFromDistinguishedObjectToHomomorphismStructure( alpha ),
                 HomomorphismStructureOnMorphisms( gamma, Inverse( gamma ) ) ) )
-=
-gamma * alpha * Inverse( gamma );
+= gamma * alpha * Inverse( gamma );
 #! true
 #! @EndExample
