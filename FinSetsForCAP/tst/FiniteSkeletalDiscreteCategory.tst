@@ -8,7 +8,7 @@ FiniteSkeletalDiscreteCategory( [ 0 .. 4 ] )
 gap> Display( D );
 A CAP category with name FiniteSkeletalDiscreteCategory( [ 0 .. 4 ] ):
 
-16 primitive operations were used to derive 67 operations for this category wh\
+24 primitive operations were used to derive 69 operations for this category wh\
 ich algorithmically
 * IsCategoryWithDecidableColifts
 * IsCategoryWithDecidableLifts
@@ -40,6 +40,28 @@ gap> Display( id_zero );
 | A morphism in FiniteSkeletalDiscreteCategory( [ 0 .. 4 ] )
 v
 0
+gap> mor := MorphismConstructor( zero, fail, zero );
+<A morphism in FiniteSkeletalDiscreteCategory( [ 0 .. 4 ] )>
+gap> IsMonomorphism( mor );
+true
+gap> IsEpimorphism( mor );
+true
+gap> IsIsomorphism( mor );
+true
+gap> IsLiftable( mor, mor );
+true
+gap> Lift( mor, mor ) = mor;
+true
+gap> IsColiftable( mor, mor );
+true
+gap> Colift( mor, mor ) = mor;
+true
+gap> InverseForMorphisms( mor );
+<An identity morphism in FiniteSkeletalDiscreteCategory( [ 0 .. 4 ] )>
+gap> IsOne( mor );
+true
+gap> mor = id_zero;
+true
 gap> IsEqualForMorphisms( PreCompose( id_zero, id_zero ), id_zero );
 true
 gap> objects := SetOfObjects( D );;
