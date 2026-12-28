@@ -1,5 +1,5 @@
 name: GroupsAsCategoriesForCAP
-version: "2026.12-05"
+version: "2026.12-06"
 license: "GPL-2.0-or-later"
 date: 2026-12-28
 description: |
@@ -33,11 +33,11 @@ packageinfo: https://homalg-project.github.io/CAP_project/GroupsAsCategoriesForC
 
 downloads:
     - name: .tar.gz
-      url: https://github.com/homalg-project/CAP_project/releases/download/GroupsAsCategoriesForCAP-2026.12-05/GroupsAsCategoriesForCAP-2026.12-05.tar.gz
+      url: https://github.com/homalg-project/CAP_project/releases/download/GroupsAsCategoriesForCAP-2026.12-06/GroupsAsCategoriesForCAP-2026.12-06.tar.gz
     - name: .zip
-      url: https://github.com/homalg-project/CAP_project/releases/download/GroupsAsCategoriesForCAP-2026.12-05/GroupsAsCategoriesForCAP-2026.12-05.zip
+      url: https://github.com/homalg-project/CAP_project/releases/download/GroupsAsCategoriesForCAP-2026.12-06/GroupsAsCategoriesForCAP-2026.12-06.zip
 
-pdf: https://github.com/homalg-project/CAP_project/releases/download/GroupsAsCategoriesForCAP-2026.12-05/GroupsAsCategoriesForCAP-2026.12-05-manual.pdf
+pdf: https://github.com/homalg-project/CAP_project/releases/download/GroupsAsCategoriesForCAP-2026.12-06/GroupsAsCategoriesForCAP-2026.12-06-manual.pdf
 
 abstract: |
 
@@ -48,7 +48,7 @@ citeas: |
     <p class='BibEntry'>
     [<span class='BibKey'>PZ28</span>]   <b class='BibAuthor'>Posur, S. and Zickgraf, F.</b>,
      <i class='BibTitle'>GroupsAsCategoriesForCAP, Groups as categories on one object,
-             Version 2026.12-05</i>
+             Version 2026.12-06</i>
      (<span class='BibYear'>2-28</span>)<br />
     (<span class='BibNote'>GAP package</span>),
     <span class='BibHowpublished'><a href="https://homalg-project.github.io/pkg/GroupsAsCategoriesForCAP">https://homalg-project.github.io/pkg/GroupsAsCategoriesForCAP</a></span>.
@@ -59,7 +59,7 @@ bibtex: |
     @misc{ GroupsAsCategoriesForCAP,
       author =           {Posur, S. and Zickgraf, F.},
       title =            {{GroupsAsCategoriesForCAP},  {Groups  as categories on
-                          one object}, {V}ersion 2026.12\texttt{\symbol{45}}05},
+                          one object}, {V}ersion 2026.12\texttt{\symbol{45}}06},
       month =            {6\texttt{\symbol{45}}},
       year =             {2\texttt{\symbol{45}}28},
       note =             {GAP package},

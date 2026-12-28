@@ -34,7 +34,20 @@
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">LoadPackage( "GroupsAsCategoriesForCAP", false );</span>
 true
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">G := SymmetricGroup( 3 );;</span>
-<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">CG := GroupAsCategory( G );;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">StructureDescription( G );</span>
+"S3"
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">CG := GroupAsCategory( G );</span>
+GroupAsCategory( S3 )
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( CG );</span>
+A CAP category with name GroupAsCategory( S3 ):
+
+29 primitive operations were used to derive 66 operations for this category \
+which algorithmically
+* IsCategoryWithDecidableColifts
+* IsCategoryWithDecidableLifts
+* IsFiniteCategory
+* IsFinitelyGeneratedCategory
+* IsEquippedWithHomomorphismStructure
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">u := GroupAsCategoryUniqueObject( CG );;</span>
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">SetOfObjects( CG ) = [ u ];</span>
 true
@@ -64,7 +77,11 @@ false
 true
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">DecompositionOfMorphismInFinitelyGeneratedCategory( gamma );</span>
 [ 1, 0 ]
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsLiftable( alpha, gamma );</span>
+true
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Lift( alpha, gamma ) * gamma = alpha;</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsColiftable( alpha, gamma );</span>
 true
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">alpha * Colift( alpha, gamma ) = gamma;</span>
 true

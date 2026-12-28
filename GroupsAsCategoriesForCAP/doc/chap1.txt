@@ -5,7 +5,20 @@
     [4X[25Xgap>[125X [27XLoadPackage( "GroupsAsCategoriesForCAP", false );[127X[104X
     [4X[28Xtrue[128X[104X
     [4X[25Xgap>[125X [27XG := SymmetricGroup( 3 );;[127X[104X
-    [4X[25Xgap>[125X [27XCG := GroupAsCategory( G );;[127X[104X
+    [4X[25Xgap>[125X [27XStructureDescription( G );[127X[104X
+    [4X[28X"S3"[128X[104X
+    [4X[25Xgap>[125X [27XCG := GroupAsCategory( G );[127X[104X
+    [4X[28XGroupAsCategory( S3 )[128X[104X
+    [4X[25Xgap>[125X [27XDisplay( CG );[127X[104X
+    [4X[28XA CAP category with name GroupAsCategory( S3 ):[128X[104X
+    [4X[28X[128X[104X
+    [4X[28X29 primitive operations were used to derive 66 operations for this category \[128X[104X
+    [4X[28Xwhich algorithmically[128X[104X
+    [4X[28X* IsCategoryWithDecidableColifts[128X[104X
+    [4X[28X* IsCategoryWithDecidableLifts[128X[104X
+    [4X[28X* IsFiniteCategory[128X[104X
+    [4X[28X* IsFinitelyGeneratedCategory[128X[104X
+    [4X[28X* IsEquippedWithHomomorphismStructure[128X[104X
     [4X[25Xgap>[125X [27Xu := GroupAsCategoryUniqueObject( CG );;[127X[104X
     [4X[25Xgap>[125X [27XSetOfObjects( CG ) = [ u ];[127X[104X
     [4X[28Xtrue[128X[104X
@@ -35,7 +48,11 @@
     [4X[28Xtrue[128X[104X
     [4X[25Xgap>[125X [27XDecompositionOfMorphismInFinitelyGeneratedCategory( gamma );[127X[104X
     [4X[28X[ 1, 0 ][128X[104X
+    [4X[25Xgap>[125X [27XIsLiftable( alpha, gamma );[127X[104X
+    [4X[28Xtrue[128X[104X
     [4X[25Xgap>[125X [27XLift( alpha, gamma ) * gamma = alpha;[127X[104X
+    [4X[28Xtrue[128X[104X
+    [4X[25Xgap>[125X [27XIsColiftable( alpha, gamma );[127X[104X
     [4X[28Xtrue[128X[104X
     [4X[25Xgap>[125X [27Xalpha * Colift( alpha, gamma ) = gamma;[127X[104X
     [4X[28Xtrue[128X[104X
