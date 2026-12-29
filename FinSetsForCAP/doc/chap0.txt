@@ -6,10 +6,10 @@
                 [1X The (skeletal) elementary topos of finite sets [101X
   
   
-                                   2026.12-07
+                                   2026.12-08
   
   
-                                28 December 2026
+                                29 December 2026
   
   
                                 Mohamed Barakat
