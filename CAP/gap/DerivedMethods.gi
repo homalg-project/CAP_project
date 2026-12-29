@@ -126,7 +126,7 @@ AddDerivationToCAP( RandomMorphismWithFixedSourceAndRangeByInteger,
         "RandomMorphismWithFixedSourceAndRangeByInteger using SetOfMorphismsOfFiniteCategory",
         [ [ SetOfMorphismsOfFiniteCategory, 1 ],
           [ IsHomSetInhabited, 1 ],
-          [ IsEqualForObjects, 4 ]],
+          [ IsEqualForObjects, 4 ] ],
         
   function( cat, S, R, n )
     
@@ -136,9 +136,9 @@ AddDerivationToCAP( RandomMorphismWithFixedSourceAndRangeByInteger,
         
     fi;
     
-    return Random( Filtered( SetOfMorphismsOfFiniteCategory( cat ),
-                      m -> IsEqualForObjects( cat, R, Range( m ) ) and
-                      IsEqualForObjects( cat, S, Range( m ) )) );
+    return Random( Filtered( SetOfMorphismsOfFiniteCategory( cat ), m ->
+                      IsEqualForObjects( cat, R, Range( m ) ) and
+                      IsEqualForObjects( cat, S, Source( m ) ) ) );
 
 end : CategoryFilter := IsFiniteCategory );
 
