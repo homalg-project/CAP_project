@@ -10,8 +10,8 @@ SetPackageInfo( rec(
 
 PackageName := "GroupsAsCategoriesForCAP",
 Subtitle := "Groups as categories on one object",
-Version := "2026.12-06",
-Date := "2026-12-28",
+Version := "2026.12-07",
+Date := "2026-12-29",
 License := "GPL-2.0-or-later",
 
 Persons := [
@@ -84,7 +84,7 @@ PackageDoc := rec(
 
 Dependencies := rec(
   GAP := ">= 4.13.0",
-  NeededOtherPackages := [ [ "CAP", ">= 2026.12-17" ],
+  NeededOtherPackages := [ [ "CAP", ">= 2026.12-28" ],
                            [ "FinSetsForCAP", ">= 2023.07-03" ],
                          ],
   SuggestedOtherPackages := [ ],
