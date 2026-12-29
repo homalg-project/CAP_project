@@ -130,6 +130,14 @@ InstallGlobalFunction( FiniteSkeletalDiscreteCategory,
     end );
     
     ##
+    AddIsHomSetInhabited( D,
+      function( D, source, target )
+          
+          return IsEqualForObjects( D, source, target );
+          
+    end );
+    
+    ##
     AddIsEqualForMorphisms( D,
       function( D, morphism_1, morphism_2 )
         

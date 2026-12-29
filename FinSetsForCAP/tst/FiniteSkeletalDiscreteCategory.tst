@@ -8,7 +8,7 @@ FiniteSkeletalDiscreteCategory( [ 0 .. 4 ] )
 gap> Display( D );
 A CAP category with name FiniteSkeletalDiscreteCategory( [ 0 .. 4 ] ):
 
-24 primitive operations were used to derive 69 operations for this category wh\
+25 primitive operations were used to derive 69 operations for this category wh\
 ich algorithmically
 * IsCategoryWithDecidableColifts
 * IsCategoryWithDecidableLifts
