@@ -10,8 +10,8 @@ SetPackageInfo( rec(
 
 PackageName := "CAP",
 Subtitle := "Categories, Algorithms, Programming",
-Version := "2026.12-27",
-Date := "2026-12-28",
+Version := "2026.12-28",
+Date := "2026-12-29",
 License := "GPL-2.0-or-later",
 
 Persons := [
