@@ -1,5 +1,5 @@
 name: CAP
-version: "2026.12-28"
+version: "2026.12-29"
 license: "GPL-2.0-or-later"
 date: 2026-12-29
 description: |
@@ -46,11 +46,11 @@ packageinfo: https://homalg-project.github.io/CAP_project/CAP/PackageInfo.g
 
 downloads:
     - name: .tar.gz
-      url: https://github.com/homalg-project/CAP_project/releases/download/CAP-2026.12-28/CAP-2026.12-28.tar.gz
+      url: https://github.com/homalg-project/CAP_project/releases/download/CAP-2026.12-29/CAP-2026.12-29.tar.gz
     - name: .zip
-      url: https://github.com/homalg-project/CAP_project/releases/download/CAP-2026.12-28/CAP-2026.12-28.zip
+      url: https://github.com/homalg-project/CAP_project/releases/download/CAP-2026.12-29/CAP-2026.12-29.zip
 
-pdf: https://github.com/homalg-project/CAP_project/releases/download/CAP-2026.12-28/CAP-2026.12-28-manual.pdf
+pdf: https://github.com/homalg-project/CAP_project/releases/download/CAP-2026.12-29/CAP-2026.12-29-manual.pdf
 
 abstract: |
     <span class="pkgname">CAP</span> (Categories, Algorithms, Programming) is a package for category theory.
@@ -64,7 +64,7 @@ citeas: |
     <p class='BibEntry'>
     [<span class='BibKey'>GPSZ29</span>]   <b class='BibAuthor'>Gutsche, S., Posur, S., Skartsæterhagen, Ø. and Zickgraf, F.</b>,
      <i class='BibTitle'>CAP, Categories, Algorithms, Programming,
-             Version 2026.12-28</i>
+             Version 2026.12-29</i>
      (<span class='BibYear'>2-29</span>)<br />
     (<span class='BibNote'>GAP package</span>),
     <span class='BibHowpublished'><a href="https://homalg-project.github.io/pkg/CAP">https://homalg-project.github.io/pkg/CAP</a></span>.
@@ -76,7 +76,7 @@ bibtex: |
       author =           {Gutsche,  S.  and  Posur,  S. and Skarts{\ae}terhagen,
                           {\O}. and Zickgraf, F.},
       title =            {{CAP},    {Categories,    Algorithms,    Programming},
-                          {V}ersion 2026.12\texttt{\symbol{45}}28},
+                          {V}ersion 2026.12\texttt{\symbol{45}}29},
       month =            {6\texttt{\symbol{45}}},
       year =             {2\texttt{\symbol{45}}29},
       note =             {GAP package},

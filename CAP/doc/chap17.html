@@ -216,7 +216,7 @@ FiniteSkeletalDiscreteCategory( [ 1 .. 5 ] )
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( D );</span>
 A CAP category with name FiniteSkeletalDiscreteCategory( [ 1 .. 5 ] ):
 
-24 primitive operations were used to derive 55 operations for this category \
+25 primitive operations were used to derive 62 operations for this category \
 which algorithmically
 * IsCategoryWithDecidableColifts
 * IsCategoryWithDecidableLifts
@@ -234,6 +234,8 @@ true
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display( one );</span>
 1
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsEqualForObjects( one, D[1] );</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsHomSetInhabited( one, one );</span>
 true
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">id_one := IdentityMorphism( D, one );</span>
 &lt;An identity morphism in FiniteSkeletalDiscreteCategory( [ 1 .. 5 ] )&gt;
