@@ -10,8 +10,8 @@ SetPackageInfo( rec(
 
 PackageName := "GroupsAsCategoriesForCAP",
 Subtitle := "Groups as categories on one object",
-Version := "2026.12-07",
-Date := "2026-12-29",
+Version := "2026.12-08",
+Date := "2026-12-30",
 License := "GPL-2.0-or-later",
 
 Persons := [
