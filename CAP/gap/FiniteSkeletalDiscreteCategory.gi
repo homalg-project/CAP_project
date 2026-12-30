@@ -143,7 +143,7 @@ InstallGlobalFunction( FiniteSkeletalDiscreteCategory,
         
         return true;
         
-    end );
+    end, 1 );
     
     ##
     AddIdentityMorphism( D,
@@ -167,7 +167,7 @@ InstallGlobalFunction( FiniteSkeletalDiscreteCategory,
         
         return true;
         
-    end );
+    end, 1 );
     
     ##
     AddIsEpimorphism( D,
@@ -175,7 +175,7 @@ InstallGlobalFunction( FiniteSkeletalDiscreteCategory,
         
         return true;
         
-    end );
+    end, 1 );
     
     ##
     AddIsIsomorphism( D,
@@ -183,7 +183,7 @@ InstallGlobalFunction( FiniteSkeletalDiscreteCategory,
         
         return true;
         
-    end );
+    end, 1 );
     
     ##
     AddInverseForMorphisms( D,
@@ -199,7 +199,7 @@ InstallGlobalFunction( FiniteSkeletalDiscreteCategory,
         
         return true;
         
-    end );
+    end, 1 );
     
     ##
     AddLift( D,
@@ -215,7 +215,7 @@ InstallGlobalFunction( FiniteSkeletalDiscreteCategory,
         
         return true;
         
-    end );
+    end, 1 );
     
     ##
     AddColift( D,
@@ -247,7 +247,7 @@ InstallGlobalFunction( FiniteSkeletalDiscreteCategory,
         
         return CapJitTypedExpression( [ ], {} -> CAP_INTERNAL_GET_DATA_TYPE_FROM_STRING( "list_of_morphisms", D ) );
         
-    end );
+    end, 1 );
     
     ## all morphisms are identity morphisms, which are represented by the empty word
     AddDecompositionOfMorphismInFinitelyGeneratedCategory( D,
@@ -255,7 +255,7 @@ InstallGlobalFunction( FiniteSkeletalDiscreteCategory,
         
         return CapJitTypedExpression( [ ], {} -> CAP_INTERNAL_GET_DATA_TYPE_FROM_STRING( "list_of_integers", D ) );
         
-    end );
+    end, 1 );
     
     ##
     AddSetOfDefiningRelationsOfCategory( D,

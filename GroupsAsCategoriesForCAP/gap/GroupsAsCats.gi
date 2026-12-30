@@ -255,7 +255,7 @@ InstallGlobalFunction( INSTALL_FUNCTIONS_FOR_GROUP_AS_CATEGORY,
         
         return true;
         
-    end );
+    end, 1 );
     
     ##
     AddIsEqualForMorphisms( group_as_category,
@@ -313,7 +313,7 @@ InstallGlobalFunction( INSTALL_FUNCTIONS_FOR_GROUP_AS_CATEGORY,
         
         return true;
         
-    end );
+    end, 1 );
     
     ##
     AddIsEpimorphism( group_as_category,
@@ -321,7 +321,7 @@ InstallGlobalFunction( INSTALL_FUNCTIONS_FOR_GROUP_AS_CATEGORY,
         
         return true;
         
-    end );
+    end, 1 );
     
     ##
     AddIsIsomorphism( group_as_category,
@@ -329,7 +329,7 @@ InstallGlobalFunction( INSTALL_FUNCTIONS_FOR_GROUP_AS_CATEGORY,
         
         return true;
         
-    end );
+    end, 1 );
     
     ##
     AddInverseForMorphisms( group_as_category,
@@ -346,7 +346,7 @@ InstallGlobalFunction( INSTALL_FUNCTIONS_FOR_GROUP_AS_CATEGORY,
         
         return true;
         
-    end );
+    end, 1 );
     
     ##
     AddLift( group_as_category,
@@ -362,7 +362,7 @@ InstallGlobalFunction( INSTALL_FUNCTIONS_FOR_GROUP_AS_CATEGORY,
         
         return true;
         
-    end );
+    end, 1 );
     
     ##
     AddColift( group_as_category,
