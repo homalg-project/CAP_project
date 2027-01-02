@@ -158,11 +158,27 @@ BindGlobal( "CAP_INTERNAL_INSTALL_PRODUCT_ADDS_FROM_CATEGORY",
             if current_entry.return_type = "bool" then
                 
                 return function( cat, arg... )
-                    local product_args, result_list;
+                    local factors, l, product_args, result_list;
+                    
+                    factors := Components( cat );
+                    
+                    l := Length( factors );
                     
                     product_args := CAP_INTERNAL_CREATE_PRODUCT_ARGUMENT_LIST( arg );
                     
-                    result_list := List( product_args, i -> CallFuncList( ValueGlobal( current_name ), i ) );
+                    if not Length( product_args ) = l then
+                        return false;
+                    fi;
+                    
+                    if not ForAll( [ 1 .. l ] , i ->
+                                   IsList( product_args[i] ) and Length( product_args[i] ) = 1 and IsCapCategoryCell( product_args[i][1] ) and
+                                   IsIdenticalObj( factors[i], CapCategory( product_args[i][1] ) ) ) then
+                        
+                        return false;
+                        
+                    fi;
+                    
+                    result_list := List( [ 1 .. l ], i -> CallFuncList( ValueGlobal( current_name ), Concatenation( factors{[ i ]}, product_args[i] ) ) );
                     
                     return ForAll( result_list, IdFunc );
                     
